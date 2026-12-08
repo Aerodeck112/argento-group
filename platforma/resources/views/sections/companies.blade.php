@@ -6,6 +6,8 @@
         <ul class="companies">
             @foreach ($companies as $c)
                 <li class="company">
+                    @php $icon = ['grup-simex' => 'icon-press', 'fepo' => 'icon-die', 'elgarom' => 'icon-bath'][$c->key] ?? null; @endphp
+                    @if ($icon)<x-illus :name="$icon" :decorative="true" class="company__icon" />@endif
                     <h3>{{ $c->name }}</h3>
                     @if ($c->tr('role'))<p class="company__role">{{ $c->tr('role') }}</p>@endif
                     @if ($c->tr('summary'))<p>{{ $c->tr('summary') }}</p>@endif

@@ -17,7 +17,7 @@
             </div>
             @if ($hero)<figure class="hero__media"><x-img :media="$hero" sizes="(max-width: 900px) 100vw, 50vw" :eager="true" /></figure>@endif
         </div>
-        <svg class="hero__strip" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8H1200M0 32H1200"/><g>@for ($i = 0; $i < 24; $i++)<circle cx="{{ 25 + $i * 50 }}" cy="20" r="4"/>@endfor</g></svg>
+        <svg class="hero__strip" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8H1200M0 32H1200"/><g class="strip-holes">@for ($i = -1; $i < 25; $i++)<circle cx="{{ 25 + $i * 50 }}" cy="20" r="4"/>@endfor</g><rect class="strip-punch" x="592" y="0" width="16" height="12"/></svg>
     </section>
     @include('partials.sections', ['sections' => $data['sections'] ?? []])
 @endsection

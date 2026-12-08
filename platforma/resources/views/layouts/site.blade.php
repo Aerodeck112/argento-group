@@ -8,7 +8,7 @@
     $gsc = setting('google.gsc_verification');
 @endphp
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="no-js">
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="no-js{{ setting('motion.enabled', true) ? '' : ' motion-reduce motion-off' }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -37,6 +37,14 @@
         @if (isset($alternates[\App\Support\Locales::default()]))<link rel="alternate" hreflang="x-default" href="{{ $alternates[\App\Support\Locales::default()] }}">@endif
     @endif
     <script nonce="{{ csp_nonce() }}">(function(d){d.classList.replace('no-js','js');if(window.matchMedia&&(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData)))d.classList.add('motion-reduce');})(document.documentElement);</script>
+    {{-- fonturile titlurilor și textului: preîncărcate, ca primul ecran să nu se rearanjeze la schimbarea fontului (CLS) --}}
+    @php
+        $fonts = ['node_modules/@fontsource/bebas-neue/files/bebas-neue-latin-400-normal.woff2', 'node_modules/@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2',
+            app()->getLocale() === 'bg' ? 'node_modules/@fontsource-variable/montserrat/files/montserrat-cyrillic-wght-normal.woff2' : 'node_modules/@fontsource-variable/montserrat/files/montserrat-latin-ext-wght-normal.woff2'];
+    @endphp
+    @foreach ($fonts as $f)@php try { $fu = \Illuminate\Support\Facades\Vite::asset($f); } catch (\Throwable) { $fu = null; } @endphp
+        @if ($fu)<link rel="preload" href="{{ $fu }}" as="font" type="font/woff2" crossorigin>@endif
+    @endforeach
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     @stack('head')
     <script type="application/ld+json" nonce="{{ csp_nonce() }}">{!! json_encode(\App\Support\StructuredData::organization(), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG) !!}</script>

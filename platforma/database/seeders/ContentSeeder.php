@@ -112,6 +112,7 @@ class ContentSeeder extends Seeder
             'seo.default_og_image_id' => $this->mid('stanta-progresiva'),
             'notifications.recipients' => ['contact@argentometal.ro'],
             'locales.enabled' => array_keys(Locales::all()),
+            'motion.enabled' => true,
             'locales.review_notice' => true,
             'claims.preview' => false, // pe staging: afișează afirmațiile nevalidate, marcate vizibil
             'ai.enabled' => false,

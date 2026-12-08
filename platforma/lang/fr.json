@@ -290,5 +290,11 @@
     "prese pentru ștanțare progresivă": "presses pour le découpage en outil à suivre",
     "gabarit maxim la zincare pe dispozitiv": "encombrement maximal en zingage à l'attache",
     "Tehnologii": "Technologies",
-    "sisteme de management certificate la Grup Simex": "systèmes de management certifiés chez Grup Simex"
+    "sisteme de management certificate la Grup Simex": "systèmes de management certifiés chez Grup Simex",
+    "Ilustrație: strunjire CNC – cuțitul avansează de-a lungul piesei care se rotește": "Illustration : tournage CNC – l’outil avance le long de la pièce en rotation",
+    "Ilustrație: frezare CNC – freza parcurge buzunarul piesei după traiectoria programată": "Illustration : fraisage CNC – la fraise suit la trajectoire programmée dans la poche",
+    "Ilustrație: electroeroziune cu fir – firul taie conturul piesei prin descărcări electrice": "Illustration : électroérosion à fil – le fil découpe le contour de la pièce par décharges électriques",
+    "Ilustrație: electroeroziune cu electrod – electrodul pătrunde în piesă, în lichid dielectric": "Illustration : électroérosion par enfonçage – l’électrode pénètre dans la pièce, dans le diélectrique",
+    "Ilustrație: dispunerea piesei în bandă – stațiile ștanței progresive, de la pilotare la separare": "Illustration : mise en bande – les postes de l’outil à suivre, du pilotage à la séparation",
+    "Ilustrație: desen tehnic cotat al unei piese": "Illustration : plan coté d’une pièce"
 }

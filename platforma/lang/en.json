@@ -290,5 +290,11 @@
     "prese pentru ștanțare progresivă": "presses for progressive die stamping",
     "gabarit maxim la zincare pe dispozitiv": "maximum part envelope for rack zinc plating",
     "Tehnologii": "Technologies",
-    "sisteme de management certificate la Grup Simex": "certified management systems at Grup Simex"
+    "sisteme de management certificate la Grup Simex": "certified management systems at Grup Simex",
+    "Ilustrație: strunjire CNC – cuțitul avansează de-a lungul piesei care se rotește": "Illustration: CNC turning – the tool feeds along the rotating workpiece",
+    "Ilustrație: frezare CNC – freza parcurge buzunarul piesei după traiectoria programată": "Illustration: CNC milling – the end mill follows the programmed toolpath through the pocket",
+    "Ilustrație: electroeroziune cu fir – firul taie conturul piesei prin descărcări electrice": "Illustration: wire EDM – the wire cuts the part contour with electrical discharges",
+    "Ilustrație: electroeroziune cu electrod – electrodul pătrunde în piesă, în lichid dielectric": "Illustration: sinker EDM – the electrode sinks into the workpiece in dielectric fluid",
+    "Ilustrație: dispunerea piesei în bandă – stațiile ștanței progresive, de la pilotare la separare": "Illustration: strip layout – the stations of a progressive stamping die, from piloting to cut-off",
+    "Ilustrație: desen tehnic cotat al unei piese": "Illustration: dimensioned technical drawing of a part"
 }

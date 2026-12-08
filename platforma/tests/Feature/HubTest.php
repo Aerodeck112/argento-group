@@ -275,4 +275,31 @@ class HubTest extends TestCase
             }
         }
     }
+
+    public function test_pages_without_photos_show_labelled_illustrations_in_every_language(): void
+    {
+        foreach (array_keys(Locales::all()) as $loc) {
+            app()->setLocale($loc);
+            $cnc = Technology::where('key', 'prelucrari-cnc')->first()->url($loc);
+            $edm = Technology::where('key', 'electroeroziune')->first()->url($loc);
+            $this->get($cnc)->assertOk()
+                ->assertSee('illus--cnc-mill', false)
+                ->assertSee('role="img" aria-label="'.e(__('Ilustrație: frezare CNC – freza parcurge buzunarul piesei după traiectoria programată')).'"', false);
+            $this->get($edm)->assertOk()
+                ->assertSee('illus--edm-sinker', false)
+                ->assertSee('aria-label="'.e(__('Ilustrație: electroeroziune cu electrod – electrodul pătrunde în piesă, în lichid dielectric')).'"', false);
+        }
+        app()->setLocale('ro');
+    }
+
+    public function test_motion_is_progressive_and_can_be_switched_off_from_admin(): void
+    {
+        $html = $this->get('/')->assertOk()->getContent();
+        $this->assertStringNotContainsString('data-reveal', $html);
+        $this->assertStringNotContainsString('reveal-on', $html);
+        $this->assertStringContainsString('<html lang="ro" class="no-js">', $html);
+
+        Setting::put('motion.enabled', false);
+        $this->get('/')->assertOk()->assertSee('class="no-js motion-reduce motion-off"', false);
+    }
 }

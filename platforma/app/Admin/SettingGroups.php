@@ -84,6 +84,9 @@ class SettingGroups
                 ['name' => 'group.url', 'label' => 'Website grup', 'type' => 'url'],
                 ['name' => 'footer.text', 'i18n' => true, 'label' => 'Text subsol', 'type' => 'textarea', 'max' => 400],
             ]],
+            'motion' => ['label' => 'Animații', 'perm' => 'content', 'intro' => 'Animațiile (ilustrațiile tehnice, apariția la derulare, banda din primul ecran) pornesc doar cât sunt vizibile. Vizitatorii care au cerut mișcare redusă în sistem sau economisirea datelor le văd mereu oprite.', 'fields' => [
+                ['name' => 'motion.enabled', 'label' => 'Animații active pe site', 'type' => 'checkbox', 'hint' => 'Dezactivat: tot site-ul se afișează static, ca în modul cu mișcare redusă.'],
+            ]],
             'seo' => ['label' => 'SEO', 'perm' => 'seo', 'fields' => [
                 ['name' => 'seo.site_name', 'label' => 'Numele site-ului', 'type' => 'text', 'rules' => 'required|string|max:60'],
                 ['name' => 'seo.default_description', 'i18n' => true, 'label' => 'Descriere implicită', 'type' => 'textarea', 'max' => 170],

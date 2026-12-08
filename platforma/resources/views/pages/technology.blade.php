@@ -11,6 +11,15 @@
         'zincare-electrolitica' => ['linia-zincare-bai.jpg', 'centrifuge-top-coating.jpg', 'laborator-chimic.jpg'],
     ][$tech->key] ?? [null, null, null];
     [$photoTool, $photoParts, $photoCoil] = array_map(fn ($f) => $f ? media_named($f) : null, $photos);
+    // Unde nu există fotografie reală, pagina folosește o ilustrație tehnică animată (resources/views/illus).
+    [$illTool, $illParts, $illCoil] = [
+        'proiectare-stante' => [null, null, 'strip-layout'],
+        'prelucrari-cnc' => ['cnc-lathe', 'cnc-mill', 'drawing'],
+        'electroeroziune' => ['edm-wire', 'edm-sinker', 'drawing'],
+    ][$tech->key] ?? [null, null, null];
+    $illTool = $photoTool ? null : ($illTool ?? 'drawing');
+    $illParts = $photoParts ? null : ($illParts ?? 'drawing');
+    $illCoil = $photoCoil ? null : $illCoil;
     // Rândurile tabelului de limite: valoarea apare doar dacă afirmația din registru este aprobată (sau în previzualizarea de staging).
     $capRows = array_filter(array_map(fn ($r) => ['label' => $r[0], 'c' => Claims::show($r[1])], [
         'stantare-progresiva' => [[__('Forța preselor'), 'stantare.prese']],
@@ -21,7 +30,7 @@
     $a = $answers;
 @endphp
 @section('content')
-    <header class="page-head page-head--tech on-dark">
+    <header @class(["page-head", "page-head--tech", "on-dark", "page-head--illus" => ! $photoTool && $illTool])>
         <div class="wrap">
             <nav class="crumbs" aria-label="{{ __('Fir de navigare') }}">
                 <ol><li><a href="{{ lurl('/') }}">{{ __('Acasă') }}</a></li><li><span aria-current="page">{{ $tech->tr('title') }}</span></li></ol>
@@ -35,7 +44,7 @@
             </div>
             @if (Claims::preview())<p class="preview-note">{{ __('Previzualizare staging: valorile marcate „de validat” nu apar pe site-ul public.') }}</p>@endif
         </div>
-        @if ($photoTool)<figure class="page-head__photo"><x-img :media="$photoTool" sizes="(max-width: 900px) 100vw, 45vw" /></figure>@endif
+        @if ($photoTool)<figure class="page-head__photo"><x-img :media="$photoTool" sizes="(max-width: 900px) 100vw, 45vw" /></figure>@elseif ($illTool)<x-illus :name="$illTool" :dark="true" :decorative="true" class="page-head__photo" />@endif
     </header>
 
     <nav class="toc wrap" aria-label="{{ __('Pe această pagină') }}">
@@ -58,7 +67,7 @@
                 <h2><span class="qnum">1</span> {{ $a['parts']['h'] }}</h2>
                 <div class="prose">{{ md($a['parts']['body'] ?? '') }}</div>
             </div>
-            @if ($photoParts)<figure class="frame split__media"><x-img :media="$photoParts" sizes="(max-width: 900px) 100vw, 50vw" /></figure>@endif
+            @if ($photoParts)<figure class="frame split__media"><x-img :media="$photoParts" sizes="(max-width: 900px) 100vw, 50vw" /></figure>@elseif ($illParts)<x-illus :name="$illParts" class="frame split__media" />@endif
         </div>
     </section>
     @endif
@@ -127,7 +136,7 @@
             <div class="checklist">
                 <h3 class="h-sm">{{ __('Ce ne ajută să răspundem repede') }}</h3>
                 <ul>@foreach ($a['intake']['checklist'] ?? [] as $c)<li>{{ $c }}</li>@endforeach</ul>
-                @if ($photoCoil)<figure class="frame"><x-img :media="$photoCoil" sizes="(max-width: 900px) 100vw, 40vw" /></figure>@endif
+                @if ($photoCoil)<figure class="frame"><x-img :media="$photoCoil" sizes="(max-width: 900px) 100vw, 40vw" /></figure>@elseif ($illCoil)<x-illus :name="$illCoil" class="frame" />@endif
             </div>
         </div>
     </section>

@@ -17,7 +17,12 @@
     </dl></div>
     <div class="panel"><h2>Piese și cerințe</h2><dl class="kv">
         <dt>Tip piese</dt><dd>{{ \App\Models\QuoteRequest::PART_TYPES[$q->part_type] ?? '—' }}</dd>
-        <dt>Material</dt><dd>{{ $q->material ?: '—' }}</dd>
+        <dt>Aplicație</dt><dd>{{ $q->application ?: '—' }}</dd>
+        <dt>Material</dt><dd>{{ $q->material ?: '—' }}@if ($q->thickness), {{ $q->thickness }}@endif</dd>
+        <dt>Volum anual / lot</dt><dd>{{ $q->annual_volume ?: '—' }} / {{ $q->lot_size ?: '—' }}</dd>
+        <dt>Toleranțe critice</dt><dd>{{ $q->tolerances ?: '—' }}</dd>
+        <dt>Finisaj</dt><dd>{{ \App\Models\QuoteRequest::FINISHES[$q->finish] ?? ($q->finish ?: '—') }}</dd>
+        <dt>Țara de livrare</dt><dd>{{ $q->delivery_country ?: '—' }}</dd>
         <dt>Execuție</dt><dd>{{ \App\Models\QuoteRequest::PROCESSES[$q->process] ?? '—' }}</dd>
         <dt>Cantitate</dt><dd>{{ $q->quantity ?: '—' }}</dd>
         <dt>Greutate</dt><dd>{{ $q->weight ?: '—' }}</dd>
@@ -48,6 +53,15 @@
         <div class="field"><label for="assignee">Responsabil</label><select class="select" id="assignee" name="assignee_id"><option value="">Nealocat</option>@foreach ($users as $u)<option value="{{ $u->id }}" @selected($q->assignee_id === $u->id)>{{ $u->name }}</option>@endforeach</select></div>
         <button class="btn" type="submit">Salvează</button>
     </form>
+    @endif
+    @if ($q->kind !== 'contact' && auth()->user()->can_('offers.view'))
+    <div class="panel"><h2>Oferte</h2>
+        @forelse ($q->offers as $o)<p class="small" style="margin:.3rem 0"><a href="{{ route('admin.offers.edit', [$q, $o]) }}"><strong>{{ $o->number() }}</strong></a> – {{ $o->statusLabel() }}</p>@empty<p class="muted small">Nicio ofertă încă.</p>@endforelse
+        @if (auth()->user()->can_('offers.edit') && ! $q->offers->contains('status', 'ciorna'))<form method="post" action="{{ route('admin.offers.store', $q) }}" style="margin-top:.5rem">@csrf<button class="btn btn--sm" type="submit">{{ $q->offers->isEmpty() ? 'Pregătește oferta' : 'Revizie nouă' }}</button></form>@endif
+    </div>
+    @endif
+    @if ($canManage && $q->kind !== 'contact')
+    @include('admin.offers._clarify', ['q' => $q, 'suggested' => \App\Services\Offers\Clarifications::suggest($q, $q->offers->first())])
     @endif
     <div class="panel"><h2>Emailuri</h2>
         @forelse ($mails as $m)<p class="small" style="margin:.3rem 0">{{ $m->to_email }}: <span class="tag {{ $m->status === 'sent' ? 'tag--ok' : ($m->status === 'failed' ? 'tag--err' : 'tag--warn') }}">{{ ['sent' => 'trimis', 'pending' => 'în așteptare', 'failed' => 'eșuat', 'sending' => 'se trimite'][$m->status] ?? $m->status }}</span></p>@empty<p class="muted small">Niciun email.</p>@endforelse

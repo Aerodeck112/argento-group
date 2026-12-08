@@ -15,5 +15,6 @@ class DatabaseSeeder extends Seeder
     {
         $this->call(GroupSeeder::class);
         $this->call(ContentSeeder::class);
+        $this->call(RateCardSeeder::class);
     }
 }

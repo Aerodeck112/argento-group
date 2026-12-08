@@ -67,7 +67,7 @@ class QuotesController extends Controller
         AuditLog::record('cerere.vizualizata', $quote);
 
         return view('admin.quotes.show', [
-            'q' => $quote->load(['files', 'events.user', 'assignee', 'owner', 'technology', 'companies']),
+            'q' => $quote->load(['files', 'events.user', 'assignee', 'owner', 'technology', 'companies', 'offers']),
             'users' => User::where('is_active', true)->whereIn('role', ['admin', 'sales', 'engineer'])->orderBy('name')->get(),
             'mails' => \App\Models\MailOutbox::where('related_type', 'quote')->where('related_id', $quote->id)->get(),
         ]);

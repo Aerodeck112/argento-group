@@ -49,7 +49,7 @@ class GroupSeeder extends Seeder
 
         // --- Companii ---------------------------------------------------------------------------------------
         $simex = Company::create([
-            'key' => 'grup-simex', 'name' => 'Grup Simex', 'legal_name' => 'GRUP SIMEX SRL', 'cui' => '14953210',
+            'key' => 'grup-simex', 'name' => 'Grup Simex', 'legal_name' => 'GRUP SIMEX SRL', 'cui' => 'RO14953210',
             'website' => null, 'rfq_email' => self::INBOX, 'phone' => '+40 265 320 083',
             'is_published' => true, 'in_hub' => true, 'sort' => 10,
             'i18n' => [

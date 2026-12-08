@@ -6,6 +6,8 @@
         'General' => [
             ['admin.dashboard', 'Panou principal', 'dashboard', null],
             ['admin.quotes.index', 'Cereri de ofertă', 'quotes.view', $newQuotes ?: null],
+            ['admin.offers.index', 'Oferte', 'offers.view', null],
+            ['admin.rates.index', 'Tarife', 'rates.manage', null],
         ],
         'Conținut' => [
             ['admin.pages.index', 'Pagini și secțiuni', 'content', null],

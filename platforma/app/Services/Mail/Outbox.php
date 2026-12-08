@@ -101,6 +101,15 @@ class Outbox
                 if ($m->template === 'team_new_quote' && ($q = QuoteRequest::find($m->payload['quote_id'] ?? 0))) {
                     $msg->replyTo($q->email, $q->name);
                 }
+                // Atașamentele vin doar din spațiul privat al aplicației, niciodată din căi externe.
+                if (! empty($m->payload['attach'])) {
+                    $base = realpath(storage_path('app/private'));
+                    $abs = realpath(storage_path('app/private/'.$m->payload['attach']));
+                    if (! $abs || ! str_starts_with($abs, $base.DIRECTORY_SEPARATOR)) {
+                        throw new \RuntimeException('Atașamentul emailului lipsește.');
+                    }
+                    $msg->attach($abs, ['as' => $m->payload['attach_name'] ?? basename($abs), 'mime' => 'application/pdf']);
+                }
             });
             $m->update(['status' => 'sent', 'sent_at' => now(), 'attempts' => $m->attempts + 1, 'last_error' => null]);
 
@@ -153,6 +162,8 @@ class Outbox
         return match ($m->template) {
             'team_new_quote' => view('emails.team-quote', ['q' => $quote])->render(),
             'client_confirmation' => $this->inLocale($quote?->locale, fn () => view('emails.client-confirmation', ['q' => $quote])->render()),
+            'client_offer' => $this->inLocale(($offer = \App\Models\Offer::find($m->payload['offer_id'] ?? 0))?->locale, fn () => view('emails.client-offer', ['q' => $quote, 'o' => $offer])->render()),
+            'client_clarification' => $this->inLocale($quote?->locale, fn () => view('emails.client-clarification', ['q' => $quote, 'questions' => $m->payload['questions'] ?? [], 'text' => (string) ($m->payload['text'] ?? '')])->render()),
             'test' => view('emails.test')->render(),
             default => throw new \RuntimeException('Șablon email necunoscut: '.$m->template),
         };

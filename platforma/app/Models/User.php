@@ -10,9 +10,9 @@ class User extends Authenticatable
     public const ROLES = [
         'admin' => ['*'],
         'marketing' => ['dashboard', 'content', 'media', 'seo', 'translations', 'ai.knowledge', 'quotes.view'],
-        'engineer' => ['dashboard', 'quotes.view', 'quotes.manage', 'quotes.files', 'claims', 'technical'],
-        'sales' => ['dashboard', 'quotes.view', 'quotes.manage', 'quotes.export', 'quotes.files', 'routing'],
-        'viewer' => ['dashboard', 'quotes.view'],
+        'engineer' => ['dashboard', 'quotes.view', 'quotes.manage', 'quotes.files', 'claims', 'technical', 'offers.view', 'offers.edit', 'offers.approve_tech'],
+        'sales' => ['dashboard', 'quotes.view', 'quotes.manage', 'quotes.export', 'quotes.files', 'routing', 'offers.view', 'offers.edit', 'offers.approve_sales', 'offers.send', 'rates.manage'],
+        'viewer' => ['dashboard', 'quotes.view', 'offers.view'],
     ];
 
     public const ROLE_LABELS = [

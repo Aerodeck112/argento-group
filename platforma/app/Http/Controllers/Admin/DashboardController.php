@@ -27,6 +27,7 @@ class DashboardController extends Controller
             'Cereri calificate' => QuoteRequest::visibleTo($u)->whereIn('status', ['in_analiza', 'info_necesare', 'oferta_trimisa', 'castigata'])->count(),
             'Oferte trimise' => QuoteRequest::visibleTo($u)->where('status', 'oferta_trimisa')->count(),
             'Comenzi câștigate' => QuoteRequest::visibleTo($u)->where('status', 'castigata')->count(),
+            'Oferte în lucru (ciornă sau de trimis)' => \App\Models\Offer::whereIn('status', ['ciorna', 'aprobata'])->whereHas('quote', fn ($w) => $w->visibleTo($u))->count(),
             'Cereri în ultimele 30 de zile' => QuoteRequest::visibleTo($u)->where('created_at', '>=', now()->subDays(30))->count(),
             'Emailuri în așteptare' => MailOutbox::where('status', 'pending')->count(),
             'Emailuri eșuate' => MailOutbox::where('status', 'failed')->count(),
@@ -52,6 +53,9 @@ class DashboardController extends Controller
             $todo[] = ['Proiecte de referință (cu acordul clienților)', route('admin.res.index', 'projects'), 'content'];
         }
         $todo[] = ['Descrierea Argento Group (pagina Despre, secțiunea Argento Group)', route('admin.pages.edit', Page::where('slug', 'despre')->first() ?? 1), 'content'];
+        if (! \App\Models\RateCard::current()) {
+            $todo[] = ['Tarifele pentru ofertare (nu există o versiune aprobată; versiunea 1 conține doar exemple)', route('admin.rates.index'), 'rates.manage'];
+        }
         if (! Outbox::configured()) {
             $todo[] = ['Configurare SMTP – fără ea emailurile rămân în coadă', route('admin.settings.edit', 'smtp'), 'smtp'];
         }

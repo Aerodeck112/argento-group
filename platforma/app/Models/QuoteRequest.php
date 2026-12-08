@@ -96,6 +96,11 @@ class QuoteRequest extends Model
             ->orWhere('assignee_id', $user->id));
     }
 
+    public function offers()
+    {
+        return $this->hasMany(Offer::class)->orderByDesc('revision');
+    }
+
     public function files()
     {
         return $this->hasMany(QuoteFile::class);

@@ -30,6 +30,16 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::post('cont/coduri', [Admin\UsersController::class, 'recoveryCodes'])->middleware('admin.recent')->name('account.codes');
         Route::post('cont/2fa', [Admin\UsersController::class, 'reconfigure2fa'])->middleware('admin.recent')->name('account.2fa');
 
+        // Tarife versionate pentru ofertare
+        Route::middleware('admin.can:rates.manage')->group(function () {
+            Route::get('tarife', [Admin\RateCardsController::class, 'index'])->name('rates.index');
+            Route::post('tarife', [Admin\RateCardsController::class, 'store'])->name('rates.store');
+            Route::get('tarife/{card}', [Admin\RateCardsController::class, 'edit'])->name('rates.edit');
+            Route::put('tarife/{card}', [Admin\RateCardsController::class, 'update'])->name('rates.update');
+            Route::post('tarife/{card}/aproba', [Admin\RateCardsController::class, 'approve'])->middleware('admin.recent')->name('rates.approve');
+            Route::post('tarife/{card}/retrage', [Admin\RateCardsController::class, 'retire'])->name('rates.retire');
+        });
+
         // Pages & sections
         Route::middleware('admin.can:content')->group(function () {
             Route::get('pagini', [Admin\PagesController::class, 'index'])->name('pages.index');
@@ -83,6 +93,18 @@ Route::prefix('admin')->name('admin.')->group(function () {
             Route::put('cereri/{quote}', [Admin\QuotesController::class, 'update'])->middleware('admin.can:quotes.manage')->name('quotes.update');
             Route::post('cereri/{quote}/note', [Admin\QuotesController::class, 'note'])->middleware('admin.can:quotes.manage')->name('quotes.note');
             Route::get('cereri/{quote}/fisiere/{file}', [Admin\QuotesController::class, 'file'])->middleware('admin.can:quotes.files')->name('quotes.file');
+            Route::post('cereri/{quote}/clarificare', [Admin\OffersController::class, 'clarify'])->middleware('admin.can:quotes.manage')->name('quotes.clarify');
+            Route::middleware('admin.can:offers.view')->group(function () {
+                Route::get('oferte', [Admin\OffersController::class, 'index'])->name('offers.index');
+                Route::get('cereri/{quote}/oferte/{offer}', [Admin\OffersController::class, 'edit'])->name('offers.edit');
+                Route::get('cereri/{quote}/oferte/{offer}/pdf', [Admin\OffersController::class, 'pdf'])->name('offers.pdf');
+                Route::post('cereri/{quote}/oferte', [Admin\OffersController::class, 'store'])->middleware('admin.can:offers.edit')->name('offers.store');
+                Route::put('cereri/{quote}/oferte/{offer}', [Admin\OffersController::class, 'update'])->middleware('admin.can:offers.edit')->name('offers.update');
+                Route::post('cereri/{quote}/oferte/{offer}/aprobare-tehnica', [Admin\OffersController::class, 'approveTechnical'])->middleware('admin.can:offers.approve_tech')->name('offers.approve_tech');
+                Route::post('cereri/{quote}/oferte/{offer}/aprobare-comerciala', [Admin\OffersController::class, 'approveCommercial'])->middleware('admin.can:offers.approve_sales')->name('offers.approve_sales');
+                Route::post('cereri/{quote}/oferte/{offer}/redeschide', [Admin\OffersController::class, 'reopen'])->middleware('admin.can:offers.approve_sales')->name('offers.reopen');
+                Route::post('cereri/{quote}/oferte/{offer}/trimite', [Admin\OffersController::class, 'send'])->middleware('admin.can:offers.send')->name('offers.send');
+            });
             Route::delete('cereri/{quote}', [Admin\QuotesController::class, 'destroy'])->middleware(['admin.can:users', 'admin.recent'])->name('quotes.destroy');
         });
 

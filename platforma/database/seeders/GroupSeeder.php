@@ -50,7 +50,7 @@ class GroupSeeder extends Seeder
         // --- Companii ---------------------------------------------------------------------------------------
         $simex = Company::create([
             'key' => 'grup-simex', 'name' => 'Grup Simex', 'legal_name' => 'GRUP SIMEX SRL', 'cui' => '14953210',
-            'website' => null, 'rfq_email' => self::INBOX, 'phone' => '+40 265 320 013',
+            'website' => null, 'rfq_email' => self::INBOX, 'phone' => '+40 265 320 083',
             'is_published' => true, 'in_hub' => true, 'sort' => 10,
             'i18n' => [
                 'ro' => ['role' => 'Ștanțare, prelucrări mecanice și producție de piese', 'summary' => 'Ștanțare progresivă, strunjire, frezare și electroeroziune. Compania de bază a grupului.'],
@@ -101,8 +101,8 @@ class GroupSeeder extends Seeder
             notes: 'Pagina veche spune „Argento-Group este parte dintr-un grup de firme format din GrupSimex SRL, firma de bază, alături de FEPO și Elgarom”. De confirmat formularea juridică (grup de firme, nu holding).');
         $claim('grup.vechime', 'Peste 20 de ani de experiență în producția de elemente ștanțate și componente metalice.', $old.'/texte/www.argento-group.com/despre-noi.txt', 'https://www.argento-group.com/despre-noi', '20', 'ani',
             notes: 'Fraza veche era atribuită „Argento Metal”. De stabilit compania și anul de început.');
-        $claim('grup.iso', 'Certificări ISO 9001, ISO 14001 și ISO 45001, emise de SYSTEMA România.', $old.'/texte/www.argento-group.com/index.txt', 'https://www.argento-group.com/',
-            notes: 'Pentru fiecare certificat: titular (care companie), domeniu, organism, număr și valabilitate. Fără aceste date nu se publică.');
+        $claim('grup.iso', 'GRUP SIMEX SRL deține certificările ISO 9001, ISO 14001 și ISO 45001, emise de SYSTEMA România.', $old.'/texte/www.argento-group.com/index.txt; titularul: '.self::CONFIRMED, 'https://www.argento-group.com/',
+            notes: 'De adăugat pentru fiecare certificat: domeniul, numărul și valabilitatea (copie în Documente).');
         $claim('grup.laborator', 'Control al calității și laborator de testare.', $old.'/texte/www.argento-group.com/grupsimex.txt', 'https://www.argento-group.com/grupsimex',
             notes: 'De precizat ce laborator (ELGAROM are laborator chimic confirmat; pentru piese ștanțate: ce mijloace de măsurare).');
         $claim('stantare.prese', 'Prese pentru ștanțare progresivă între 63 și 315 tf.', 'Brief-ul proiectului (docs/BRIEF.md), valoare de validat', null, '63–315', 'tf',

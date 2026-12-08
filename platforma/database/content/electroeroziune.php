@@ -151,9 +151,9 @@ return [
         'slug' => 'szikraforgacsolas',
         'nav' => 'Szikraforgácsolás',
         'title' => 'Huzalos és süllyesztő szikraforgácsolás',
-        'lead' => 'Megmunkálás szabályozott elektromos kisülésekkel, a szerszám és a munkadarab közötti mechanikai érintkezés nélkül: kemény anyagokhoz, összetett kontúrokhoz, valamint kivágó- és alakítószerszámok elemeihez. A munkát a Grup Simex végzi.',
+        'lead' => 'Megmunkálás szabályozott elektromos kisülésekkel, a szerszám és a munkadarab közötti mechanikai érintkezés nélkül: kemény anyagokhoz, összetett kontúrokhoz, valamint sajtoló- és alakítószerszámok elemeihez. A munkát a Grup Simex végzi.',
         'meta_title' => 'Huzalos és süllyesztő szikraforgácsolás | ARGENTO GROUP',
-        'meta_description' => 'Huzalos és süllyesztő szikraforgácsolás a Grup Simexnél: milyen alkatrészekhez illik, mi dönti el a megvalósíthatóságot, és mit küldjön az ajánlathoz.',
+        'meta_description' => 'Huzalos és süllyesztő szikraforgácsolás a Grup Simexnél: milyen alkatrészekhez illik, mi dönti el a megvalósíthatóságot, és milyen adatokat küldjön ajánlatkéréshez.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen alkatrészeket gyárthatunk',
@@ -161,12 +161,12 @@ return [
             ],
             'applications' => [
                 'h' => 'Milyen alkalmazásokhoz',
-                'body' => 'Kivágó- és hidegalakító szerszámok elemei (vágólapok, bélyegek, betétek), szerszámok és készülékek, kemény vagy hőkezelt anyagból készült alkatrészek, egyedi darabok és kis sorozatok összetett kontúrral.',
-                'note' => 'A bizonyított tapasztalatot, projektekkel és ügyfelekkel, külön mutatjuk be a Projektek oldalon, kizárólag az ügyfelek hozzájárulásával.',
+                'body' => 'Hidegalakító sajtoló- és alakítószerszámok elemei (vágólapok, bélyegek, betétek), szerszámok és készülékek, kemény vagy hőkezelt anyagból készült alkatrészek, egyedi darabok és kis sorozatok összetett kontúrral.',
+                'note' => 'A projektekkel és ügyfelekkel igazolt tapasztalatot külön, a Projektek oldalon mutatjuk be, kizárólag az ügyfelek hozzájárulásával.',
             ],
             'limits' => [
                 'h' => 'Milyen határok között',
-                'body' => 'A megvalósíthatóság néhány tényezőn múlik: az anyagnak elektromosan vezetőnek kell lennie; az alkatrész magasságának és befoglaló méretének el kell férnie a gép munkaterében; a kontúr összetettsége (belső rádiuszok, kúposság, finom részletek) dönt a huzalos és a süllyesztő eljárás között; a felületi és pontossági követelmény határozza meg a fogások számát és a megmunkálási időt. A határértékeket csak a technológus jóváhagyása után tesszük közzé itt. Addig minden megkeresés egyedi műszaki választ kap.',
+                'body' => 'A megvalósíthatóság néhány tényezőn múlik: az anyagnak elektromosan vezetőnek kell lennie; az alkatrész magasságának és befoglaló méretének el kell férnie a gép munkaterében; a kontúr összetettsége (belső rádiuszok, kúposság, finom részletek) dönt a huzalos és a süllyesztő eljárás között; a felületi és pontossági követelmény határozza meg a fogások számát és a megmunkálási időt. A határértékeket csak a technológus jóváhagyása után tesszük közzé itt. Addig minden ajánlatkérés egyedi műszaki választ kap.',
                 'pending' => 'A műszaki értékek validálása folyamatban van.',
             ],
             'verification' => [
@@ -175,15 +175,15 @@ return [
                 'steps' => [
                     'A rajz és a követelmények elemzése (anyag, hőkezelés, kritikus méretek és felületek).',
                     'Technológiai javaslat: huzalos vagy süllyesztő szikraforgácsolás, illetve kombináció esztergálással és marással.',
-                    'Ajánlat a javasolt műveletekkel, és ahol szükséges, az elektródák költségével külön feltüntetve.',
+                    'Ajánlat a javasolt műveletekkel; ahol szükséges, az elektródák költségét külön feltüntetjük.',
                     'Első darab, az egyeztetett kritikus méreteken bemérve és az ügyfél által jóváhagyva.',
                     'A megrendelés gyártása az egyeztetett ellenőrzési terv szerint.',
                 ],
             ],
             'intake' => [
-                'h' => 'Hogyan kerül az alkatrész elemzésre',
-                'body' => 'Küldje el a rajzot és néhány alapadatot. Ha még nem tudja, melyik eljárás a megfelelő, válassza a „Javaslatra van szükségem” lehetőséget: egy mérnök áttekinti a megkeresést, és kérdésekkel vagy javaslattal jelentkezik.',
-                'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D modell), DXF/DWG (kontúr). Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető.',
+                'h' => 'Hogyan indul az alkatrész elemzése',
+                'body' => 'Küldje el a rajzot és néhány alapadatot. Ha még nem tudja, melyik eljárás a megfelelő, válassza a „Javaslatot kérek” lehetőséget: egy mérnök áttekinti az ajánlatkérést, és kérdésekkel vagy javaslattal jelentkezik.',
+                'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D-modell), DXF/DWG (kontúr). Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető.',
                 'checklist' => ['Anyag és állapot (például edzett)', 'Darabszám és sorozatnagyság', 'Kritikus méretek és tűrések', 'Felületi követelmény', 'Kívánt határidő'],
             ],
         ],
@@ -240,7 +240,7 @@ return [
         'meta_description' => 'Elettroerosione a filo e a tuffo presso Grup Simex: quali pezzi sono adatti, cosa ne determina la fattibilità e quali dati inviare per un’offerta.',
         'answers' => [
             'parts' => [
-                'h' => 'Quali pezzi possiamo produrre',
+                'h' => 'Quali pezzi si possono produrre',
                 'body' => "L’elettroerosione asporta il materiale mediante scariche elettriche controllate tra un elettrodo e il pezzo, senza contatto meccanico diretto. Per questo si impiega su materiali duri, come l’acciaio temprato o il metallo duro, e per geometrie difficili da ottenere con tornitura o fresatura.\n\nL’elettroerosione a filo taglia un contorno su tutta l’altezza del pezzo: matrici, punzoni, estrattori, profili e aperture interne. L’elettroerosione a tuffo riproduce nel pezzo la forma di un elettrodo: cavità, tasche, spigoli interni vivi, nervature e dettagli fini in zone difficilmente accessibili.\n\nGrup Simex esegue anche tornitura e fresatura: il pezzo può quindi essere lavorato in modo convenzionale e l’elettroerosione si applica solo dove la geometria o il materiale lo richiedono.",
             ],
             'applications' => [
@@ -266,7 +266,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Come il pezzo entra in analisi',
-                'body' => 'Inviate il disegno e alcuni dati di base. Se non conoscete ancora il processo adatto, scegliete «Ho bisogno di una raccomandazione»: un ingegnere esamina la richiesta e vi ricontatta con domande o una proposta.',
+                'body' => 'Invii il disegno e alcuni dati di base. Se non conosce ancora il processo adatto, scelga «Ho bisogno di un consiglio»: un ingegnere esamina la richiesta e La ricontatta con domande o una proposta.',
                 'files' => 'File accettati: PDF (disegno quotato), STEP/STP (modello 3D), DXF/DWG (contorno). Un disegno riservato può essere inviato in seguito, dopo la firma di un accordo di riservatezza.',
                 'checklist' => ['Materiale e stato (ad esempio temprato)', 'Quantità e dimensione del lotto', 'Quote e tolleranze critiche', 'Requisiti di superficie', 'Termine richiesto'],
             ],

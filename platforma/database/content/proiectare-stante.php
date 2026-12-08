@@ -156,12 +156,12 @@ return [
         'nav' => 'Sajtolószerszám-tervezés',
         'title' => 'Sajtolószerszámok tervezése és gyártása hidegalakításhoz',
         'lead' => 'Progresszív sajtolószerszámok és hidegalakító szerszámok, amelyeket a FEPO tervez és gyárt az Ön lemezalkatrészéhez: a szalagtervtől és a szimulációtól a présen végzett próbáig.',
-        'meta_title' => 'Progresszív sajtolószerszámok tervezése, gyártása | ARGENTO GROUP',
+        'meta_title' => 'Progresszív sajtolószerszámok tervezése és gyártása | ARGENTO GROUP',
         'meta_description' => 'Progresszív sajtolószerszámok és hidegalakító szerszámok: tervezés és próba, mi határozza meg a korlátokat, és mit küldjön ajánlatkéréshez.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen szerszámokat tervezünk és gyártunk',
-                'body' => "A FEPO lemezek hidegalakítására szolgáló présszerszámokat tervez és gyárt: progresszív sajtolószerszámokat, amelyekben a szalag több állomáson halad át a kész alkatrészig, egyedi műveletekhez készülő szerszámokat (kivágás, lyukasztás, hajlítás), valamint hideg mélyhúzó szerszámokat. Ezek a szerszámok a présen vágják és alakítják a lemezt, annak felmelegítése nélkül; nem fröccsöntő szerszámok vagy öntőformák műanyagokhoz vagy olvadt fémekhez.\n\nA tervezés az alkatrészből indul ki: a tervező és szimulációs csapat meghatározza a szalagtervet és a műveletek sorrendjét, és ahol a forma megkívánja, szimulációval ellenőrzi az alakítást. A gyártás a szerszámacél kiválasztásával kezdődik, az alkatrészek automatizált darabolásával és megmunkálásával folytatódik, és a szükséges hőkezeléssel vagy kémiai kezeléssel zárul.\n\nA szerszám egyszeri beruházás, amelyet a darabártól külön ajánlunk. Az ajánlat azt is tisztázza, kié a szerszám, melyik présen dolgozik, és ki felel a karbantartásáért.",
+                'body' => "A FEPO lemezek hidegalakítására szolgáló présszerszámokat tervez és gyárt: progresszív sajtolószerszámokat, amelyekben a szalag több állomáson halad át a kész alkatrészig, egyműveletes szerszámokat (kivágáshoz, lyukasztáshoz, hajlításhoz), valamint mélyhúzó szerszámokat hidegalakításhoz. Ezek a szerszámok a présen vágják és alakítják a lemezt, annak felmelegítése nélkül; nem műanyagok fröccsöntésére vagy olvadt fémek öntésére szolgáló formák.\n\nA tervezés az alkatrészből indul ki: a tervező és szimulációs csapat meghatározza a szalagtervet és a műveletek sorrendjét, és ahol a forma megkívánja, szimulációval ellenőrzi az alakítást. A gyártás a szerszámacél kiválasztásával kezdődik, a szerszámelemek automatizált darabolásával és megmunkálásával folytatódik, és a szükséges hőkezeléssel vagy kémiai kezeléssel zárul.\n\nA szerszám egyszeri beruházás, amelyet az ajánlatban a darabártól külön tételként adunk meg. Az ajánlat azt is tisztázza, kié a szerszám, melyik présen dolgozik, és ki felel a karbantartásáért.",
             ],
             'applications' => [
                 'h' => 'Milyen alkalmazásokhoz',
@@ -170,7 +170,7 @@ return [
             ],
             'limits' => [
                 'h' => 'Milyen határok között',
-                'body' => 'Az, hogy mi valósítható meg, az alkatrész méretétől, az anyagtól és a lemezvastagságtól, a szükséges műveletek számától, valamint annak a présnek a kapacitásától függ, amelyen a szerszám dolgozni fog (préserő, asztalméret, löket). Az értékeket csak a technológus jóváhagyása után tesszük közzé itt. Addig minden megkeresés egyedi műszaki választ kap.',
+                'body' => 'Az, hogy mi valósítható meg, az alkatrész méretétől, az anyagtól és a lemezvastagságtól, a szükséges műveletek számától, valamint annak a présnek a kapacitásától függ, amelyen a szerszám dolgozni fog (préserő, asztalméret, löket). Az értékeket csak a technológus jóváhagyása után tesszük közzé itt. Addig minden ajánlatkérés egyedi műszaki választ kap.',
                 'pending' => 'A műszaki értékek validálása folyamatban van.',
             ],
             'verification' => [
@@ -179,16 +179,16 @@ return [
                 'steps' => [
                     'A rajz és a követelmények elemzése (anyag, vastagság, kritikus tűrések, éves mennyiség).',
                     'Technológiai javaslat: szalagterv, a műveletek sorrendje és szükség esetén alakítási szimuláció.',
-                    'Ajánlat, amelyben a szerszám költsége külön szerepel a darabártól.',
+                    'Ajánlat, amelyben a szerszám költsége a darabártól elkülönítve szerepel.',
                     'A szerszám tervezése és gyártása: szerszámacél, megmunkálás, hőkezelés vagy kémiai kezelés.',
-                    'A szerszám próbája a présen és mintasorozat, bemérve és az ügyfél által jóváhagyva.',
+                    'Szerszámpróba a présen és próbasorozat, bemérve és az ügyfél által jóváhagyva.',
                     'Sorozatgyártás indítása az egyeztetett ellenőrzési terv szerint.',
                 ],
             ],
             'intake' => [
-                'h' => 'Hogyan kerül az alkatrész elemzésre',
-                'body' => 'Küldje el az alkatrész rajzát és néhány alapadatot. Ha még nem tudja, hogy az alkatrészhez progresszív szerszám vagy külön szerszámok kellenek, válassza a „Javaslatra van szükségem” lehetőséget: egy mérnök áttekinti a megkeresést, és kérdésekkel vagy javaslattal jelentkezik.',
-                'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D modell), DXF/DWG (kontúr). Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető.',
+                'h' => 'Hogyan indul az alkatrész elemzése',
+                'body' => 'Küldje el az alkatrész rajzát és néhány alapadatot. Ha még nem tudja, hogy az alkatrészhez progresszív sajtolószerszám vagy külön szerszámok kellenek, válassza a „Javaslatot kérek” lehetőséget: egy mérnök áttekinti az ajánlatkérést, és kérdésekkel vagy javaslattal jelentkezik.',
+                'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D-modell), DXF/DWG (kontúr). Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető.',
                 'checklist' => ['Anyag és vastagság', 'Éves mennyiség és a projekt várható időtartama', 'Kritikus tűrések', 'A prés, amelyen a szerszám dolgozni fog, ha az Öné', 'Felületkezelés (például galvanikus horganyzás)', 'Kívánt határidő'],
             ],
         ],
@@ -241,13 +241,13 @@ return [
         'slug' => 'progettazione-stampi-tranciatura',
         'nav' => 'Progettazione stampi',
         'title' => 'Progettazione e costruzione di stampi per la deformazione a freddo',
-        'lead' => 'Stampi progressivi per tranciatura e stampi per la deformazione a freddo della lamiera, progettati e costruiti da FEPO per il pezzo del cliente: dalla disposizione sul nastro e dalla simulazione fino alla prova in pressa.',
+        'lead' => 'Stampi progressivi e stampi per la deformazione a freddo, progettati e costruiti da FEPO per il Suo pezzo in lamiera: dalla disposizione sul nastro e dalla simulazione fino alla prova in pressa.',
         'meta_title' => 'Stampi progressivi: progettazione e costruzione | ARGENTO GROUP',
         'meta_description' => 'Stampi progressivi e stampi per la deformazione a freddo: come si progetta e si prova lo stampo, cosa ne determina i limiti e cosa inviare per un’offerta.',
         'answers' => [
             'parts' => [
                 'h' => 'Quali stampi progettiamo e costruiamo',
-                'body' => "FEPO progetta e costruisce stampi per pressa destinati alla deformazione a freddo della lamiera: stampi progressivi, in cui il nastro attraversa più stazioni fino al pezzo finito, stampi per singole operazioni (tranciatura, foratura, piegatura) e stampi per l’imbutitura a freddo. Questi stampi tagliano e deformano la lamiera in pressa senza riscaldarla; non sono stampi a iniezione per materie plastiche né stampi di fonderia o pressofusione per metalli fusi.\n\nLa progettazione parte dal pezzo: il team di progettazione e simulazione definisce la disposizione del pezzo sul nastro e la sequenza delle operazioni e, dove la forma lo richiede, verifica la deformazione mediante simulazione. La costruzione inizia con la scelta dell’acciaio per utensili, prosegue con il taglio e la lavorazione automatizzati dei componenti e si conclude con i trattamenti termici o chimici necessari.\n\nLo stampo è un investimento una tantum, offerto separatamente dal prezzo al pezzo. L’offerta chiarisce anche a chi appartiene lo stampo, su quale pressa lavora e chi ne cura la manutenzione.",
+                'body' => "FEPO progetta e costruisce stampi per pressa destinati alla deformazione a freddo della lamiera: stampi progressivi, in cui il nastro attraversa più stazioni fino al pezzo finito, stampi per singole operazioni (tranciatura, foratura, piegatura) e stampi per l’imbutitura a freddo. Questi stampi tagliano e deformano la lamiera in pressa senza riscaldarla; non sono stampi a iniezione per materie plastiche né stampi di fonderia o pressofusione per metalli fusi.\n\nLa progettazione parte dal pezzo: il team di progettazione e simulazione definisce la disposizione del pezzo sul nastro e la sequenza delle operazioni e, dove la forma lo richiede, verifica la deformazione mediante simulazione. La costruzione inizia con la scelta dell’acciaio per utensili, prosegue con il taglio e la lavorazione automatizzati dei componenti e si conclude con i trattamenti termici o chimici necessari.\n\nLo stampo è un investimento una tantum, quotato separatamente rispetto al prezzo al pezzo. L’offerta chiarisce anche a chi appartiene lo stampo, su quale pressa lavora e chi ne cura la manutenzione.",
             ],
             'applications' => [
                 'h' => 'Per quali applicazioni',
@@ -267,15 +267,15 @@ return [
                     'Proposta tecnologica: disposizione sul nastro, sequenza delle operazioni e, se necessario, simulazione della deformazione.',
                     'Offerta con il costo dello stampo separato dal prezzo al pezzo.',
                     'Progettazione e costruzione dello stampo: acciaio per utensili, lavorazione, trattamento termico o chimico.',
-                    'Prova dello stampo in pressa e campionatura, misurata e approvata dal cliente.',
+                    'Prova dello stampo in pressa e lotto di prova, misurato e approvato dal cliente.',
                     'Avvio della produzione di serie, controllata secondo il piano concordato.',
                 ],
             ],
             'intake' => [
                 'h' => 'Come il pezzo entra in analisi',
-                'body' => 'Invii il disegno del pezzo e alcuni dati di base. Se non sa ancora se il pezzo richiede uno stampo progressivo o stampi separati, scelga «Ho bisogno di una raccomandazione»: un ingegnere esamina la richiesta e La ricontatta con domande o una proposta.',
+                'body' => 'Invii il disegno del pezzo e alcuni dati di base. Se non sa ancora se il pezzo richiede uno stampo progressivo o stampi separati, scelga «Ho bisogno di un consiglio»: un ingegnere esamina la richiesta e La ricontatta con domande o una proposta.',
                 'files' => 'File accettati: PDF (disegno quotato), STEP/STP (modello 3D), DXF/DWG (contorno). Un disegno riservato può essere inviato in seguito, dopo la firma di un accordo di riservatezza.',
-                'checklist' => ['Materiale e spessore', 'Volume annuo e durata prevista del progetto', 'Tolleranze critiche', 'Pressa su cui lavorerà lo stampo, se di proprietà del cliente', 'Finitura (ad esempio zincatura elettrolitica)', 'Termine richiesto'],
+                'checklist' => ['Materiale e spessore', 'Volume annuo e durata prevista del progetto', 'Tolleranze critiche', 'Pressa su cui lavorerà lo stampo, se è di Sua proprietà', 'Finitura (ad esempio zincatura elettrolitica)', 'Termine richiesto'],
             ],
         ],
     ],

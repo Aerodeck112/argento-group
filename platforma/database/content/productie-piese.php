@@ -153,31 +153,31 @@ return [
 
     'hu' => [
         'slug' => 'fem-alkatresz-gyartas',
-        'nav' => 'Fém alkatrészek sorozatban',
-        'title' => 'Fém alkatrészek sorozatgyártása rajz vagy minta alapján',
-        'lead' => 'Sajtolt, hajlított, mélyhúzott és forgácsolt alkatrészek, kész alkatrészként szállítva. A műszaki rajzból vagy egy fizikai alkatrészből indulunk ki, és a sorozatgyártás előtt próbasorozat készül.',
-        'meta_title' => 'Fém alkatrészek sorozatgyártása | ARGENTO GROUP',
-        'meta_description' => 'Sajtolt, hajlított, mélyhúzott és forgácsolt fém alkatrészek sorozatban, rajz vagy minta alapján. Próbasorozat a sorozat előtt. Küldje el a rajzot elemzésre.',
+        'nav' => 'Fémalkatrészek sorozatban',
+        'title' => 'Fémalkatrészek sorozatgyártása rajz vagy minta alapján',
+        'lead' => 'Sajtolt, hajlított, mélyhúzott és forgácsolt alkatrészek, készre gyártva. A műszaki rajzból vagy egy fizikai alkatrészből indulunk ki, és a sorozatgyártás előtt próbasorozat készül.',
+        'meta_title' => 'Fémalkatrészek sorozatgyártása | ARGENTO GROUP',
+        'meta_description' => 'Sajtolt, hajlított, mélyhúzott és forgácsolt fémalkatrészek sorozatban, rajz vagy minta alapján. Próbasorozat a sorozatgyártás előtt. Küldje el a rajzot elemzésre.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen alkatrészeket gyárthatunk',
-                'body' => "Sorozatgyártású fém alkatrészek, kész alkatrészként szállítva: lemezből sajtolt és hajlított alkatrészek, mélyhúzott alkatrészek (üreges kialakítással, vékony lemez hidegalakításával) és forgácsolt alkatrészek. A kiindulópont lehet műszaki rajz vagy fizikai alkatrész: ha nincs rajz, a műszaki rajzok és a 3D modell az alkatrész alapján készülnek el.\n\nA csoporton belül a sorozatgyártást a Grup Simex végzi. A sajtoló- és hidegalakító szerszámokat a FEPO tervezi és gyártja; ezek présszerszámok, nem fröccsöntő- vagy öntőszerszámok. A galvanikus horganyzást, ha a felületkezelés megköveteli, az ELGAROM végzi.",
+                'body' => "Sorozatgyártású fémalkatrészek, készre gyártva: lemezből sajtolt és hajlított alkatrészek, mélyhúzott alkatrészek (üreges kialakítással, vékony lemez hidegalakításával) és forgácsolt alkatrészek. A kiindulópont lehet műszaki rajz vagy fizikai alkatrész: ha nincs rajz, a műszaki rajzok és a 3D-modell az alkatrész alapján készülnek el.\n\nA csoporton belül a sorozatgyártást a Grup Simex végzi. A sajtoló- és hidegalakító szerszámokat a FEPO tervezi és gyártja; ezek présszerszámok, nem fröccsöntő szerszámok vagy öntőformák. A galvanikus horganyzást, ha a felületkezelés megköveteli, az ELGAROM végzi.",
             ],
             'applications' => [
                 'h' => 'Milyen alkalmazásokhoz',
-                'body' => 'A csoport által bemutatott alkatrésztípusok: napelemes panelek rögzítőelemei (fix és állítható tetőcserép-kampók, rögzítőelemek lapostetőhöz és lemeztetőhöz), gerendapapucsok könnyű és nehéz terhelésre, sarokvasak és összekötő elemek faszerkezeti kötésekhez, mélyhúzott alkatrészek és forgácsolt alkatrészek szerelt egységekhez.',
+                'body' => 'A csoport által bemutatott alkatrésztípusok: napelempanelek rögzítőelemei (fix és állítható tetőcserép-kampók, rögzítőelemek lapostetőhöz és lemeztetőhöz), gerendapapucsok könnyű és nehéz terhelésre, sarokvasak és összekötő elemek faszerkezeti kötésekhez, mélyhúzott alkatrészek és forgácsolt alkatrészek szerelt egységekhez.',
                 'note' => 'A példák alkatrésztípusok, nem ügyfélreferenciák. Az ügyfelek számára megvalósított projekteket külön, kizárólag az ügyfelek hozzájárulásával mutatjuk be.',
             ],
             'limits' => [
                 'h' => 'Milyen határok között',
-                'body' => 'A megvalósíthatóság az alkatrész geometriájától (forma, rádiuszok, húzási mélység, furatok helyzete), az anyagtól és annak vastagságától, az éves mennyiségtől és a sorozatnagyságtól, valamint az előírt felületkezeléstől függ. Sajtolt alkatrészeknél a szerszám költsége megoszlik a sorozat mennyiségén, ezért az éves mennyiség számít az ajánlatban. A határértékeket (alkatrészméret, vastagságok, tűrések) csak a technológus jóváhagyása után tesszük közzé itt. Addig minden megkeresés egyedi műszaki választ kap.',
+                'body' => 'A megvalósíthatóság az alkatrész geometriájától (forma, rádiuszok, húzási mélység, furatok helyzete), az anyagtól és annak vastagságától, az éves mennyiségtől és a sorozatnagyságtól, valamint az előírt felületkezeléstől függ. Sajtolt alkatrészeknél a szerszám költsége megoszlik a sorozat darabszámán, ezért az éves mennyiség számít az ajánlatban. A határértékeket (alkatrészméret, vastagságok, tűrések) csak a technológus jóváhagyása után tesszük közzé itt. Addig minden ajánlatkérés egyedi műszaki választ kap.',
                 'pending' => 'A műszaki értékek validálása folyamatban van.',
             ],
             'verification' => [
                 'h' => 'Hogyan ellenőrizzük az alkatrészt',
                 'body' => 'Minden új alkatrész ugyanazokon a lépéseken megy át a sorozatgyártás előtt:',
                 'steps' => [
-                    'Műszaki rajz: ha fizikai alkatrészből indulunk ki, elkészítjük a műszaki rajzokat és a 3D modellt; ha Önnek már vannak rajzai, közvetlenül az ajánlat következik.',
+                    'Műszaki rajz: ha fizikai alkatrészből indulunk ki, elkészítjük a műszaki rajzokat és a 3D-modellt; ha Önnek már vannak rajzai, közvetlenül az ajánlat következik.',
                     'Ajánlat a kész alkatrész nettó és bruttó tömegének elemzése alapján.',
                     'Műszaki előírás: a részleteket és a műszaki specifikációkat Önnel közösen határozzuk meg és hagyjuk jóvá.',
                     'Próbasorozat, amely alapján az utolsó részleteket az Ön követelményei szerint rögzítjük.',
@@ -185,9 +185,9 @@ return [
                 ],
             ],
             'intake' => [
-                'h' => 'Hogyan kerül az alkatrész elemzésre',
-                'body' => 'Küldje el a rajzot, vagy írja le az Ön birtokában lévő fizikai alkatrészt, néhány alapadattal együtt. Ha még nem tudja, melyik eljárás a megfelelő, válassza a „Javaslatra van szükségem” lehetőséget: egy mérnök áttekinti a megkeresést, és kérdésekkel vagy javaslattal jelentkezik.',
-                'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D modell), DXF/DWG. Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető. Ha nincs rajza, egy fizikai minta is lehet a kiindulópont.',
+                'h' => 'Hogyan indul az alkatrész elemzése',
+                'body' => 'Küldje el a rajzot, vagy írja le az Ön birtokában lévő fizikai alkatrészt, néhány alapadattal együtt. Ha még nem tudja, melyik eljárás a megfelelő, válassza a „Javaslatot kérek” lehetőséget: egy mérnök áttekinti az ajánlatkérést, és kérdésekkel vagy javaslattal jelentkezik.',
+                'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D-modell), DXF/DWG. Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető. Ha nincs rajza, egy fizikai minta is lehet a kiindulópont.',
                 'checklist' => ['Rajz vagy fizikai minta', 'Anyag és vastagság', 'Éves mennyiség és sorozatnagyság', 'Kritikus tűrések', 'Felületkezelés (például galvanikus horganyzás)', 'Kívánt határidő'],
             ],
         ],
@@ -239,12 +239,12 @@ return [
         'slug' => 'produzione-componenti-metallici',
         'nav' => 'Componenti metallici in serie',
         'title' => 'Produzione in serie di componenti metallici, da disegno o campione',
-        'lead' => 'Pezzi tranciati, piegati, imbutiti e lavorati meccanicamente, consegnati come componenti finiti. Partiamo dal vostro disegno tecnico o da un pezzo fisico e, prima della serie, viene realizzato un lotto di prova.',
+        'lead' => 'Pezzi tranciati, piegati, imbutiti e lavorati meccanicamente, consegnati come componenti finiti. Partiamo dal disegno tecnico o da un pezzo fisico e, prima della serie, viene realizzato un lotto di prova.',
         'meta_title' => 'Produzione in serie di componenti metallici | ARGENTO GROUP',
-        'meta_description' => 'Pezzi metallici tranciati, piegati, imbutiti e lavorati in serie, da disegno o campione. Lotto di prova prima della serie. Inviateci il disegno per l’analisi.',
+        'meta_description' => 'Pezzi metallici tranciati, piegati, imbutiti e lavorati in serie, da disegno o campione. Lotto di prova prima della serie. Ci invii il disegno per l’analisi.',
         'answers' => [
             'parts' => [
-                'h' => 'Quali pezzi possiamo produrre',
+                'h' => 'Quali pezzi si possono produrre',
                 'body' => "Componenti metallici in serie, consegnati come pezzi finiti: pezzi tranciati e piegati da lamiera, pezzi imbutiti (con una cavità, ottenuti per deformazione a freddo di lamiera sottile) e pezzi lavorati meccanicamente. Il punto di partenza può essere un disegno tecnico o un pezzo fisico: se il disegno non esiste, i disegni tecnici e il modello 3D vengono ricavati dal pezzo.\n\nAll’interno del gruppo la produzione di serie è eseguita da Grup Simex. Gli stampi di tranciatura e di deformazione a freddo sono progettati e costruiti da FEPO; si tratta di stampi per pressa, non di stampi a iniezione o per fonderia. La zincatura elettrolitica, quando la finitura la richiede, è eseguita da ELGAROM.",
             ],
             'applications' => [
@@ -261,17 +261,17 @@ return [
                 'h' => 'Come verifichiamo il pezzo',
                 'body' => 'Ogni nuovo pezzo attraversa le stesse fasi prima della produzione di serie:',
                 'steps' => [
-                    'Disegno tecnico: se partiamo da un pezzo fisico, realizziamo i disegni tecnici e il modello 3D; se disponete già dei disegni, passiamo direttamente all’offerta.',
+                    'Disegno tecnico: se partiamo da un pezzo fisico, realizziamo i disegni tecnici e il modello 3D; se dispone già dei disegni, passiamo direttamente all’offerta.',
                     'Offerta, basata sull’analisi del peso netto e lordo del pezzo finito.',
-                    'Capitolato: i dettagli e le specifiche tecniche vengono definiti e approvati insieme a voi.',
-                    'Lotto di prova, sulla base del quale si definiscono gli ultimi dettagli secondo i vostri requisiti.',
+                    'Capitolato: i dettagli e le specifiche tecniche vengono definiti e approvati insieme a Lei.',
+                    'Lotto di prova, sulla base del quale si definiscono gli ultimi dettagli secondo i Suoi requisiti.',
                     'Produzione di serie, eseguita secondo le specifiche concordate.',
                 ],
             ],
             'intake' => [
                 'h' => 'Come il pezzo entra in analisi',
-                'body' => 'Inviate il disegno o descrivete il pezzo fisico in vostro possesso, insieme ad alcuni dati di base. Se non conoscete ancora il processo adatto, scegliete «Ho bisogno di una raccomandazione»: un ingegnere esamina la richiesta e vi ricontatta con domande o una proposta.',
-                'files' => 'File accettati: PDF (disegno quotato), STEP/STP (modello 3D), DXF/DWG. Un disegno riservato può essere inviato in seguito, dopo la firma di un accordo di riservatezza. Se non avete un disegno, il punto di partenza può essere un campione fisico.',
+                'body' => 'Invii il disegno o descriva il pezzo fisico in Suo possesso, insieme ad alcuni dati di base. Se non conosce ancora il processo adatto, scelga «Ho bisogno di un consiglio»: un ingegnere esamina la richiesta e La ricontatta con domande o una proposta.',
+                'files' => 'File accettati: PDF (disegno quotato), STEP/STP (modello 3D), DXF/DWG. Un disegno riservato può essere inviato in seguito, dopo la firma di un accordo di riservatezza. Se non dispone di un disegno, il punto di partenza può essere un campione fisico.',
                 'checklist' => ['Disegno o campione fisico', 'Materiale e spessore', 'Volume annuo e dimensione del lotto', 'Tolleranze critiche', 'Finitura (ad esempio zincatura elettrolitica)', 'Termine richiesto'],
             ],
         ],

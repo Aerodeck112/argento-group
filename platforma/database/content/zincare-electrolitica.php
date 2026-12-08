@@ -174,13 +174,13 @@ return [
         'slug' => 'galvanikus-horganyzas',
         'nav' => 'Galvanikus horganyzás',
         'title' => 'Gyengén savas galvanikus horganyzás, függesztve és dobban',
-        'lead' => 'Korrózióvédelem acél alkatrészeken, szabályozott cinkréteg-leválasztással. Az eljárást az ELGAROM végzi Marosvásárhelyen (Târgu Mureș), automatizált soron, passziválással, kis alkatrészeknél top coat bevonattal.',
-        'meta_title' => 'Galvanikus horganyzás függesztve és dobban | ARGENTO GROUP',
-        'meta_description' => 'Gyengén savas galvanikus horganyzás az ELGAROM-nál, Marosvásárhelyen: függesztve vagy dobban, passziválás és top coat. Milyen adatokat küldjön az ajánlathoz.',
+        'lead' => 'Korrózióvédelem acélalkatrészeken, szabályozott cinkréteg-leválasztással. Az eljárást az ELGAROM végzi Marosvásárhelyen (Târgu Mureș), automatizált soron, passziválással, kis alkatrészeknél top coat bevonattal.',
+        'meta_title' => 'Gyengén savas galvanikus horganyzás, Marosvásárhely (Târgu Mureș) | ARGENTO GROUP',
+        'meta_description' => 'Gyengén savas galvanikus horganyzás az ELGAROM-nál, Marosvásárhelyen (Târgu Mureș): függesztve vagy dobban, passziválás és top coat. Milyen adatokat küldjön az ajánlatkéréshez.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen alkatrészek horganyozhatók, és hogyan',
-                'body' => "A galvanikus horganyzás során gyengén savas elektrolitban, elektromos áram segítségével vékony, egyenletes cinkréteg válik le az acél alkatrészekre. A réteg katódosan védi az acélt: a cink az alapfém előtt korrodálódik. Az eljárás eltér a tűzihorganyzástól, amelynél az alkatrészeket olvadt cinkbe merítik.\n\nA függesztett horganyzást nagyobb, összetett geometriájú vagy látható felületű alkatrészeknél alkalmazzák: minden darab külön halad át a fürdőkön, és nem ütközik a többivel. A dobos horganyzás a kis, sorozatgyártott alkatrészeket (kötőelemek, sajtolt alkatrészek, kapcsok) ömlesztve, forgó dobokban kezeli: a forgás minden felületet a fürdőnek tesz ki, és a darabköltség alacsonyabb. Az egymásba akadó vagy egymásba csúszó darabok, a lapjukkal összetapadó vékony, sík alkatrészek, valamint az ütésre érzékeny felületűek általában függesztve kerülnek horganyzásra.\n\nHorganyzás után az alkatrészeket passziválják: a cink felületén kialakuló kémiai konverziós réteg lassítja magának a cinknek a korrózióját. A horganyzott és passzivált kis alkatrészek a centrifugasoron további top coat (lezáró) bevonatot kaphatnak: az alkatrészeket az oldatba merítik, lecsepegtetik, centrifugálják és szárítják, ami tovább növeli a korrózióállóságukat.",
+                'body' => "A galvanikus horganyzás során gyengén savas elektrolitban, elektromos áram segítségével vékony, egyenletes cinkréteg válik le az acélalkatrészekre. A réteg katódosan védi az acélt: a cink az alapfém előtt korrodálódik. Az eljárás eltér a tűzihorganyzástól, amelynél az alkatrészeket olvadt cinkbe merítik.\n\nA függesztett horganyzást nagyobb, összetett geometriájú vagy látható felületű alkatrészeknél alkalmazzák: minden darab külön halad át a fürdőkön, és nem ütközik a többivel. A dobos horganyzás a kis, sorozatgyártott alkatrészeket (kötőelemek, sajtolt alkatrészek, kapcsok) ömlesztve, forgó dobokban kezeli: a forgás minden felületet a fürdőnek tesz ki, és a darabköltség alacsonyabb. Az egymásba akadó vagy egymásba csúszó darabokat, a lapjukkal összetapadó vékony, sík alkatrészeket, valamint az ütésre érzékeny felületű darabokat általában függesztve horganyozzák.\n\nHorganyzás után az alkatrészeket passziválják: a cink felületén kialakuló kémiai konverziós réteg lassítja magának a cinknek a korrózióját. A horganyzott és passzivált kis alkatrészek a centrifugasoron további top coat (lezáró) bevonatot kaphatnak: az alkatrészeket az oldatba merítik, lecsepegtetik, centrifugálják és szárítják, ami tovább növeli a korrózióállóságukat.",
             ],
             'applications' => [
                 'h' => 'Milyen alkalmazásokhoz',
@@ -189,7 +189,7 @@ return [
             ],
             'limits' => [
                 'h' => 'Milyen határok között',
-                'body' => 'Az alábbi táblázat a függesztett alkatrészek megerősített legnagyobb méreteit és egy dob legnagyobb terhelését mutatja. A nagyobb vagy nehezebb alkatrészeket, az edzett vagy nagy szilárdságú acélból készülteket, a különleges rétegvastagságokat, valamint a passziválásra és a top coatra vonatkozó egyedi követelményeket minden megkeresésnél külön ellenőrizzük.',
+                'body' => 'Az alábbi táblázat a függesztett alkatrészek megerősített legnagyobb méreteit és egy dob legnagyobb töltetét mutatja. A nagyobb vagy nehezebb alkatrészeket, az edzett vagy nagy szilárdságú acélból készülteket, a különleges rétegvastagságokat, valamint a passziválásra és a top coatra vonatkozó egyedi követelményeket minden ajánlatkérésnél külön ellenőrizzük.',
                 'pending' => 'A műszaki értékek validálása folyamatban van.',
             ],
             'verification' => [
@@ -204,9 +204,9 @@ return [
                 ],
             ],
             'intake' => [
-                'h' => 'Hogyan kerül az alkatrész elemzésre',
-                'body' => 'A kizárólag horganyzásra vonatkozó megkereséseket közvetlenül az ELGAROM kezeli. Ha az alkatrész a csoporton belül készül, és utána horganyozni kell, a horganyzást ugyanabban a megkeresésben jelezze: így az az ELGAROM-hoz is eljut.',
-                'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D modell) vagy az alkatrész fényképe (JPG, PNG). Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető.',
+                'h' => 'Hogyan indul az alkatrész elemzése',
+                'body' => 'A kizárólag horganyzásra vonatkozó ajánlatkéréseket közvetlenül az ELGAROM kezeli. Ha az alkatrész a csoporton belül készül, és utána horganyozni kell, a horganyzást ugyanabban az ajánlatkérésben jelezze: így a kérés az ELGAROM-hoz is eljut.',
+                'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D-modell) vagy az alkatrész fényképe (JPG, PNG). Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető.',
                 'checklist' => [
                     'Alapanyag (acélminőség; keménység vagy hőkezelés, ha van)',
                     'Egy alkatrész méretei és tömege',
@@ -278,7 +278,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Quali pezzi si possono zincare e come',
-                'body' => "La zincatura elettrolitica deposita sui pezzi in acciaio uno strato di zinco sottile e uniforme, in un bagno debolmente acido e per mezzo della corrente elettrica. Lo strato protegge l’acciaio catodicamente: lo zinco si corrode prima del metallo base. Il processo è diverso dalla zincatura a caldo, in cui i pezzi vengono immersi nello zinco fuso.\n\nLa zincatura a telaio si usa per pezzi più grandi e per pezzi con geometria complessa o superfici a vista: ogni pezzo attraversa i bagni singolarmente e non urta gli altri. A rotobarile si trattano alla rinfusa i piccoli pezzi di serie (elementi di fissaggio, pezzi tranciati, clip): la rotazione espone tutte le superfici e il costo al pezzo è più basso. I pezzi che si agganciano o si incastrano tra loro, i pezzi sottili e piani che aderiscono faccia contro faccia e quelli con superfici sensibili agli urti vanno di norma a telaio.\n\nDopo la zincatura i pezzi vengono passivati: uno strato di conversione chimica sulla superficie dello zinco ne rallenta la corrosione. I piccoli pezzi zincati e passivati possono ricevere in aggiunta un top coat (sigillante) sulla linea di centrifughe: i pezzi vengono immersi nella soluzione, sgocciolati, centrifugati ed essiccati, il che ne aumenta ulteriormente la resistenza alla corrosione.",
+                'body' => "La zincatura elettrolitica deposita sui pezzi in acciaio uno strato di zinco sottile e uniforme, in un bagno debolmente acido e per mezzo della corrente elettrica. Lo strato protegge l’acciaio catodicamente: lo zinco si corrode prima del metallo di base. Il processo è diverso dalla zincatura a caldo, in cui i pezzi vengono immersi nello zinco fuso.\n\nLa zincatura a telaio si usa per pezzi più grandi e per pezzi con geometria complessa o superfici a vista: ogni pezzo attraversa i bagni singolarmente e non urta gli altri. A rotobarile si trattano alla rinfusa i piccoli pezzi di serie (elementi di fissaggio, pezzi tranciati, clip): la rotazione espone tutte le superfici e il costo al pezzo è più basso. I pezzi che si agganciano o si incastrano tra loro, i pezzi sottili e piani che aderiscono faccia contro faccia e quelli con superfici sensibili agli urti vanno di norma a telaio.\n\nDopo la zincatura i pezzi vengono passivati: uno strato di conversione chimica sulla superficie dello zinco ne rallenta la corrosione. I piccoli pezzi zincati e passivati possono ricevere in aggiunta un top coat (sigillante) sulla linea di centrifughe: i pezzi vengono immersi nella soluzione, sgocciolati, centrifugati ed essiccati, il che ne aumenta ulteriormente la resistenza alla corrosione.",
             ],
             'applications' => [
                 'h' => 'Per quali applicazioni',
@@ -303,7 +303,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Come il pezzo entra in analisi',
-                'body' => 'Le richieste di sola zincatura sono gestite direttamente da ELGAROM. Se il pezzo viene prodotto all’interno del gruppo e deve poi essere zincato, indicate la zincatura nella stessa richiesta: arriverà anche a ELGAROM.',
+                'body' => 'Le richieste di sola zincatura sono gestite direttamente da ELGAROM. Se il pezzo viene prodotto all’interno del gruppo e deve poi essere zincato, indichi la zincatura nella stessa richiesta: arriverà anche a ELGAROM.',
                 'files' => 'File accettati: PDF (disegno quotato), STEP/STP (modello 3D) o una foto del pezzo (JPG, PNG). Un disegno riservato può essere inviato in seguito, dopo la firma di un accordo di riservatezza.',
                 'checklist' => [
                     'Materiale base (tipo di acciaio; durezza o trattamento termico, se presente)',
@@ -311,7 +311,7 @@ return [
                     'Quantità e dimensione del lotto',
                     'Spessore di strato richiesto o norma di riferimento',
                     'Requisiti di passivazione e top coat',
-                    'Provenienza dei pezzi: dalla tranciatura del gruppo o forniti da voi',
+                    'Provenienza dei pezzi: dalla tranciatura del gruppo o forniti da Lei',
                 ],
             ],
         ],

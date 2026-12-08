@@ -56,9 +56,9 @@ class GroupSeeder extends Seeder
                 'ro' => ['role' => 'Ștanțare, prelucrări mecanice și producție de piese', 'summary' => 'Ștanțare progresivă, strunjire, frezare și electroeroziune. Compania de bază a grupului.'],
                 'en' => ['role' => 'Stamping, machining and parts production', 'summary' => 'Progressive die stamping, turning, milling and EDM. The group\'s core company.'],
                 'de' => ['role' => 'Stanzen, Zerspanung und Teilefertigung', 'summary' => 'Folgeverbundstanzen, Drehen, Fräsen und Funkenerosion. Das Stammunternehmen der Gruppe.'],
-                'hu' => ['role' => 'Sajtolás, forgácsolás és alkatrészgyártás', 'summary' => 'Progresszív sajtolás, esztergálás, marás és szikraforgácsolás. A csoport alapító vállalata.'],
+                'hu' => ['role' => 'Sajtolás, forgácsolás és alkatrészgyártás', 'summary' => 'Progresszív sajtolás, esztergálás, marás és szikraforgácsolás. A csoport törzsvállalata.'],
                 'bg' => ['role' => 'Щанцоване, механична обработка и производство на детайли', 'summary' => 'Прогресивно щанцоване, струговане, фрезоване и електроерозия. Основната компания на групата.'],
-                'it' => ['role' => 'Tranciatura, lavorazioni meccaniche e produzione di pezzi', 'summary' => 'Tranciatura con stampo progressivo, tornitura, fresatura ed elettroerosione. L\'azienda fondatrice del gruppo.'],
+                'it' => ['role' => 'Tranciatura, lavorazioni meccaniche e produzione di pezzi', 'summary' => 'Tranciatura con stampo progressivo, tornitura, fresatura ed elettroerosione. L\'azienda principale del gruppo.'],
                 'fr' => ['role' => 'Découpage, usinage et production de pièces', 'summary' => 'Découpage-emboutissage en outil à suivre, tournage, fraisage et électroérosion. La société principale du groupe.'],
             ],
         ]);
@@ -72,7 +72,7 @@ class GroupSeeder extends Seeder
                 'de' => ['role' => 'Konstruktion und Bau von Stanzwerkzeugen', 'summary' => 'Konstruiert und baut die Folgeverbundwerkzeuge und Kaltumformwerkzeuge, mit denen die Teile der Gruppe gefertigt werden.'],
                 'hu' => ['role' => 'Sajtolószerszámok tervezése és gyártása', 'summary' => 'Megtervezi és legyártja azokat a progresszív sajtolószerszámokat és hidegalakító szerszámokat, amelyekkel a csoport alkatrészei készülnek.'],
                 'bg' => ['role' => 'Проектиране и изработка на щанци', 'summary' => 'Проектира и изработва прогресивните щанци и инструментите за студено деформиране, с които се произвеждат детайлите на групата.'],
-                'it' => ['role' => 'Progettazione e costruzione di stampi', 'summary' => 'Progetta e costruisce gli stampi progressivi e gli stampi per deformazione a freddo con cui si producono i pezzi del gruppo.'],
+                'it' => ['role' => 'Progettazione e costruzione di stampi', 'summary' => 'Progetta e costruisce gli stampi progressivi e gli altri stampi per la deformazione a freddo con cui si producono i pezzi del gruppo.'],
                 'fr' => ['role' => 'Conception et fabrication d\'outils de presse', 'summary' => 'Conçoit et fabrique les outils à suivre et les outils de formage à froid avec lesquels sont produites les pièces du groupe.'],
             ],
         ]);

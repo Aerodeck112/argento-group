@@ -146,41 +146,41 @@ return [
 
     'hu' => [
         'slug' => 'cnc-megmunkalas',
-        'nav' => 'CNC megmunkálás',
-        'title' => 'CNC megmunkálás: esztergálás és marás',
-        'lead' => 'Rajz szerint esztergált, mart és fúrt alkatrészek, amelyeket a Grup Simex CNC-gépeken gyárt kis és nagy sorozatban: ügyfélmegrendelésekre és kivágó- és alakítószerszámok alkatrészeihez.',
-        'meta_title' => 'CNC megmunkálás: esztergálás és marás | ARGENTO GROUP',
-        'meta_description' => 'CNC esztergálás, marás és fúrás rajz szerint: milyen alkatrészek készülhetnek, milyen adatokat küldjön ajánlatkéréshez, és hogyan validáljuk az alkatrészt.',
+        'nav' => 'CNC-megmunkálás',
+        'title' => 'CNC-megmunkálás: esztergálás és marás',
+        'lead' => 'Rajz szerint esztergált, mart és fúrt alkatrészek, amelyeket a Grup Simex CNC-gépeken gyárt kis- és nagysorozatban: ügyfélmegrendelésekre, valamint sajtoló- és alakítószerszámok elemeihez.',
+        'meta_title' => 'CNC-megmunkálás: esztergálás és marás | ARGENTO GROUP',
+        'meta_description' => 'CNC-esztergálás, -marás és -fúrás rajz szerint: milyen alkatrészek készülhetnek, milyen adatokat küldjön ajánlatkéréshez, és hogyan validáljuk az alkatrészt.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen alkatrészeket gyárthatunk',
-                'body' => "Az esztergálás forgástestekhez illik: tengelyek, perselyek, csapok, karimák, menetes alkatrészek. A marás prizmatikus alkatrészekhez illik: lapok, tartók, házak, zsebekkel, hornyokkal és kontúrokkal ellátott alkatrészek. A fúrás mindkét műveletet kiegészíti átmenő és menetes furatokhoz.\n\nA Grup Simex ezeket a műveleteket az ügyfelek által rendelt alkatrészekhez és a hidegalakító kivágó- és alakítószerszámok alkatrészeihez egyaránt végzi. Fémes és – kérésre – nemfémes anyagokat is megmunkál, kis és nagy sorozatban.",
+                'body' => "Az esztergálás forgástestekhez illik: tengelyek, perselyek, csapok, karimák, menetes alkatrészek. A marás prizmatikus alkatrészekhez illik: lapok, tartók, házak, zsebekkel, hornyokkal és kontúrokkal ellátott alkatrészek. A fúrás mindkét műveletet kiegészíti átmenő és menetes furatokhoz.\n\nA Grup Simex ezeket a műveleteket az ügyfelek által rendelt alkatrészekhez és a hidegalakító sajtoló- és alakítószerszámok elemeihez egyaránt végzi. Fémes és – kérésre – nemfémes anyagokat is megmunkál, kis- és nagysorozatban.",
             ],
             'applications' => [
                 'h' => 'Milyen alkalmazásokhoz',
-                'body' => 'Ipari berendezések és gépek alkatrészei, szerelt egységek mechanikus elemei, fizikai minta alapján gyártott pótalkatrészek, hidegalakító kivágó- és alakítószerszámok alkatrészei.',
-                'note' => 'A csoporton belüli kapcsolódó műveletek – például a szikraforgácsolás a Grup Simexnél és a galvanikus horganyzás az ELGAROM-nál – ugyanabban a megkeresésben megbeszélhetők.',
+                'body' => 'Ipari berendezések és gépek alkatrészei, szerelt egységek mechanikus elemei, fizikai minta alapján gyártott pótalkatrészek, hidegalakító sajtoló- és alakítószerszámok elemei.',
+                'note' => 'A csoporton belüli kapcsolódó műveletek – például a szikraforgácsolás a Grup Simexnél és a galvanikus horganyzás az ELGAROM-nál – ugyanabban az ajánlatkérésben egyeztethetők.',
             ],
             'limits' => [
                 'h' => 'Milyen határok között',
-                'body' => 'A megvalósíthatóság az alkatrész befoglaló méreteitől, az anyagtól, az előírt tűrésektől és felületi érdességtől, valamint a mennyiségtől függ. A határértékeket (legnagyobb méretek, elérhető tűrések) csak a technológus jóváhagyása után tesszük közzé itt; addig minden megkeresés egyedi műszaki választ kap. Ha a rajz köszörült felületeket ír elő, kérjük, jelezze a megkeresésben: ezt a követelményt a többivel együtt vizsgáljuk.',
+                'body' => 'A megvalósíthatóság az alkatrész befoglaló méreteitől, az anyagtól, az előírt tűrésektől és felületi érdességtől, valamint a mennyiségtől függ. A határértékeket (legnagyobb méretek, elérhető tűrések) csak a technológus jóváhagyása után tesszük közzé itt; addig minden ajánlatkérés egyedi műszaki választ kap. Ha a rajz köszörült felületeket ír elő, kérjük, jelezze az ajánlatkérésben: ezt a követelményt a többivel együtt vizsgáljuk.',
                 'pending' => 'A műszaki értékek validálása folyamatban van.',
             ],
             'verification' => [
                 'h' => 'Hogyan ellenőrizzük az alkatrészt',
                 'body' => 'Minden új alkatrész dokumentált lépéseken megy át a sorozatgyártás előtt:',
                 'steps' => [
-                    'A rajz és a követelmények elemzése; ha csak a fizikai alkatrész áll rendelkezésre, ennek alapján elkészül a műszaki rajz és a 3D modell.',
+                    'A rajz és a követelmények elemzése; ha csak a fizikai alkatrész áll rendelkezésre, ennek alapján elkészül a műszaki rajz és a 3D-modell.',
                     'Ajánlat a késztermék nettó és bruttó tömege, valamint a szükséges műveletek alapján.',
                     'Műszaki specifikáció: a részleteket az ügyféllel közösen egyeztetjük és hagyjuk jóvá.',
-                    'Mintasorozat, bemérve; ennek alapján rögzítjük a végső részleteket.',
+                    'Próbasorozat bemérése; ennek alapján rögzítjük a végső részleteket.',
                     'Sorozatgyártás a jóváhagyott specifikáció és az egyeztetett ellenőrzési terv szerint.',
                 ],
             ],
             'intake' => [
-                'h' => 'Hogyan kerül az alkatrész elemzésre',
-                'body' => 'Küldje el a rajzot és néhány alapadatot. Ha csak a fizikai alkatrész van meg, a rajz és a 3D modell ennek alapján elkészíthető. Ha még nem tudja, melyik eljárás a megfelelő, válassza a „Javaslatra van szükségem” lehetőséget: egy mérnök áttekinti a megkeresést, és kérdésekkel vagy javaslattal jelentkezik.',
-                'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D modell), DXF/DWG (2D rajz). Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető.',
+                'h' => 'Hogyan indul az alkatrész elemzése',
+                'body' => 'Küldje el a rajzot és néhány alapadatot. Ha csak a fizikai alkatrész van meg, a rajz és a 3D-modell ennek alapján elkészíthető. Ha még nem tudja, melyik eljárás a megfelelő, válassza a „Javaslatot kérek” lehetőséget: egy mérnök áttekinti az ajánlatkérést, és kérdésekkel vagy javaslattal jelentkezik.',
+                'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D-modell), DXF/DWG (2D rajz). Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető.',
                 'checklist' => ['Anyag (minőség vagy szabvány)', 'Sorozatnagyság és éves mennyiség', 'Kritikus tűrések és felületi érdesség', 'Felületkezelés vagy bevonat (például galvanikus horganyzás)', 'Kívánt határidő'],
             ],
         ],
@@ -232,12 +232,12 @@ return [
         'slug' => 'lavorazioni-cnc',
         'nav' => 'Lavorazioni CNC',
         'title' => 'Lavorazioni CNC: tornitura e fresatura',
-        'lead' => 'Pezzi torniti, fresati e forati a disegno, realizzati da Grup Simex su macchine CNC in piccole e grandi serie: su ordine dei clienti e come componenti per stampi di tranciatura e deformazione.',
+        'lead' => 'Pezzi torniti, fresati e forati a disegno, realizzati da Grup Simex su macchine CNC in piccole e grandi serie: su ordine dei clienti e come componenti per stampi di tranciatura e deformazione a freddo.',
         'meta_title' => 'Lavorazioni CNC: tornitura e fresatura | ARGENTO GROUP',
-        'meta_description' => 'Tornitura, fresatura e foratura CNC a disegno: quali pezzi si possono realizzare, quali dati inviare per un’offerta e come viene validato il pezzo.',
+        'meta_description' => 'Tornitura, fresatura e foratura CNC a disegno: quali pezzi si possono realizzare, quali dati inviare per un’offerta e come viene validato il pezzo. Ci invii il disegno.',
         'answers' => [
             'parts' => [
-                'h' => 'Quali pezzi possiamo produrre',
+                'h' => 'Quali pezzi si possono produrre',
                 'body' => "La tornitura è adatta ai pezzi di rivoluzione: alberi, boccole, perni, flange, particolari filettati. La fresatura è adatta ai pezzi prismatici: piastre, staffe, carter, pezzi con tasche, cave e profili. La foratura completa entrambe le lavorazioni per fori passanti e filettati.\n\nGrup Simex esegue queste lavorazioni sia per pezzi ordinati dai clienti sia per componenti di stampi di tranciatura e deformazione a freddo. Si lavorano materiali metallici e, su richiesta, non metallici, in piccole e grandi serie.",
             ],
             'applications' => [
@@ -247,7 +247,7 @@ return [
             ],
             'limits' => [
                 'h' => 'Entro quali limiti',
-                'body' => 'La fattibilità dipende dall’ingombro del pezzo, dal materiale, dalle tolleranze e dalla rugosità richieste e dalla quantità. I valori limite (dimensioni massime, tolleranze ottenibili) vengono pubblicati qui solo dopo la conferma del tecnologo; fino ad allora ogni richiesta riceve una risposta tecnica individuale. Se il disegno prevede superfici rettificate, indicatelo nella richiesta: il requisito viene valutato insieme agli altri.',
+                'body' => 'La fattibilità dipende dall’ingombro del pezzo, dal materiale, dalle tolleranze e dalla rugosità richieste e dalla quantità. I valori limite (dimensioni massime, tolleranze ottenibili) vengono pubblicati qui solo dopo la conferma del tecnologo; fino ad allora ogni richiesta riceve una risposta tecnica individuale. Se il disegno prevede superfici rettificate, lo indichi nella richiesta: il requisito viene valutato insieme agli altri.',
                 'pending' => 'I valori tecnici sono in fase di validazione.',
             ],
             'verification' => [
@@ -256,14 +256,14 @@ return [
                 'steps' => [
                     'Analisi del disegno e dei requisiti; se è disponibile solo il pezzo fisico, da esso vengono ricavati il disegno tecnico e il modello 3D.',
                     'Offerta basata sul peso netto e lordo del pezzo finito e sulle lavorazioni necessarie.',
-                    'Capitolato tecnico: i dettagli vengono concordati e approvati insieme al cliente.',
-                    'Campionatura, misurata; sulla sua base si definiscono gli ultimi dettagli.',
+                    'Capitolato tecnico: i dettagli e le specifiche tecniche vengono approvati insieme al cliente.',
+                    'Lotto di prova, misurato; sulla sua base si definiscono gli ultimi dettagli.',
                     'Produzione di serie secondo il capitolato approvato e il piano di controllo concordato.',
                 ],
             ],
             'intake' => [
                 'h' => 'Come il pezzo entra in analisi',
-                'body' => 'Inviate il disegno e alcuni dati di base. Se disponete solo del pezzo fisico, il disegno e il modello 3D possono essere ricavati da esso. Se non conoscete ancora il processo adatto, scegliete «Ho bisogno di una raccomandazione»: un ingegnere esamina la richiesta e vi ricontatta con domande o una proposta.',
+                'body' => 'Invii il disegno e alcuni dati di base. Se dispone solo del pezzo fisico, il disegno e il modello 3D possono essere ricavati da esso. Se non conosce ancora il processo adatto, scelga «Ho bisogno di un consiglio»: un ingegnere esamina la richiesta e La ricontatta con domande o una proposta.',
                 'files' => 'File accettati: PDF (disegno quotato), STEP/STP (modello 3D), DXF/DWG (disegno 2D). Un disegno riservato può essere inviato in seguito, dopo la firma di un accordo di riservatezza.',
                 'checklist' => ['Materiale (qualità o norma)', 'Dimensione del lotto e fabbisogno annuo', 'Tolleranze critiche e rugosità', 'Finitura o rivestimento (ad esempio zincatura elettrolitica)', 'Termine richiesto'],
             ],

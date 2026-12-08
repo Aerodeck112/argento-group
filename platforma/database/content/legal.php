@@ -385,7 +385,7 @@ Személyes adatokkal kapcsolatos bármilyen kérdésével ezen a címen fordulha
 
 ## Milyen adatokat kezelünk
 
-- **Árajánlatkérések és üzenetek:** név, cég, e-mail-cím, telefonszám, szállítási ország, a weboldal nyelve, az alkatrész leírása, a megadott műszaki adatok és a feltöltött fájlok (rajzok, 3D-modellek, fényképek).
+- **Ajánlatkérések és üzenetek:** név, cég, e-mail-cím, telefonszám, szállítási ország, a weboldal nyelve, az alkatrész leírása, a megadott műszaki adatok és a feltöltött fájlok (rajzok, 3D-modellek, fényképek).
 - **További levelezés:** a mérnökeinkkel és az értékesítési csapattal az Ön ajánlatkérésével kapcsolatban váltott üzenetek.
 - **Műszaki adatok:** az IP-cím, amelyet kizárólag álnevesített formában (kriptográfiai lenyomatként) őrzünk meg a visszaélések elleni védelem érdekében, valamint a böngésző típusa.
 - **Statisztika és marketing:** csak akkor, ha Ön a cookie-sávban hozzájárulását adja (lásd a Cookie-szabályzatot).
@@ -412,9 +412,9 @@ A rajzokat, a 3D-modelleket és az egyéb fájlokat a szerverünkön, a nyilván
 
 ## Kinek továbbítjuk az adatokat
 
-- **A csoport vállalatai:** az ajánlatkérés ahhoz a vállalathoz kerül, amely a kért folyamatot végzi (GRUP SIMEX SRL, FEPO vagy ELGAROM). Ha az alkatrészhez több folyamat szükséges, például stancolás és horganyzás, az ajánlatkérést a többi érintett vállalat is látja, de csak a saját részére vonatkozóan.
+- **A csoport vállalatai:** az ajánlatkérés ahhoz a vállalathoz kerül, amely a kívánt eljárást végzi (GRUP SIMEX SRL, FEPO vagy ELGAROM). Ha az alkatrészhez több eljárás szükséges, például sajtolás és horganyzás, az ajánlatkérést a többi érintett vállalat is látja, de csak a saját részére vonatkozóan.
 - **Szolgáltatóink:** a weboldal és az adatbázis tárhelyszolgáltatása, valamint az e-mail-szolgáltatás. Ők az adatokat kizárólag a mi utasításaink szerint, szerződés alapján kezelik.
-- **Google** (Google Ireland Limited), csak ha Ön elfogadja a statisztikai vagy marketing cookie-kat.
+- **Google** (Google Ireland Limited), csak ha Ön elfogadja a statisztikai vagy marketingcélú cookie-kat.
 - **Anthropic** (a nyelvi modell szolgáltatója), csak ha a virtuális asszisztens aktív, és Ön használja.
 - **Hatóságok**, csak ha jogszabály kötelez minket erre.
 
@@ -438,7 +438,7 @@ A Google és az Anthropic az Egyesült Államokban is kezelhet adatokat. Az adat
 
 Önt megilleti a hozzáférés, a helyesbítés, a törlés, az adatkezelés korlátozása és az adathordozhatóság joga, valamint a jogos érdeken alapuló adatkezeléssel szembeni tiltakozás joga. Hozzájárulását bármikor visszavonhatja; ez nem érinti a visszavonás előtt végzett adatkezelést.
 
-Írjon nekünk ide: {{dpo}}. Legfeljebb egy hónapon belül válaszolunk. Adatai védelme érdekében előfordulhat, hogy megkérjük, erősítse meg, hogy a kérelem Öntől származik.
+Írjon nekünk ide: {{dpo}}. Legkésőbb egy hónapon belül válaszolunk. Adatai védelme érdekében előfordulhat, hogy megkérjük, erősítse meg, hogy a kérelem Öntől származik.
 
 Panaszt nyújthat be a román adatvédelmi hatóságnál (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, vagy annak az államnak a felügyeleti hatóságánál, ahol Ön lakik vagy dolgozik.
 
@@ -453,7 +453,7 @@ MD,
         'cookies' => <<<'MD'
 Utolsó frissítés: 2026. december 8.
 
-A cookie-k (sütik) a böngésző által mentett kis fájlok. Az ARGENTO GROUP weboldala feltétlenül szükséges cookie-kat, valamint – kizárólag az Ön hozzájárulásával – statisztikai és marketing cookie-kat használ. Az adatkezelő: {{company}}.
+A cookie-k (sütik) a böngésző által mentett kis fájlok. Az ARGENTO GROUP weboldala feltétlenül szükséges cookie-kat, valamint – kizárólag az Ön hozzájárulásával – statisztikai és marketingcélú cookie-kat használ. Az adatkezelő: {{company}}.
 
 ## Feltétlenül szükséges cookie-k
 
@@ -475,7 +475,7 @@ Ha elfogadja őket, a Google Analytics 4 megmutatja nekünk, hogyan használják
 |---|---|---|
 | _ga, _ga_* | Google Ireland Limited | legfeljebb 2 év |
 
-## Marketing cookie-k (opcionális)
+## Marketingcélú cookie-k (opcionális)
 
 Ha elfogadja őket, a Google Ads méri, hogy egy kampány eredményezett-e ajánlatkérést.
 
@@ -623,10 +623,10 @@ Per qualsiasi domanda sui dati personali può scriverci all'indirizzo {{dpo}}. P
 
 ## Quali dati trattiamo
 
-- **Richieste di offerta e messaggi:** nome, azienda, email, telefono, paese di consegna, lingua del sito, descrizione del particolare, dati tecnici inseriti e file caricati (disegni, modelli 3D, fotografie).
+- **Richieste di offerta e messaggi:** nome, azienda, email, telefono, paese di consegna, lingua del sito, descrizione del pezzo, dati tecnici inseriti e file caricati (disegni, modelli 3D, fotografie).
 - **Corrispondenza successiva:** i messaggi scambiati con i nostri ingegneri e con l'ufficio commerciale in merito alla Sua richiesta.
 - **Dati tecnici:** l'indirizzo IP, conservato solo in forma pseudonimizzata (impronta crittografica) per la protezione contro gli abusi, e il tipo di browser.
-- **Statistiche e marketing:** solo se presta il consenso nel banner dei cookie (si veda la Cookie policy).
+- **Statistiche e marketing:** solo se presta il consenso nel banner dei cookie (si veda l'Informativa sui cookie).
 - **Assistente virtuale:** se l'assistente è visualizzato sul sito e Lei lo utilizza, i messaggi che vi scrive.
 
 Non Le chiediamo dati sensibili. La preghiamo di non includerli nei messaggi o nei file.
@@ -650,7 +650,7 @@ I disegni, i modelli 3D e gli altri file sono conservati sul nostro server, al d
 
 ## A chi comunichiamo i dati
 
-- **Società del gruppo:** la richiesta arriva alla società che esegue la lavorazione richiesta (GRUP SIMEX SRL, FEPO o ELGAROM). Se il particolare richiede più lavorazioni, ad esempio tranciatura e zincatura, la richiesta è visibile anche alle altre società coinvolte, solo per la parte di loro competenza.
+- **Società del gruppo:** la richiesta arriva alla società che esegue la lavorazione richiesta (GRUP SIMEX SRL, FEPO o ELGAROM). Se il pezzo richiede più lavorazioni, ad esempio tranciatura e zincatura, la richiesta è visibile anche alle altre società coinvolte, solo per la parte di loro competenza.
 - **I nostri fornitori:** hosting del sito e del database, servizio email. Trattano i dati solo secondo le nostre istruzioni, sulla base di un contratto.
 - **Google** (Google Ireland Limited), solo se accetta i cookie statistici o di marketing.
 - **Anthropic** (fornitore del modello linguistico), solo se l'assistente virtuale è attivo e Lei lo utilizza.
@@ -723,9 +723,9 @@ Se li accetta, Google Ads misura se una campagna ha generato una richiesta.
 
 ## Come modificare la Sua scelta
 
-Utilizzi il link “Preferenze cookie” in fondo a ogni pagina. Se revoca il consenso, cancelliamo i cookie di Google da questo dominio. Può inoltre cancellarli in qualsiasi momento dalle impostazioni del browser.
+Utilizzi il link «Preferenze cookie» in fondo a ogni pagina. Se revoca il consenso, cancelliamo i cookie di Google da questo dominio. Può inoltre cancellarli in qualsiasi momento dalle impostazioni del browser.
 
-Per il trattamento dei dati in generale, consulti l'Informativa privacy oppure ci scriva all'indirizzo {{dpo}}.
+Per il trattamento dei dati in generale, consulti l'Informativa sulla privacy oppure ci scriva all'indirizzo {{dpo}}.
 MD,
     ],
     'fr' => [

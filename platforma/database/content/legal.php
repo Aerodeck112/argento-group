@@ -736,7 +736,7 @@ La présente politique explique quelles données personnelles nous traitons lors
 
 ## Qui est le responsable du traitement
 
-Le responsable du traitement est {{company}}, dont le siège social est situé à l’adresse {{legal_address}}, Roumanie. ARGENTO GROUP est la marque sous laquelle GRUP SIMEX SRL présente, avec FEPO et ELGAROM, les services du groupe.
+Le responsable du traitement est {{company}}, dont le siège social est situé à l'adresse {{legal_address}}, Roumanie. ARGENTO GROUP est la marque sous laquelle GRUP SIMEX SRL présente, avec FEPO et ELGAROM, les services du groupe.
 
 Pour toute question relative aux données personnelles, vous pouvez nous écrire à {{dpo}}. Pour les demandes commerciales, utilisez {{email}}.
 
@@ -801,7 +801,7 @@ Vous pouvez introduire une réclamation auprès de l'autorité roumaine de prote
 
 ## Sécurité
 
-Nous utilisons une connexion chiffrée (HTTPS), un accès par rôles avec authentification à deux facteurs pour l'équipe, des fichiers stockés en dehors de la zone publique, un journal des accès et des sauvegardes chiffrées.
+Nous utilisons une connexion chiffrée (HTTPS), un contrôle d'accès par rôles avec authentification à deux facteurs pour l'équipe, des fichiers stockés en dehors de la zone publique, un journal des accès et des sauvegardes chiffrées.
 
 ## Modifications
 

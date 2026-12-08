@@ -59,7 +59,7 @@ class GroupSeeder extends Seeder
                 'hu' => ['role' => 'Sajtolás, forgácsolás és alkatrészgyártás', 'summary' => 'Progresszív sajtolás, esztergálás, marás és szikraforgácsolás. A csoport alapító vállalata.'],
                 'bg' => ['role' => 'Щанцоване, механична обработка и производство на детайли', 'summary' => 'Прогресивно щанцоване, струговане, фрезоване и електроерозия. Основната компания на групата.'],
                 'it' => ['role' => 'Tranciatura, lavorazioni meccaniche e produzione di pezzi', 'summary' => 'Tranciatura con stampo progressivo, tornitura, fresatura ed elettroerosione. L\'azienda fondatrice del gruppo.'],
-                'fr' => ['role' => 'Découpage, usinage et production de pièces', 'summary' => 'Découpage-emboutissage en outil à suivre, tournage, fraisage et électroérosion. L\'entreprise fondatrice du groupe.'],
+                'fr' => ['role' => 'Découpage, usinage et production de pièces', 'summary' => 'Découpage-emboutissage en outil à suivre, tournage, fraisage et électroérosion. La société principale du groupe.'],
             ],
         ]);
         $fepo = Company::create([

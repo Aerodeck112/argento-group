@@ -286,7 +286,7 @@ return [
         'title' => 'Conception et fabrication d’outils de presse pour la déformation à froid',
         'lead' => 'Outils à suivre et outils de déformation à froid, conçus et fabriqués par FEPO pour votre pièce en tôle : de la mise en bande et de la simulation jusqu’aux essais sur presse.',
         'meta_title' => 'Conception et fabrication d’outils à suivre | ARGENTO GROUP',
-        'meta_description' => 'Outils à suivre et outils de déformation à froid : comment l’outil est conçu et essayé, ce qui en fixe les limites et quoi envoyer pour un devis.',
+        'meta_description' => 'Outils à suivre et outils de déformation à froid : comment l’outil est conçu et essayé, ce qui en fixe les limites et ce qu’il faut envoyer pour un devis.',
         'answers' => [
             'parts' => [
                 'h' => 'Quels outils nous concevons et fabriquons',
@@ -299,7 +299,7 @@ return [
             ],
             'limits' => [
                 'h' => 'Dans quelles limites',
-                'body' => 'Ce qui est réalisable dépend de la taille de la pièce, de la matière et de l’épaisseur de la tôle, du nombre d’opérations nécessaires et de la capacité de la presse sur laquelle l’outil travaillera (force, dimensions de la table, course). Les valeurs ne sont publiées ici qu’après confirmation par le technologue. D’ici là, chaque demande reçoit une réponse technique individuelle.',
+                'body' => 'Ce qui est réalisable dépend de la taille de la pièce, de la matière et de l’épaisseur de la tôle, du nombre d’opérations nécessaires et de la capacité de la presse sur laquelle l’outil travaillera (force, dimensions de la table, course). Les valeurs ne sont publiées ici qu’après confirmation par l’ingénieur méthodes. D’ici là, chaque demande reçoit une réponse technique individuelle.',
                 'pending' => 'Les valeurs techniques sont en cours de validation.',
             ],
             'verification' => [
@@ -310,12 +310,12 @@ return [
                     'Proposition de gamme : mise en bande, séquence des opérations et, si nécessaire, simulation de la déformation.',
                     'Devis avec le coût de l’outil séparé du prix à la pièce.',
                     'Conception et fabrication de l’outil : acier à outils, usinage, traitement thermique ou chimique.',
-                    'Essais de l’outil sur presse et lot d’échantillons, mesuré et validé par le client.',
-                    'Lancement de la série, contrôlée selon le plan de surveillance convenu.',
+                    'Essais de l’outil sur presse et présérie, mesurée et validée par le client.',
+                    'Lancement en série, avec contrôle selon le plan de surveillance convenu.',
                 ],
             ],
             'intake' => [
-                'h' => 'Comment votre pièce entre en analyse',
+                'h' => 'Comment votre pièce est prise en charge',
                 'body' => 'Envoyez le plan de la pièce et quelques données de base. Si vous ne savez pas encore si la pièce demande un outil à suivre ou des outils séparés, choisissez « J’ai besoin d’une recommandation » : un ingénieur examine la demande et revient vers vous avec des questions ou une proposition.',
                 'files' => 'Fichiers acceptés : PDF (plan coté), STEP/STP (modèle 3D), DXF/DWG (contour). Un plan confidentiel peut être envoyé plus tard, après signature d’un accord de confidentialité.',
                 'checklist' => ['Matière et épaisseur', 'Volume annuel et durée prévue du projet', 'Tolérances critiques', 'Presse sur laquelle l’outil travaillera, si elle vous appartient', 'Finition (par exemple zingage électrolytique)', 'Délai souhaité'],

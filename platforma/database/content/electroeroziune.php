@@ -288,11 +288,11 @@ return [
             'applications' => [
                 'h' => 'Pour quelles applications',
                 'body' => 'Composants d’outils de découpage et de formage à froid (matrices, poinçons, inserts), outillages et montages, pièces en matériaux durs ou traités thermiquement, pièces unitaires et petites séries aux contours complexes.',
-                'note' => 'L’expérience démontrée, avec projets et clients, est présentée séparément sur la page Projets, uniquement avec l’accord des clients.',
+                'note' => 'Les réalisations, avec projets et clients, sont présentées séparément sur la page Projets, uniquement avec l’accord des clients.',
             ],
             'limits' => [
                 'h' => 'Dans quelles limites',
-                'body' => 'La faisabilité dépend de quelques facteurs : la matière doit être conductrice d’électricité ; la hauteur et l’encombrement de la pièce doivent tenir dans la zone de travail de la machine ; la complexité du contour (rayons intérieurs, angles de dépouille, détails fins) oriente le choix entre fil et enfonçage ; les exigences de surface et de précision déterminent le nombre de passes et la durée d’usinage. Les valeurs limites ne sont publiées ici qu’après confirmation par le technologue. D’ici là, chaque demande reçoit une réponse technique individuelle.',
+                'body' => 'La faisabilité dépend de quelques facteurs : la matière doit être conductrice d’électricité ; la hauteur et l’encombrement de la pièce doivent tenir dans la zone de travail de la machine ; la complexité du contour (rayons intérieurs, angles de dépouille, détails fins) oriente le choix entre fil et enfonçage ; les exigences de surface et de précision déterminent le nombre de passes et la durée d’usinage. Les valeurs limites ne sont publiées ici qu’après confirmation par l’ingénieur méthodes. D’ici là, chaque demande reçoit une réponse technique individuelle.',
                 'pending' => 'Les valeurs techniques sont en cours de validation.',
             ],
             'verification' => [
@@ -307,7 +307,7 @@ return [
                 ],
             ],
             'intake' => [
-                'h' => 'Comment votre pièce entre en analyse',
+                'h' => 'Comment votre pièce est prise en charge',
                 'body' => 'Envoyez le plan et quelques données de base. Si vous ne connaissez pas encore le procédé adapté, choisissez « J’ai besoin d’une recommandation » : un ingénieur examine la demande et revient vers vous avec des questions ou une proposition.',
                 'files' => 'Fichiers acceptés : PDF (plan coté), STEP/STP (modèle 3D), DXF/DWG (contour). Un plan confidentiel peut être envoyé plus tard, après signature d’un accord de confidentialité.',
                 'checklist' => ['Matière et état (par exemple trempé)', 'Quantité et taille de lot', 'Cotes et tolérances critiques', 'Exigences de surface', 'Délai souhaité'],

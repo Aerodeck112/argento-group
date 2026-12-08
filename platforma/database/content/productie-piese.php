@@ -287,7 +287,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Quelles pièces nous pouvons produire',
-                'body' => "Des pièces métalliques en série, livrées comme composants finis : pièces découpées et pliées en tôle, pièces embouties (avec une cavité, obtenues par formage à froid de tôle mince) et pièces usinées. Le point de départ peut être un plan technique ou une pièce physique : en l’absence de plan, les plans techniques et le modèle 3D sont établis d’après la pièce.\n\nAu sein du groupe, la production de série est réalisée par Grup Simex. Les outils de découpe et de formage à froid sont conçus et fabriqués par FEPO ; il s’agit d’outils de presse, et non de moules d’injection ou de fonderie. Le zingage électrolytique, lorsque la finition l’exige, est réalisé par ELGAROM.",
+                'body' => "Des pièces métalliques en série, livrées comme composants finis : pièces découpées et pliées en tôle, pièces embouties (avec une cavité, obtenues par formage à froid de tôle mince) et pièces usinées. Le point de départ peut être un plan technique ou une pièce physique : en l’absence de plan, les plans techniques et le modèle 3D sont établis d’après la pièce.\n\nAu sein du groupe, la production de série est réalisée par Grup Simex. Les outils de découpage et de formage à froid sont conçus et fabriqués par FEPO ; il s’agit d’outils de presse, et non de moules d’injection ou de fonderie. Le zingage électrolytique, lorsque la finition l’exige, est réalisé par ELGAROM.",
             ],
             'applications' => [
                 'h' => 'Pour quelles applications',
@@ -296,7 +296,7 @@ return [
             ],
             'limits' => [
                 'h' => 'Dans quelles limites',
-                'body' => 'La faisabilité dépend de la géométrie de la pièce (forme, rayons, profondeur d’emboutissage, position des trous), de la matière et de son épaisseur, du volume annuel et de la taille de lot, ainsi que de la finition demandée. Pour les pièces découpées, le coût de l’outil est réparti sur le volume de la série ; le volume annuel compte donc dans le devis. Les valeurs limites (encombrement, épaisseurs, tolérances) ne sont publiées ici qu’après confirmation par le technologue. D’ici là, chaque demande reçoit une réponse technique individuelle.',
+                'body' => 'La faisabilité dépend de la géométrie de la pièce (forme, rayons, profondeur d’emboutissage, position des trous), de la matière et de son épaisseur, du volume annuel et de la taille de lot, ainsi que de la finition demandée. Pour les pièces découpées, le coût de l’outil est réparti sur le volume de la série ; le volume annuel compte donc dans le devis. Les valeurs limites (encombrement, épaisseurs, tolérances) ne sont publiées ici qu’après confirmation par l’ingénieur méthodes. D’ici là, chaque demande reçoit une réponse technique individuelle.',
                 'pending' => 'Les valeurs techniques sont en cours de validation.',
             ],
             'verification' => [
@@ -311,7 +311,7 @@ return [
                 ],
             ],
             'intake' => [
-                'h' => 'Comment votre pièce entre en analyse',
+                'h' => 'Comment votre pièce est prise en charge',
                 'body' => 'Envoyez le plan ou décrivez la pièce physique dont vous disposez, avec quelques données de base. Si vous ne connaissez pas encore le procédé adapté, choisissez « J’ai besoin d’une recommandation » : un ingénieur examine la demande et revient vers vous avec des questions ou une proposition.',
                 'files' => 'Fichiers acceptés : PDF (plan coté), STEP/STP (modèle 3D), DXF/DWG. Un plan confidentiel peut être envoyé plus tard, après signature d’un accord de confidentialité. Si vous n’avez pas de plan, une pièce physique (échantillon) peut servir de point de départ.',
                 'checklist' => ['Plan ou échantillon physique', 'Matière et épaisseur', 'Volume annuel et taille de lot', 'Tolérances critiques', 'Finition (par exemple zingage électrolytique)', 'Délai souhaité'],

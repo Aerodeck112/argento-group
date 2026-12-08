@@ -326,7 +326,7 @@ return [
         'meta_description' => 'Zingage électrolytique faiblement acide chez ELGAROM, Târgu Mureș : à l’attache ou au tonneau, passivation et top coat. Quelles données envoyer pour un devis.',
         'answers' => [
             'parts' => [
-                'h' => 'Quelles pièces peuvent être zinguées, et comment',
+                'h' => 'Quelles pièces peuvent être zinguées et comment',
                 'body' => "Le zingage électrolytique dépose sur les pièces en acier une couche de zinc fine et régulière, dans un bain faiblement acide et sous l’effet du courant électrique. La couche protège l’acier de manière cathodique : le zinc se corrode avant le métal de base. Le procédé se distingue de la galvanisation à chaud, dans laquelle les pièces sont plongées dans du zinc fondu.\n\nLe zingage à l’attache convient aux pièces plus grandes ainsi qu’aux pièces à géométrie complexe ou à surfaces visibles : chaque pièce traverse les bains individuellement et ne heurte pas les autres. Au tonneau, les petites pièces de série (éléments de fixation, pièces découpées, clips) sont traitées en vrac dans des tonneaux rotatifs : la rotation expose toutes les faces et le coût à la pièce est plus faible. Les pièces qui s’accrochent ou s’emboîtent entre elles, les pièces minces et plates qui se collent face contre face et celles dont la surface est sensible aux chocs passent généralement à l’attache.\n\nAprès le zingage, les pièces sont passivées : une couche de conversion chimique formée à la surface du zinc ralentit la corrosion du zinc lui-même. Les petites pièces zinguées et passivées peuvent recevoir en plus un top coat (finition de scellement) sur la ligne de centrifugeuses : les pièces sont immergées dans la solution, égouttées, centrifugées puis séchées, ce qui augmente encore leur résistance à la corrosion.",
             ],
             'applications' => [
@@ -351,7 +351,7 @@ return [
                 ],
             ],
             'intake' => [
-                'h' => 'Comment votre pièce entre en analyse',
+                'h' => 'Comment votre pièce est prise en charge',
                 'body' => 'Les demandes portant uniquement sur le zingage sont traitées directement par ELGAROM. Si la pièce est fabriquée au sein du groupe et doit ensuite être zinguée, mentionnez le zingage dans la même demande : elle parviendra aussi à ELGAROM.',
                 'files' => 'Fichiers acceptés : PDF (plan coté), STEP/STP (modèle 3D) ou une photo de la pièce (JPG, PNG). Un plan confidentiel peut être envoyé plus tard, après signature d’un accord de confidentialité.',
                 'checklist' => [

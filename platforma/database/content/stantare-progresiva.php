@@ -371,19 +371,19 @@ return [
 
     'fr' => [
         'slug' => 'decoupage-outil-a-suivre',
-        'nav' => 'Découpage outil à suivre',
+        'nav' => 'Découpage en outil à suivre',
         'title' => 'Découpage-emboutissage en outil à suivre, à partir de bande',
         'lead' => 'Des pièces métalliques de série réalisées dans un seul outil à plusieurs postes : la bande avance d’un pas à chaque course de la presse et la pièce finie sort du dernier poste.',
-        'meta_title' => 'Découpage outil à suivre en Roumanie – pièces découpées en série | ARGENTO GROUP',
+        'meta_title' => 'Découpage en outil à suivre en Roumanie – pièces découpées en série | ARGENTO GROUP',
         'meta_description' => 'Découpage-emboutissage en outil à suivre à partir de bande : quelles pièces s’y prêtent, quelles données envoyer pour un devis et comment la pièce est validée avant la série. Envoyez votre plan.',
         'answers' => [
             'parts' => [
                 'h' => 'Quelles pièces nous pouvons produire',
-                'body' => "Le découpage en outil à suivre convient aux pièces planes ou pliées obtenues à partir de bande : supports et consoles, clips, équerres, crochets, plaques avec trous et découpes, pièces avec emboutis peu profonds ou nervures de rigidité.\n\nLe procédé devient rentable lorsque la géométrie se répète en série : le coût de l’outil est réparti sur le volume et chaque course de la presse produit une pièce.",
+                'body' => "Le découpage en outil à suivre convient aux pièces planes ou pliées obtenues à partir de bande : supports et consoles, clips, équerres, crochets, plaques avec trous et découpes, pièces avec emboutis peu profonds ou nervures de raidissement.\n\nLe procédé devient rentable lorsque la géométrie se répète en série : le coût de l’outil est réparti sur le volume et chaque course de la presse produit une pièce.",
             ],
             'applications' => [
                 'h' => 'Pour quelles applications',
-                'body' => 'Pièces de fixation et de montage, composants pour structures et équipements, pièces pour sous-ensembles soudés ou assemblés.',
+                'body' => 'Pièces de fixation et de montage, composants pour structures et équipements, pièces pour sous-ensembles soudés ou assemblés ultérieurement.',
                 'note' => 'Les secteurs ci-dessous sont nos secteurs cibles. Les projets et les clients ne sont présentés qu’avec leur accord.',
             ],
             'limits' => [
@@ -398,12 +398,12 @@ return [
                     'Analyse du plan et des exigences (matière, tolérances critiques, volume annuel).',
                     'Proposition de gamme : mise en bande et séquence des opérations.',
                     'Devis avec le coût de l’outil séparé du prix à la pièce.',
-                    'Lot d’échantillons, mesuré et validé par le client.',
+                    'Présérie, mesurée et validée par le client.',
                     'Production de série, contrôlée selon le plan de surveillance convenu.',
                 ],
             ],
             'intake' => [
-                'h' => 'Comment votre pièce entre en analyse',
+                'h' => 'Comment votre pièce est prise en charge',
                 'body' => 'Envoyez le plan et quelques données de base. Si vous ne connaissez pas encore le procédé adapté, choisissez « J’ai besoin d’une recommandation » : un ingénieur examine la demande et revient vers vous avec des questions ou une proposition.',
                 'files' => 'Fichiers acceptés : PDF (plan coté), STEP/STP (modèle 3D), DXF/DWG (contour). Un plan confidentiel peut être envoyé plus tard, après signature d’un accord de confidentialité.',
                 'checklist' => ['Matière et épaisseur', 'Volume annuel et taille de lot', 'Tolérances critiques', 'Finition (par exemple zingage électrolytique)', 'Délai souhaité'],
@@ -412,11 +412,11 @@ return [
         'sectors' => ['Automobile', 'Bâtiment et équipements techniques', 'Machines agricoles', 'Équipements électriques'],
         'demo' => [
             'title' => 'Du plan à la pièce finie',
-            'label' => 'Pièce illustrative',
+            'label' => 'Pièce d’illustration',
             'label_note' => 'La console de cette démonstration est un exemple générique, pas une pièce produite pour un client. Elle sera remplacée par une pièce réelle après validation par l’usine.',
             'stages' => [
                 ['title' => 'Plan et conception', 'sees' => 'Le contour 2D se superpose à la pièce 3D. Sélectionnez une caractéristique pour la voir sur la pièce.', 'learns' => 'Ce qu’il faut envoyer pour l’évaluation : plan coté (PDF), modèle 3D (STEP), matière, épaisseur et volume.'],
-                ['title' => 'Construction de l’outil', 'sees' => 'Vue éclatée : poinçons, matrice, colonnes de guidage et dévêtisseur. Refermez l’ensemble dans le bon ordre.', 'learns' => 'La conception et la fabrication de l’outil à suivre font partie du devis, comme investissement unique séparé du prix à la pièce.'],
+                ['title' => 'Construction de l’outil', 'sees' => 'Vue éclatée : poinçons, matrice, colonnes de guidage et dévêtisseur. Refermez l’ensemble dans le bon ordre.', 'learns' => 'La conception et la fabrication de l’outil à suivre font partie du devis, en tant qu’investissement unique, distinct du prix à la pièce.'],
                 ['title' => 'Découpage en outil à suivre', 'sees' => 'La bande avance d’un pas après chaque ouverture de la presse. Tous les postes travaillent simultanément ; la pièce mise en évidence passe par le poinçonnage, le grugeage et le pliage jusqu’à la séparation.', 'learns' => 'La géométrie, le volume annuel et la taille de lot déterminent si le découpage en outil à suivre est le bon procédé.'],
                 ['title' => 'Finition et contrôle', 'sees' => 'Si la finition l’exige, la pièce part en zingage électrolytique chez ELGAROM. Comparez la surface avant et après, puis l’exemple d’un contrôle documenté.', 'learns' => 'Qui réalise la finition et ce qu’il faut préciser dans la demande : type de revêtement et exigences de protection contre la corrosion.'],
             ],

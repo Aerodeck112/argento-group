@@ -280,7 +280,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Quelles pièces nous pouvons produire',
-                'body' => "Le tournage convient aux pièces de révolution : arbres, bagues, axes, brides, pièces filetées. Le fraisage convient aux pièces prismatiques : plaques, supports, carters, pièces avec poches, rainures et contours. Le perçage complète les deux opérations pour les trous débouchants et taraudés.\n\nGrup Simex réalise ces opérations aussi bien pour des pièces commandées par les clients que pour des composants d’outils de découpage et de formage à froid. Sont usinés des matériaux métalliques et, sur demande, non métalliques, en petites et grandes séries.",
+                'body' => "Le tournage convient aux pièces de révolution : arbres, bagues, axes, brides, pièces filetées. Le fraisage convient aux pièces prismatiques : plaques, supports, carters, pièces avec poches, rainures et contours. Le perçage complète les deux opérations pour les trous débouchants et taraudés.\n\nGrup Simex réalise ces opérations aussi bien pour des pièces commandées par les clients que pour des composants d’outils de découpage et de formage à froid. Nous usinons des matériaux métalliques et, sur demande, non métalliques, en petites et grandes séries.",
             ],
             'applications' => [
                 'h' => 'Pour quelles applications',
@@ -289,7 +289,7 @@ return [
             ],
             'limits' => [
                 'h' => 'Dans quelles limites',
-                'body' => 'La faisabilité dépend de l’encombrement de la pièce, de la matière, des tolérances et de la rugosité exigées ainsi que de la quantité. Les valeurs limites (dimensions maximales, tolérances réalisables) ne sont publiées ici qu’après confirmation par le technologue ; d’ici là, chaque demande reçoit une réponse technique individuelle. Si le plan prévoit des surfaces rectifiées, indiquez-le dans la demande : l’exigence est étudiée avec les autres.',
+                'body' => 'La faisabilité dépend de l’encombrement de la pièce, de la matière, des tolérances et de la rugosité exigées ainsi que de la quantité. Les valeurs limites (dimensions maximales, tolérances réalisables) ne sont publiées ici qu’après confirmation par l’ingénieur méthodes ; d’ici là, chaque demande reçoit une réponse technique individuelle. Si le plan prévoit des surfaces rectifiées, indiquez-le dans la demande : l’exigence est étudiée avec les autres.',
                 'pending' => 'Les valeurs techniques sont en cours de validation.',
             ],
             'verification' => [
@@ -297,14 +297,14 @@ return [
                 'body' => 'Chaque nouvelle pièce passe par des étapes documentées avant la production de série :',
                 'steps' => [
                     'Analyse du plan et des exigences ; si seule la pièce physique est disponible, le plan technique et le modèle 3D sont établis à partir d’elle.',
-                    'Devis fondé sur la masse nette et brute de la pièce finie et sur les opérations nécessaires.',
+                    'Devis fondé sur le poids net et brut de la pièce finie et sur les opérations nécessaires.',
                     'Cahier des charges : les détails techniques sont convenus et validés avec le client.',
-                    'Lot d’échantillons, mesuré ; les derniers détails sont fixés sur cette base.',
+                    'Présérie, mesurée ; les derniers détails sont arrêtés sur cette base.',
                     'Production de série selon le cahier des charges validé et le plan de surveillance convenu.',
                 ],
             ],
             'intake' => [
-                'h' => 'Comment votre pièce entre en analyse',
+                'h' => 'Comment votre pièce est prise en charge',
                 'body' => 'Envoyez le plan et quelques données de base. Si vous ne disposez que de la pièce physique, le plan et le modèle 3D peuvent être établis à partir d’elle. Si vous ne connaissez pas encore le procédé adapté, choisissez « J’ai besoin d’une recommandation » : un ingénieur examine la demande et revient vers vous avec des questions ou une proposition.',
                 'files' => 'Fichiers acceptés : PDF (plan coté), STEP/STP (modèle 3D), DXF/DWG (plan 2D). Un plan confidentiel peut être envoyé plus tard, après signature d’un accord de confidentialité.',
                 'checklist' => ['Matière (nuance ou norme)', 'Taille de lot et besoin annuel', 'Tolérances critiques et rugosité', 'Finition ou revêtement (par exemple zingage électrolytique)', 'Délai souhaité'],

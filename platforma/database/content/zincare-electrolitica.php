@@ -58,7 +58,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Cum intră reperul în analiză',
-                'body' => 'Cererile doar pentru zincare sunt preluate direct de ARGENTO GROUP. Dacă reperul se fabrică în grup și trebuie apoi zincat, menționați zincarea în aceeași cerere.',
+                'body' => 'Puteți cere doar zincarea, pentru piese produse în altă parte: cererea se analizează separat, fără să comandați și fabricarea piesei. Dacă reperul se fabrică în grup și trebuie apoi zincat, menționați zincarea în aceeași cerere.',
                 'files' => 'Fișiere acceptate: PDF (desen cotat), STEP/STP (model 3D) sau o fotografie a piesei (JPG, PNG). Un desen confidențial poate fi trimis ulterior, după semnarea unui acord de confidențialitate.',
                 'checklist' => [
                     'Materialul de bază (marca oțelului; duritatea sau tratamentul termic, dacă este cazul)',
@@ -107,7 +107,7 @@ return [
             ],
             'intake' => [
                 'h' => 'How your part enters review',
-                'body' => 'Requests for zinc plating only are handled directly by ARGENTO GROUP. If the part is manufactured within the group and must then be zinc plated, mention the plating in the same request.',
+                'body' => 'You can request zinc plating alone, for parts made elsewhere: the request is assessed on its own, without ordering the part itself. If the part is manufactured within the group and must then be zinc plated, mention the plating in the same request.',
                 'files' => 'Accepted files: PDF (dimensioned drawing), STEP/STP (3D model) or a photo of the part (JPG, PNG). A confidential drawing can be sent later, after a non-disclosure agreement is signed.',
                 'checklist' => [
                     'Base material (steel grade; hardness or heat treatment, if applicable)',
@@ -156,7 +156,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Wie Ihr Teil in die Prüfung kommt',
-                'body' => 'Anfragen, die nur die Verzinkung betreffen, bearbeitet ARGENTO GROUP direkt. Wird das Teil in der Gruppe gefertigt und soll anschließend verzinkt werden, nennen Sie die Verzinkung in derselben Anfrage.',
+                'body' => 'Sie können auch nur die Verzinkung anfragen, für anderswo gefertigte Teile: Die Anfrage wird eigenständig geprüft, ohne dass Sie die Fertigung des Teils bestellen. Wird das Teil in der Gruppe gefertigt und soll anschließend verzinkt werden, nennen Sie die Verzinkung in derselben Anfrage.',
                 'files' => 'Akzeptierte Dateien: PDF (bemaßte Zeichnung), STEP/STP (3D-Modell) oder ein Foto des Teils (JPG, PNG). Eine vertrauliche Zeichnung kann später nach Unterzeichnung einer Vertraulichkeitsvereinbarung gesendet werden.',
                 'checklist' => [
                     'Grundwerkstoff (Stahlsorte; Härte oder Wärmebehandlung, falls zutreffend)',
@@ -205,7 +205,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Hogyan indul az alkatrész elemzése',
-                'body' => 'A kizárólag horganyzásra vonatkozó ajánlatkéréseket közvetlenül az ARGENTO GROUP kezeli. Ha az alkatrész a csoporton belül készül, és utána horganyozni kell, a horganyzást ugyanabban az ajánlatkérésben jelezze.',
+                'body' => 'Máshol gyártott alkatrészekhez csak a horganyzást is kérheti: az ajánlatkérést önállóan értékeljük, az alkatrész gyártásának megrendelése nélkül. Ha az alkatrész a csoporton belül készül, és utána horganyozni kell, a horganyzást ugyanabban az ajánlatkérésben jelezze.',
                 'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D-modell) vagy az alkatrész fényképe (JPG, PNG). Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető.',
                 'checklist' => [
                     'Alapanyag (acélminőség; keménység vagy hőkezelés, ha van)',
@@ -254,7 +254,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Как детайлът постъпва за анализ',
-                'body' => 'Запитванията само за поцинковане се обработват директно от ARGENTO GROUP. Ако детайлът се произвежда в групата и след това трябва да бъде поцинкован, посочете поцинковането в същото запитване.',
+                'body' => 'Можете да заявите само поцинковане за детайли, произведени другаде: запитването се разглежда самостоятелно, без да поръчвате и изработката на детайла. Ако детайлът се произвежда в групата и след това трябва да бъде поцинкован, посочете поцинковането в същото запитване.',
                 'files' => 'Приемани файлове: PDF (оразмерен чертеж), STEP/STP (3D модел) или снимка на детайла (JPG, PNG). Поверителен чертеж може да бъде изпратен по-късно, след подписване на споразумение за поверителност.',
                 'checklist' => [
                     'Основен материал (марка стомана; твърдост или термична обработка, ако е приложимо)',
@@ -303,7 +303,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Come il pezzo entra in analisi',
-                'body' => 'Le richieste di sola zincatura sono gestite direttamente da ARGENTO GROUP. Se il pezzo viene prodotto all’interno del gruppo e deve poi essere zincato, indichi la zincatura nella stessa richiesta.',
+                'body' => 'Può richiedere anche la sola zincatura, per pezzi prodotti altrove: la richiesta viene valutata a sé, senza ordinare anche la produzione del pezzo. Se il pezzo viene prodotto all’interno del gruppo e deve poi essere zincato, indichi la zincatura nella stessa richiesta.',
                 'files' => 'File accettati: PDF (disegno quotato), STEP/STP (modello 3D) o una foto del pezzo (JPG, PNG). Un disegno riservato può essere inviato in seguito, dopo la firma di un accordo di riservatezza.',
                 'checklist' => [
                     'Materiale base (tipo di acciaio; durezza o trattamento termico, se presente)',
@@ -352,7 +352,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Comment votre pièce est prise en charge',
-                'body' => 'Les demandes portant uniquement sur le zingage sont traitées directement par ARGENTO GROUP. Si la pièce est fabriquée au sein du groupe et doit ensuite être zinguée, mentionnez le zingage dans la même demande.',
+                'body' => 'Vous pouvez demander uniquement le zingage, pour des pièces fabriquées ailleurs : la demande est étudiée séparément, sans commander la fabrication de la pièce. Si la pièce est fabriquée au sein du groupe et doit ensuite être zinguée, mentionnez le zingage dans la même demande.',
                 'files' => 'Fichiers acceptés : PDF (plan coté), STEP/STP (modèle 3D) ou une photo de la pièce (JPG, PNG). Un plan confidentiel peut être envoyé plus tard, après signature d’un accord de confidentialité.',
                 'checklist' => [
                     'Matière de base (nuance d’acier ; dureté ou traitement thermique, le cas échéant)',

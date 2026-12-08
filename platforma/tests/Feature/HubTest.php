@@ -318,5 +318,9 @@ class HubTest extends TestCase
                 $this->assertStringContainsString('ARGENTO GROUP', $html, $u);
             }
         }
+        // textele alternative ale pozelor sunt traduse
+        $this->get(Technology::where('key', 'zincare-electrolitica')->first()->url('de'))
+            ->assertSee('alt="Chemielabor der Verzinkungslinie"', false)
+            ->assertDontSee('alt="Laboratorul chimic', false);
     }
 }

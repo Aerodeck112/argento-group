@@ -57,6 +57,7 @@ class ContentSeeder extends Seeder
             'logo-grup-simex' => ['Grup Simex', 'identitate'],
             'logo-elgarom-alb' => ['ELGAROM', 'identitate'],
         ];
+        $altI18n = require database_path('content/media-alt.php');
         foreach ($items as $file => [$alt, $folder]) {
             $path = database_path('seed-media/'.$file.(str_starts_with($file, 'logo') ? '.png' : '.jpg'));
             if (! is_file($path)) {
@@ -64,7 +65,11 @@ class ContentSeeder extends Seeder
             }
             $tmp = tempnam(sys_get_temp_dir(), 'seed');
             copy($path, $tmp);
-            $this->m[$file] = $svc->storeImage($tmp, basename($path), $folder, $alt)->id;
+            $media = $svc->storeImage($tmp, basename($path), $folder, $alt);
+            if (isset($altI18n[$file])) {
+                $media->update(['alt_i18n' => $altI18n[$file]]);
+            }
+            $this->m[$file] = $media->id;
             @unlink($tmp);
         }
     }

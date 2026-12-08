@@ -136,10 +136,10 @@ return [
     'de' => [
         'slug' => 'folgeverbundstanzen',
         'nav' => 'Folgeverbundstanzen',
-        'title' => 'Stanzen im Folgeverbundwerkzeug aus Blechband',
+        'title' => 'Folgeverbundstanzen aus Blechband',
         'lead' => 'Metallteile in Serie aus einem einzigen Werkzeug mit mehreren Stufen: Das Band rückt bei jedem Pressenhub um einen Vorschub weiter, das fertige Teil verlässt die letzte Stufe.',
         'meta_title' => 'Lohnstanzen in Rumänien – Stanzteile im Folgeverbund | ARGENTO GROUP',
-        'meta_description' => 'Stanzen im Folgeverbundwerkzeug aus Band: welche Teile sich eignen, welche Daten Sie für ein Angebot senden und wie das Teil vor der Serie freigegeben wird. Senden Sie uns Ihre Zeichnung.',
+        'meta_description' => 'Folgeverbundstanzen aus Blechband: welche Teile sich eignen, welche Daten Sie für ein Angebot senden und wie das Teil vor der Serie freigegeben wird. Senden Sie uns Ihre Zeichnung zur Prüfung.',
         'answers' => [
             'parts' => [
                 'h' => 'Welche Teile wir fertigen können',
@@ -147,7 +147,7 @@ return [
             ],
             'applications' => [
                 'h' => 'Für welche Anwendungen',
-                'body' => 'Befestigungs- und Montageteile, Komponenten für Konstruktionen und Anlagen, Teile für geschweißte oder montierte Baugruppen.',
+                'body' => 'Befestigungs- und Montageteile, Komponenten für Konstruktionen und Anlagen, Teile für Baugruppen, die anschließend geschweißt oder montiert werden.',
                 'note' => 'Die folgenden Branchen sind unsere Zielbranchen. Projekte und Kunden nennen wir nur mit deren Zustimmung.',
             ],
             'limits' => [
@@ -162,15 +162,15 @@ return [
                     'Prüfung der Zeichnung und Anforderungen (Werkstoff, kritische Toleranzen, Jahresbedarf).',
                     'Verfahrensvorschlag: Streifenbild und Reihenfolge der Arbeitsgänge.',
                     'Angebot mit Werkzeugkosten getrennt vom Stückpreis.',
-                    'Musterserie, vermessen und vom Kunden freigegeben.',
+                    'Probeserie, vermessen und vom Kunden freigegeben.',
                     'Serienfertigung mit Prüfung nach dem vereinbarten Prüfplan.',
                 ],
             ],
             'intake' => [
                 'h' => 'Wie Ihr Teil in die Prüfung kommt',
-                'body' => 'Senden Sie die Zeichnung und einige Basisdaten. Wenn Sie das passende Verfahren noch nicht kennen, wählen Sie „Ich brauche eine Empfehlung“: Ein Ingenieur prüft die Anfrage und meldet sich mit Rückfragen oder einem Vorschlag.',
-                'files' => 'Akzeptierte Dateien: PDF (bemaßte Zeichnung), STEP/STP (3D-Modell), DXF/DWG (Kontur). Eine vertrauliche Zeichnung kann später nach Unterzeichnung einer Geheimhaltungsvereinbarung gesendet werden.',
-                'checklist' => ['Werkstoff und Blechdicke', 'Jahresbedarf und Losgröße', 'Kritische Toleranzen', 'Oberfläche (z. B. galvanische Verzinkung)', 'Gewünschter Liefertermin'],
+                'body' => 'Senden Sie die Zeichnung und einige Grunddaten. Wenn Sie das passende Verfahren noch nicht kennen, wählen Sie „Ich benötige eine Empfehlung“: Ein Ingenieur prüft die Anfrage und meldet sich mit Rückfragen oder einem Vorschlag.',
+                'files' => 'Akzeptierte Dateien: PDF (bemaßte Zeichnung), STEP/STP (3D-Modell), DXF/DWG (Kontur). Eine vertrauliche Zeichnung kann später nach Unterzeichnung einer Vertraulichkeitsvereinbarung gesendet werden.',
+                'checklist' => ['Werkstoff und Blechdicke', 'Jahresbedarf und Losgröße', 'Kritische Toleranzen', 'Oberflächenbehandlung (z. B. galvanische Verzinkung)', 'Gewünschter Liefertermin'],
             ],
         ],
         'sectors' => ['Automobilindustrie', 'Bau und Gebäudetechnik', 'Landmaschinen', 'Elektrotechnik'],
@@ -180,11 +180,11 @@ return [
             'label_note' => 'Die Konsole in dieser Darstellung ist ein allgemeines Beispiel und kein für einen Kunden gefertigtes Teil. Sie wird nach Freigabe durch das Werk durch ein reales Teil ersetzt.',
             'stages' => [
                 ['title' => 'Zeichnung und Konstruktion', 'sees' => 'Die 2D-Kontur liegt über dem 3D-Teil. Wählen Sie ein Merkmal, um es am Teil zu sehen.', 'learns' => 'Was Sie zur Bewertung senden: bemaßte Zeichnung (PDF), 3D-Modell (STEP), Werkstoff, Dicke und Stückzahl.'],
-                ['title' => 'Werkzeugbau', 'sees' => 'Explosionsdarstellung: Stempel, Schneidplatte, Führungssäulen und Abstreiferplatte. Schließen Sie die Baugruppe in der richtigen Reihenfolge.', 'learns' => 'Konstruktion und Bau des Folgeverbundwerkzeugs sind Teil des Angebots, als einmalige Investition getrennt vom Stückpreis.'],
+                ['title' => 'Aufbau des Werkzeugs', 'sees' => 'Explosionsansicht: Stempel, Schneidplatte, Führungssäulen und Abstreiferplatte. Fügen Sie die Baugruppe in der richtigen Reihenfolge zusammen.', 'learns' => 'Konstruktion und Bau des Folgeverbundwerkzeugs sind Teil des Angebots, als einmalige Investition getrennt vom Stückpreis.'],
                 ['title' => 'Folgeverbundstanzen', 'sees' => 'Das Band rückt nach jedem Öffnen der Presse um einen Vorschub weiter. Alle Stufen arbeiten gleichzeitig; das markierte Teil durchläuft Lochen, Ausklinken und Biegen bis zum Abtrennen.', 'learns' => 'Geometrie, Jahresbedarf und Losgröße entscheiden, ob das Folgeverbundstanzen das richtige Verfahren ist.'],
-                ['title' => 'Oberfläche und Prüfung', 'sees' => 'Wenn die Oberfläche es verlangt, geht das Teil zur galvanischen Verzinkung bei ELGAROM. Vergleichen Sie die Oberfläche vorher und nachher, danach das Beispiel einer dokumentierten Prüfung.', 'learns' => 'Wer die Oberfläche ausführt und was Sie in der Anfrage angeben: Art der Beschichtung und Anforderungen an den Korrosionsschutz.'],
+                ['title' => 'Oberflächenbehandlung und Prüfung', 'sees' => 'Ist eine Oberflächenbehandlung gefordert, geht das Teil zur galvanischen Verzinkung zu ELGAROM. Vergleichen Sie die Oberfläche vorher und nachher, danach das Beispiel einer dokumentierten Prüfung.', 'learns' => 'Wer die Oberflächenbehandlung ausführt und was Sie in der Anfrage angeben: Art der Beschichtung und Anforderungen an den Korrosionsschutz.'],
             ],
-            'features' => ['hole' => 'Gelochte Bohrungen', 'slot' => 'Ausklinkung (Schlitz)', 'bend' => 'Biegung 90°', 'outline' => 'Außenkontur'],
+            'features' => ['hole' => 'Lochungen', 'slot' => 'Ausklinkung (Schlitz)', 'bend' => 'Biegung 90°', 'outline' => 'Außenkontur'],
             'parts' => ['punch' => 'Stempel', 'die' => 'Schneidplatte', 'guide' => 'Führungssäulen', 'stripper' => 'Abstreiferplatte'],
             'ops' => ['pilot' => 'Suchen', 'pierce' => 'Lochen', 'notch' => 'Ausklinken', 'bend' => 'Biegen', 'cutoff' => 'Abtrennen'],
             'finish' => ['before' => 'Blanker Stahl', 'after' => 'Galvanisch verzinkt und passiviert', 'control' => 'Beispiel eines Prüfprotokolls (illustrativ)', 'control_rows' => ['Kritisches Maß', 'Lochposition', 'Biegewinkel', 'Aussehen der Beschichtung']],

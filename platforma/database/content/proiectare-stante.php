@@ -112,13 +112,13 @@ return [
         'slug' => 'stanzwerkzeugbau',
         'nav' => 'Stanzwerkzeugbau',
         'title' => 'Konstruktion und Bau von Stanzwerkzeugen für die Kaltumformung',
-        'lead' => 'Folgeverbundwerkzeuge und Werkzeuge für die Kaltumformung, von FEPO für Ihr Blechteil konstruiert und gebaut: vom Streifenbild und der Simulation bis zur Erprobung auf der Presse.',
+        'lead' => 'Folgeverbundwerkzeuge und Umformwerkzeuge für die Kaltumformung, von FEPO für Ihr Blechteil konstruiert und gebaut: vom Streifenbild und der Simulation bis zur Erprobung auf der Presse.',
         'meta_title' => 'Konstruktion und Bau von Folgeverbundwerkzeugen | ARGENTO GROUP',
         'meta_description' => 'Folgeverbund- und Umformwerkzeuge für die Kaltumformung: Konstruktion und Erprobung, was die Grenzen bestimmt und was Sie für ein Angebot senden.',
         'answers' => [
             'parts' => [
                 'h' => 'Welche Werkzeuge wir konstruieren und bauen',
-                'body' => "FEPO konstruiert und baut Pressenwerkzeuge für die Kaltumformung von Blech: Folgeverbundwerkzeuge, in denen das Band mehrere Stufen bis zum fertigen Teil durchläuft, Stanzwerkzeuge für Einzeloperationen (Ausschneiden, Lochen, Biegen) sowie Werkzeuge für das Kalttiefziehen. Diese Werkzeuge schneiden und formen das Blech auf der Presse, ohne es zu erwärmen; es handelt sich nicht um Spritzgieß- oder Gießformen für Kunststoffe oder Metallschmelzen.\n\nDie Konstruktion geht vom Teil aus: Das Konstruktions- und Simulationsteam legt das Streifenbild und die Reihenfolge der Arbeitsgänge fest und prüft, wo die Form es erfordert, die Umformung per Simulation. Die Fertigung beginnt mit der Wahl des Werkzeugstahls, setzt sich mit dem automatisierten Zuschnitt und der Bearbeitung der Bauteile fort und endet mit der erforderlichen Wärme- oder chemischen Behandlung.\n\nDas Werkzeug ist eine einmalige Investition und wird getrennt vom Stückpreis angeboten. Das Angebot klärt auch, wem das Werkzeug gehört, auf welcher Presse es läuft und wer für seine Wartung zuständig ist.",
+                'body' => "FEPO konstruiert und baut Pressenwerkzeuge für die Kaltumformung von Blech: Folgeverbundwerkzeuge, in denen das Band mehrere Stufen bis zum fertigen Teil durchläuft, Stanzwerkzeuge für Einzeloperationen (Ausschneiden, Lochen, Biegen) sowie Tiefziehwerkzeuge. Diese Werkzeuge schneiden und formen das Blech auf der Presse, ohne es zu erwärmen; es handelt sich nicht um Spritzgieß- oder Gießformen für Kunststoffe oder Metallschmelzen.\n\nDie Konstruktion geht vom Teil aus: Das Konstruktions- und Simulationsteam legt das Streifenbild und die Reihenfolge der Arbeitsgänge fest und prüft, wo die Form es erfordert, die Umformung per Simulation. Die Fertigung beginnt mit der Wahl des Werkzeugstahls, setzt sich mit dem automatisierten Zuschnitt und der Bearbeitung der Bauteile fort und endet mit der erforderlichen Wärmebehandlung oder chemischen Behandlung.\n\nDas Werkzeug ist eine einmalige Investition und wird getrennt vom Stückpreis angeboten. Das Angebot klärt auch, wem das Werkzeug gehört, auf welcher Presse es läuft und wer für seine Wartung zuständig ist.",
             ],
             'applications' => [
                 'h' => 'Für welche Anwendungen',
@@ -127,7 +127,7 @@ return [
             ],
             'limits' => [
                 'h' => 'In welchen Grenzen',
-                'body' => 'Was realisierbar ist, hängt von der Größe des Teils, vom Werkstoff und der Blechdicke, von der Anzahl der erforderlichen Arbeitsgänge und von der Kapazität der Presse ab, auf der das Werkzeug laufen soll (Presskraft, Tischgröße, Hub). Die Werte veröffentlichen wir hier erst nach Bestätigung durch den Verfahrenstechniker. Bis dahin erhält jede Anfrage eine individuelle technische Antwort.',
+                'body' => 'Was realisierbar ist, hängt von der Größe des Teils, vom Werkstoff und der Blechdicke, von der Anzahl der erforderlichen Arbeitsgänge und von der Kapazität der Presse ab, auf der das Werkzeug laufen soll (Presskraft, Tischgröße, Hub). Die Werte veröffentlichen wir hier erst nach Bestätigung durch unseren Fertigungstechnologen. Bis dahin erhält jede Anfrage eine individuelle technische Antwort.',
                 'pending' => 'Die technischen Werte werden derzeit validiert.',
             ],
             'verification' => [
@@ -138,15 +138,15 @@ return [
                     'Verfahrensvorschlag: Streifenbild, Reihenfolge der Arbeitsgänge und, wo nötig, Umformsimulation.',
                     'Angebot mit Werkzeugkosten getrennt vom Stückpreis.',
                     'Konstruktion und Bau des Werkzeugs: Werkzeugstahl, Bearbeitung, Wärme- oder chemische Behandlung.',
-                    'Erprobung des Werkzeugs auf der Presse und Musterserie, vermessen und vom Kunden freigegeben.',
+                    'Erprobung des Werkzeugs auf der Presse und Probeserie, vermessen und vom Kunden freigegeben.',
                     'Serienanlauf mit Prüfung nach dem vereinbarten Prüfplan.',
                 ],
             ],
             'intake' => [
                 'h' => 'Wie Ihr Teil in die Prüfung kommt',
-                'body' => 'Senden Sie die Teilezeichnung und einige Basisdaten. Wenn Sie noch nicht wissen, ob das Teil ein Folgeverbundwerkzeug oder getrennte Werkzeuge erfordert, wählen Sie „Ich brauche eine Empfehlung“: Ein Ingenieur prüft die Anfrage und meldet sich mit Rückfragen oder einem Vorschlag.',
-                'files' => 'Akzeptierte Dateien: PDF (bemaßte Zeichnung), STEP/STP (3D-Modell), DXF/DWG (Kontur). Eine vertrauliche Zeichnung kann später nach Unterzeichnung einer Geheimhaltungsvereinbarung gesendet werden.',
-                'checklist' => ['Werkstoff und Blechdicke', 'Jahresbedarf und voraussichtliche Projektdauer', 'Kritische Toleranzen', 'Presse, auf der das Werkzeug laufen soll, falls es Ihre ist', 'Oberfläche (z. B. galvanische Verzinkung)', 'Gewünschter Liefertermin'],
+                'body' => 'Senden Sie die Teilezeichnung und einige Grunddaten. Wenn Sie noch nicht wissen, ob das Teil ein Folgeverbundwerkzeug oder getrennte Werkzeuge erfordert, wählen Sie „Ich benötige eine Empfehlung“: Ein Ingenieur prüft die Anfrage und meldet sich mit Rückfragen oder einem Vorschlag.',
+                'files' => 'Akzeptierte Dateien: PDF (bemaßte Zeichnung), STEP/STP (3D-Modell), DXF/DWG (Kontur). Eine vertrauliche Zeichnung kann später nach Unterzeichnung einer Vertraulichkeitsvereinbarung gesendet werden.',
+                'checklist' => ['Werkstoff und Blechdicke', 'Jahresbedarf und voraussichtliche Projektdauer', 'Kritische Toleranzen', 'Presse, auf der das Werkzeug laufen soll, falls es Ihre eigene ist', 'Oberflächenbehandlung (z. B. galvanische Verzinkung)', 'Gewünschter Liefertermin'],
             ],
         ],
     ],

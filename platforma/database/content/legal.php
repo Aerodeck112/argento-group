@@ -289,11 +289,11 @@ Wir treffen keine automatisierten Entscheidungen, die Ihnen gegenüber rechtlich
 
 ## Zeichnungen und technische Dateien
 
-Zeichnungen, 3D-Modelle und sonstige Dateien werden auf unserem Server außerhalb des öffentlichen Bereichs gespeichert und sind nur den Personen in der Gruppe zugänglich, die Ihre Anfrage bearbeiten. Wir verwenden sie ausschließlich für die Prüfung, das Angebot und die Ausführung der Anfrage. Ist die Zeichnung vertraulich, können Sie im Formular angeben, dass Sie sie erst nach Unterzeichnung einer Geheimhaltungsvereinbarung (NDA) senden.
+Zeichnungen, 3D-Modelle und sonstige Dateien werden auf unserem Server außerhalb des öffentlichen Bereichs gespeichert und sind nur den Personen in der Gruppe zugänglich, die Ihre Anfrage bearbeiten. Wir verwenden sie ausschließlich für die Prüfung, das Angebot und die Ausführung der Anfrage. Ist die Zeichnung vertraulich, können Sie im Formular angeben, dass Sie sie erst nach Unterzeichnung einer Vertraulichkeitsvereinbarung (NDA) senden.
 
 ## An wen wir Daten weitergeben
 
-- **Unternehmen der Gruppe:** Die Anfrage geht an das Unternehmen, das den angefragten Prozess ausführt (GRUP SIMEX SRL, FEPO oder ELGAROM). Erfordert das Teil mehrere Prozesse, zum Beispiel Stanzen und Verzinken, sehen auch die anderen beteiligten Unternehmen die Anfrage, jedoch nur für ihren Teil.
+- **Unternehmen der Gruppe:** Die Anfrage geht an das Unternehmen, das das angefragte Verfahren ausführt (GRUP SIMEX SRL, FEPO oder ELGAROM). Erfordert das Teil mehrere Verfahren, zum Beispiel Stanzen und Verzinken, sehen auch die anderen beteiligten Unternehmen die Anfrage, jedoch nur für ihren Teil.
 - **Unsere Dienstleister:** Hosting der Website und der Datenbank, E-Mail-Dienst. Sie verarbeiten die Daten ausschließlich nach unseren Weisungen auf vertraglicher Grundlage.
 - **Google** (Google Ireland Limited), nur wenn Sie Statistik- oder Marketing-Cookies akzeptieren.
 - **Anthropic** (Anbieter des Sprachmodells), nur wenn der virtuelle Assistent aktiv ist und Sie ihn nutzen.
@@ -334,9 +334,9 @@ MD,
         'cookies' => <<<'MD'
 Stand: 8. Dezember 2026.
 
-Cookies sind kleine Dateien, die der Browser speichert. Die Website von ARGENTO GROUP verwendet unbedingt erforderliche Cookies und, nur mit Ihrer Einwilligung, Statistik- und Marketing-Cookies. Verantwortlicher ist {{company}}.
+Cookies sind kleine Dateien, die der Browser speichert. Die Website von ARGENTO GROUP verwendet technisch notwendige Cookies und, nur mit Ihrer Einwilligung, Statistik- und Marketing-Cookies. Verantwortlicher ist {{company}}.
 
-## Unbedingt erforderliche Cookies
+## Technisch notwendige Cookies
 
 Ohne sie kann die Website nicht funktionieren; deshalb ist für sie keine Einwilligung erforderlich.
 

@@ -55,7 +55,7 @@ class GroupSeeder extends Seeder
             'i18n' => [
                 'ro' => ['role' => 'Ștanțare, prelucrări mecanice și producție de piese', 'summary' => 'Ștanțare progresivă, strunjire, frezare și electroeroziune. Compania de bază a grupului.'],
                 'en' => ['role' => 'Stamping, machining and parts production', 'summary' => 'Progressive die stamping, turning, milling and EDM. The group\'s core company.'],
-                'de' => ['role' => 'Stanzen, Zerspanung und Teilefertigung', 'summary' => 'Folgeverbundstanzen, Drehen, Fräsen und Erodieren. Das Stammunternehmen der Gruppe.'],
+                'de' => ['role' => 'Stanzen, Zerspanung und Teilefertigung', 'summary' => 'Folgeverbundstanzen, Drehen, Fräsen und Funkenerosion. Das Stammunternehmen der Gruppe.'],
                 'hu' => ['role' => 'Sajtolás, forgácsolás és alkatrészgyártás', 'summary' => 'Progresszív sajtolás, esztergálás, marás és szikraforgácsolás. A csoport alapító vállalata.'],
                 'bg' => ['role' => 'Щанцоване, механична обработка и производство на детайли', 'summary' => 'Прогресивно щанцоване, струговане, фрезоване и електроерозия. Основната компания на групата.'],
                 'it' => ['role' => 'Tranciatura, lavorazioni meccaniche e produzione di pezzi', 'summary' => 'Tranciatura con stampo progressivo, tornitura, fresatura ed elettroerosione. L\'azienda fondatrice del gruppo.'],
@@ -83,7 +83,7 @@ class GroupSeeder extends Seeder
             'i18n' => [
                 'ro' => ['role' => 'Zincare electrolitică', 'summary' => 'Zincare electrolitică slab acidă, pe dispozitive și în tamburi, cu pasivare.'],
                 'en' => ['role' => 'Electrolytic zinc plating', 'summary' => 'Weak-acid electrolytic zinc plating, rack and barrel, with passivation.'],
-                'de' => ['role' => 'Galvanische Verzinkung', 'summary' => 'Schwach saure galvanische Verzinkung, Gestell- und Trommelware, mit Passivierung.'],
+                'de' => ['role' => 'Galvanische Verzinkung', 'summary' => 'Schwachsaure galvanische Verzinkung, Gestell- und Trommelware, mit Passivierung.'],
                 'hu' => ['role' => 'Galvanikus horganyzás', 'summary' => 'Gyengén savas galvanikus horganyzás, függesztve és dobban, passziválással.'],
                 'bg' => ['role' => 'Електролитно поцинковане', 'summary' => 'Слабокисело електролитно поцинковане, на окачване и в барабан, с пасивиране.'],
                 'it' => ['role' => 'Zincatura elettrolitica', 'summary' => 'Zincatura elettrolitica in bagno debolmente acido, a telaio e a rotobarile, con passivazione.'],

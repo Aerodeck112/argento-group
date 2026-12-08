@@ -124,7 +124,7 @@ return [
             ],
             'limits' => [
                 'h' => 'In welchen Grenzen',
-                'body' => 'Die Machbarkeit hängt von einigen Faktoren ab: Der Werkstoff muss elektrisch leitfähig sein; Höhe und Abmessungen des Teils müssen in den Arbeitsraum der Maschine passen; die Komplexität der Kontur (Innenradien, Konizität, feine Details) entscheidet zwischen Draht- und Senkerodieren; die Anforderungen an Oberfläche und Genauigkeit bestimmen die Zahl der Schnitte und die Bearbeitungszeit. Grenzwerte veröffentlichen wir hier erst nach Bestätigung durch den Verfahrenstechniker. Bis dahin erhält jede Anfrage eine individuelle technische Antwort.',
+                'body' => 'Die Machbarkeit hängt von einigen Faktoren ab: Der Werkstoff muss elektrisch leitfähig sein; Höhe und Abmessungen des Teils müssen in den Arbeitsraum der Maschine passen; die Komplexität der Kontur (Innenradien, Konizität, feine Details) entscheidet zwischen Draht- und Senkerodieren; die Anforderungen an Oberfläche und Genauigkeit bestimmen die Zahl der Schnitte und die Bearbeitungszeit. Grenzwerte veröffentlichen wir hier erst nach Bestätigung durch unseren Fertigungstechnologen. Bis dahin erhält jede Anfrage eine individuelle technische Antwort.',
                 'pending' => 'Die technischen Werte werden derzeit validiert.',
             ],
             'verification' => [
@@ -140,8 +140,8 @@ return [
             ],
             'intake' => [
                 'h' => 'Wie Ihr Teil in die Prüfung kommt',
-                'body' => 'Senden Sie die Zeichnung und einige Basisdaten. Wenn Sie das passende Verfahren noch nicht kennen, wählen Sie „Ich brauche eine Empfehlung“: Ein Ingenieur prüft die Anfrage und meldet sich mit Rückfragen oder einem Vorschlag.',
-                'files' => 'Akzeptierte Dateien: PDF (bemaßte Zeichnung), STEP/STP (3D-Modell), DXF/DWG (Kontur). Eine vertrauliche Zeichnung kann später nach Unterzeichnung einer Geheimhaltungsvereinbarung gesendet werden.',
+                'body' => 'Senden Sie die Zeichnung und einige Grunddaten. Wenn Sie das passende Verfahren noch nicht kennen, wählen Sie „Ich benötige eine Empfehlung“: Ein Ingenieur prüft die Anfrage und meldet sich mit Rückfragen oder einem Vorschlag.',
+                'files' => 'Akzeptierte Dateien: PDF (bemaßte Zeichnung), STEP/STP (3D-Modell), DXF/DWG (Kontur). Eine vertrauliche Zeichnung kann später nach Unterzeichnung einer Vertraulichkeitsvereinbarung gesendet werden.',
                 'checklist' => ['Werkstoff und Zustand (z. B. gehärtet)', 'Stückzahl und Losgröße', 'Kritische Maße und Toleranzen', 'Anforderungen an die Oberfläche', 'Gewünschter Liefertermin'],
             ],
         ],

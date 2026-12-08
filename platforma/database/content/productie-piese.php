@@ -113,13 +113,13 @@ return [
         'slug' => 'metallteilefertigung',
         'nav' => 'Metallteile in Serie',
         'title' => 'Serienfertigung von Metallteilen nach Zeichnung oder Muster',
-        'lead' => 'Gestanzte, gebogene, tiefgezogene und spanend bearbeitete Teile, geliefert als einbaufertige Komponenten. Ausgangspunkt ist Ihre technische Zeichnung oder ein physisches Teil; vor der Serie wird eine Probeserie gefertigt.',
+        'lead' => 'Gestanzte, gebogene, tiefgezogene und spanend bearbeitete Teile, geliefert als Fertigteile. Ausgangspunkt ist Ihre technische Zeichnung oder ein Musterteil; vor der Serie wird eine Probeserie gefertigt.',
         'meta_title' => 'Serienfertigung von Metallteilen | ARGENTO GROUP',
         'meta_description' => 'Gestanzte, gebogene, tiefgezogene und zerspante Metallteile in Serie, nach Zeichnung oder Muster. Probeserie vor der Serie. Senden Sie uns Ihre Zeichnung.',
         'answers' => [
             'parts' => [
                 'h' => 'Welche Teile wir fertigen können',
-                'body' => "Metallteile in Serie, geliefert als einbaufertige Komponenten: aus Blech gestanzte und gebogene Teile, Tiefziehteile (mit Hohlform, durch Kaltumformung von dünnem Blech hergestellt) und spanend bearbeitete Teile. Ausgangspunkt kann eine technische Zeichnung oder ein physisches Teil sein: Liegt keine Zeichnung vor, werden die technischen Zeichnungen und das 3D-Modell nach dem Teil erstellt.\n\nInnerhalb der Gruppe erfolgt die Serienfertigung bei Grup Simex. Stanz- und Umformwerkzeuge für die Kaltumformung werden bei FEPO konstruiert und gebaut; es handelt sich um Pressenwerkzeuge, nicht um Spritzgieß- oder Gießformen. Die galvanische Verzinkung übernimmt, sofern die Oberfläche sie verlangt, ELGAROM.",
+                'body' => "Metallteile in Serie, geliefert als Fertigteile: aus Blech gestanzte und gebogene Teile, Tiefziehteile (mit Hohlform, durch Kaltumformung von dünnem Blech hergestellt) und spanend bearbeitete Teile. Ausgangspunkt kann eine technische Zeichnung oder ein Musterteil sein: Liegt keine Zeichnung vor, werden die technischen Zeichnungen und das 3D-Modell anhand des Musterteils erstellt.\n\nInnerhalb der Gruppe erfolgt die Serienfertigung bei Grup Simex. Stanz- und Umformwerkzeuge für die Kaltumformung werden bei FEPO konstruiert und gebaut; es handelt sich um Pressenwerkzeuge, nicht um Spritzgieß- oder Gießformen. Die galvanische Verzinkung übernimmt, sofern sie gefordert ist, ELGAROM.",
             ],
             'applications' => [
                 'h' => 'Für welche Anwendungen',
@@ -128,14 +128,14 @@ return [
             ],
             'limits' => [
                 'h' => 'In welchen Grenzen',
-                'body' => 'Die Machbarkeit hängt von der Geometrie des Teils (Form, Radien, Ziehtiefe, Lage der Bohrungen), vom Werkstoff und seiner Dicke, vom Jahresbedarf und der Losgröße sowie von der geforderten Oberfläche ab. Bei Stanzteilen verteilen sich die Werkzeugkosten auf die Serienstückzahl, daher spielt der Jahresbedarf im Angebot eine Rolle. Grenzwerte (Teileabmessungen, Dicken, Toleranzen) veröffentlichen wir hier erst nach Bestätigung durch den Verfahrenstechniker. Bis dahin erhält jede Anfrage eine individuelle technische Antwort.',
+                'body' => 'Die Machbarkeit hängt von der Geometrie des Teils (Form, Radien, Ziehtiefe, Lage der Bohrungen), vom Werkstoff und seiner Dicke, vom Jahresbedarf und der Losgröße sowie von der geforderten Oberfläche ab. Bei Stanzteilen verteilen sich die Werkzeugkosten auf die Serienstückzahl, daher spielt der Jahresbedarf im Angebot eine Rolle. Grenzwerte (Teileabmessungen, Dicken, Toleranzen) veröffentlichen wir hier erst nach Bestätigung durch unseren Fertigungstechnologen. Bis dahin erhält jede Anfrage eine individuelle technische Antwort.',
                 'pending' => 'Die technischen Werte werden derzeit validiert.',
             ],
             'verification' => [
                 'h' => 'Wie wir das Teil prüfen',
                 'body' => 'Jedes neue Teil durchläuft vor der Serienfertigung dieselben Schritte:',
                 'steps' => [
-                    'Technische Zeichnung: Gehen wir von einem physischen Teil aus, erstellen wir die technischen Zeichnungen und das 3D-Modell; liegen Ihre Zeichnungen bereits vor, folgt direkt das Angebot.',
+                    'Technische Zeichnung: Gehen wir von einem Musterteil aus, erstellen wir die technischen Zeichnungen und das 3D-Modell; liegen Ihre Zeichnungen bereits vor, folgt direkt das Angebot.',
                     'Angebot auf Grundlage einer Analyse des Netto- und Bruttogewichts des fertigen Teils.',
                     'Lastenheft: Details und technische Spezifikationen werden gemeinsam mit Ihnen festgelegt und freigegeben.',
                     'Probeserie, anhand derer die letzten Details nach Ihren Anforderungen festgelegt werden.',
@@ -144,9 +144,9 @@ return [
             ],
             'intake' => [
                 'h' => 'Wie Ihr Teil in die Prüfung kommt',
-                'body' => 'Senden Sie die Zeichnung oder beschreiben Sie das physische Teil, das Ihnen vorliegt, zusammen mit einigen Basisdaten. Wenn Sie das passende Verfahren noch nicht kennen, wählen Sie „Ich brauche eine Empfehlung“: Ein Ingenieur prüft die Anfrage und meldet sich mit Rückfragen oder einem Vorschlag.',
-                'files' => 'Akzeptierte Dateien: PDF (bemaßte Zeichnung), STEP/STP (3D-Modell), DXF/DWG. Eine vertrauliche Zeichnung kann später nach Unterzeichnung einer Geheimhaltungsvereinbarung gesendet werden. Haben Sie keine Zeichnung, kann ein physisches Muster der Ausgangspunkt sein.',
-                'checklist' => ['Zeichnung oder physisches Muster', 'Werkstoff und Blechdicke', 'Jahresbedarf und Losgröße', 'Kritische Toleranzen', 'Oberfläche (z. B. galvanische Verzinkung)', 'Gewünschter Liefertermin'],
+                'body' => 'Senden Sie die Zeichnung oder beschreiben Sie Ihr vorhandenes Musterteil und ergänzen Sie einige Grunddaten. Wenn Sie das passende Verfahren noch nicht kennen, wählen Sie „Ich benötige eine Empfehlung“: Ein Ingenieur prüft die Anfrage und meldet sich mit Rückfragen oder einem Vorschlag.',
+                'files' => 'Akzeptierte Dateien: PDF (bemaßte Zeichnung), STEP/STP (3D-Modell), DXF/DWG. Eine vertrauliche Zeichnung kann später nach Unterzeichnung einer Vertraulichkeitsvereinbarung gesendet werden. Haben Sie keine Zeichnung, kann ein Musterteil der Ausgangspunkt sein.',
+                'checklist' => ['Zeichnung oder Musterteil', 'Werkstoff und Blechdicke', 'Jahresbedarf und Losgröße', 'Kritische Toleranzen', 'Oberflächenbehandlung (z. B. galvanische Verzinkung)', 'Gewünschter Liefertermin'],
             ],
         ],
     ],

@@ -302,4 +302,21 @@ class HubTest extends TestCase
         Setting::put('motion.enabled', false);
         $this->get('/')->assertOk()->assertSee('class="no-js motion-reduce motion-off"', false);
     }
+
+    /** Decizia beneficiarului: în conținutul paginilor publice scrie ARGENTO GROUP; companiile apar doar în secțiunea despre grup. */
+    public function test_public_pages_speak_as_argento_group(): void
+    {
+        foreach (array_keys(Locales::all()) as $loc) {
+            $urls = [page_url('solicita-oferta', $loc)];
+            foreach (Technology::where('is_published', true)->get() as $t) {
+                $urls[] = $t->url($loc);
+            }
+            foreach ($urls as $u) {
+                $html = $this->get($u)->assertOk()->getContent();
+                preg_match('~<main[^>]*>(.*)</main>~s', $html, $m);
+                $this->assertDoesNotMatchRegularExpression('~Grup Simex|GRUP SIMEX|FEPO|ELGAROM|Elgarom~', $m[1] ?? '', $u);
+                $this->assertStringContainsString('ARGENTO GROUP', $html, $u);
+            }
+        }
+    }
 }

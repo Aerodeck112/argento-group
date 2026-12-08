@@ -27,9 +27,9 @@ return [
         'slug' => 'zincare-electrolitica',
         'nav' => 'Zincare electrolitică',
         'title' => 'Zincare electrolitică slab acidă, pe dispozitive și în tamburi',
-        'lead' => 'Protecție anticorozivă prin depunerea controlată a unui strat de zinc pe piese din oțel. Procesul este executat de ELGAROM, în Târgu Mureș, pe o linie automatizată, cu pasivare și, pentru piesele mici, top coating.',
+        'lead' => 'Protecție anticorozivă prin depunerea controlată a unui strat de zinc pe piese din oțel. Procesul este executat de ARGENTO GROUP, în Târgu Mureș, pe o linie automatizată, cu pasivare și, pentru piesele mici, top coating.',
         'meta_title' => 'Zincare electrolitică slab acidă, Târgu Mureș | ARGENTO GROUP',
-        'meta_description' => 'Zincare electrolitică slab acidă la ELGAROM, Târgu Mureș: pe dispozitive sau în tamburi, pasivare și top coating. Ce date trimiteți pentru ofertă.',
+        'meta_description' => 'Zincare electrolitică slab acidă la ARGENTO GROUP, Târgu Mureș: pe dispozitive sau în tamburi, pasivare și top coating. Ce date trimiteți pentru ofertă.',
         'answers' => [
             'parts' => [
                 'h' => 'Ce piese se pot zinca și cum',
@@ -58,7 +58,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Cum intră reperul în analiză',
-                'body' => 'Cererile doar pentru zincare sunt preluate direct de ELGAROM. Dacă reperul se fabrică în grup și trebuie apoi zincat, menționați zincarea în aceeași cerere: aceasta ajunge și la ELGAROM.',
+                'body' => 'Cererile doar pentru zincare sunt preluate direct de ARGENTO GROUP. Dacă reperul se fabrică în grup și trebuie apoi zincat, menționați zincarea în aceeași cerere.',
                 'files' => 'Fișiere acceptate: PDF (desen cotat), STEP/STP (model 3D) sau o fotografie a piesei (JPG, PNG). Un desen confidențial poate fi trimis ulterior, după semnarea unui acord de confidențialitate.',
                 'checklist' => [
                     'Materialul de bază (marca oțelului; duritatea sau tratamentul termic, dacă este cazul)',
@@ -76,9 +76,9 @@ return [
         'slug' => 'electrolytic-zinc-plating',
         'nav' => 'Electrolytic zinc plating',
         'title' => 'Weak-acid electrolytic zinc plating, rack and barrel',
-        'lead' => 'Corrosion protection by controlled deposition of a zinc layer on steel parts. The process is carried out by ELGAROM in Târgu Mureș on an automated line, with passivation and, for small parts, a top coat.',
+        'lead' => 'Corrosion protection by controlled deposition of a zinc layer on steel parts. The process is carried out by ARGENTO GROUP in Târgu Mureș on an automated line, with passivation and, for small parts, a top coat.',
         'meta_title' => 'Electrolytic zinc plating, rack and barrel | ARGENTO GROUP',
-        'meta_description' => 'Weak-acid electrolytic zinc plating at ELGAROM, Târgu Mureș: rack or barrel plating, passivation and top coating. What to send for a quotation.',
+        'meta_description' => 'Weak-acid electrolytic zinc plating at ARGENTO GROUP, Târgu Mureș: rack or barrel plating, passivation and top coating. What to send for a quotation.',
         'answers' => [
             'parts' => [
                 'h' => 'Which parts can be plated, and how',
@@ -107,7 +107,7 @@ return [
             ],
             'intake' => [
                 'h' => 'How your part enters review',
-                'body' => 'Requests for zinc plating only are handled directly by ELGAROM. If the part is manufactured within the group and must then be zinc plated, mention the plating in the same request: it will also reach ELGAROM.',
+                'body' => 'Requests for zinc plating only are handled directly by ARGENTO GROUP. If the part is manufactured within the group and must then be zinc plated, mention the plating in the same request.',
                 'files' => 'Accepted files: PDF (dimensioned drawing), STEP/STP (3D model) or a photo of the part (JPG, PNG). A confidential drawing can be sent later, after a non-disclosure agreement is signed.',
                 'checklist' => [
                     'Base material (steel grade; hardness or heat treatment, if applicable)',
@@ -125,9 +125,9 @@ return [
         'slug' => 'galvanische-verzinkung',
         'nav' => 'Galvanische Verzinkung',
         'title' => 'Schwachsaure galvanische Verzinkung, Gestell- und Trommelware',
-        'lead' => 'Korrosionsschutz durch kontrollierte Abscheidung einer Zinkschicht auf Stahlteilen. Das Verfahren führt ELGAROM in Târgu Mureș auf einer automatisierten Anlage aus, mit Passivierung und bei Kleinteilen mit Top Coat.',
+        'lead' => 'Korrosionsschutz durch kontrollierte Abscheidung einer Zinkschicht auf Stahlteilen. Das Verfahren führt ARGENTO GROUP in Târgu Mureș auf einer automatisierten Anlage aus, mit Passivierung und bei Kleinteilen mit Top Coat.',
         'meta_title' => 'Schwachsaure galvanische Verzinkung, Târgu Mureș | ARGENTO GROUP',
-        'meta_description' => 'Schwachsaure galvanische Verzinkung bei ELGAROM in Târgu Mureș: Gestell- oder Trommelware, Passivierung und Top Coat. Welche Daten Sie für ein Angebot senden.',
+        'meta_description' => 'Schwachsaure galvanische Verzinkung bei ARGENTO GROUP in Târgu Mureș: Gestell- oder Trommelware, Passivierung und Top Coat. Welche Daten Sie für ein Angebot senden.',
         'answers' => [
             'parts' => [
                 'h' => 'Welche Teile sich verzinken lassen und wie',
@@ -156,7 +156,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Wie Ihr Teil in die Prüfung kommt',
-                'body' => 'Anfragen, die nur die Verzinkung betreffen, bearbeitet ELGAROM direkt. Wird das Teil in der Gruppe gefertigt und soll anschließend verzinkt werden, nennen Sie die Verzinkung in derselben Anfrage: Sie geht dann auch an ELGAROM.',
+                'body' => 'Anfragen, die nur die Verzinkung betreffen, bearbeitet ARGENTO GROUP direkt. Wird das Teil in der Gruppe gefertigt und soll anschließend verzinkt werden, nennen Sie die Verzinkung in derselben Anfrage.',
                 'files' => 'Akzeptierte Dateien: PDF (bemaßte Zeichnung), STEP/STP (3D-Modell) oder ein Foto des Teils (JPG, PNG). Eine vertrauliche Zeichnung kann später nach Unterzeichnung einer Vertraulichkeitsvereinbarung gesendet werden.',
                 'checklist' => [
                     'Grundwerkstoff (Stahlsorte; Härte oder Wärmebehandlung, falls zutreffend)',
@@ -174,9 +174,9 @@ return [
         'slug' => 'galvanikus-horganyzas',
         'nav' => 'Galvanikus horganyzás',
         'title' => 'Gyengén savas galvanikus horganyzás, függesztve és dobban',
-        'lead' => 'Korrózióvédelem acélalkatrészeken, szabályozott cinkréteg-leválasztással. Az eljárást az ELGAROM végzi Marosvásárhelyen (Târgu Mureș), automatizált soron, passziválással, kis alkatrészeknél top coat bevonattal.',
+        'lead' => 'Korrózióvédelem acélalkatrészeken, szabályozott cinkréteg-leválasztással. Az eljárást az ARGENTO GROUP végzi Marosvásárhelyen (Târgu Mureș), automatizált soron, passziválással, kis alkatrészeknél top coat bevonattal.',
         'meta_title' => 'Gyengén savas galvanikus horganyzás, Marosvásárhely (Târgu Mureș) | ARGENTO GROUP',
-        'meta_description' => 'Gyengén savas galvanikus horganyzás az ELGAROM-nál, Marosvásárhelyen (Târgu Mureș): függesztve vagy dobban, passziválás és top coat. Milyen adatokat küldjön az ajánlatkéréshez.',
+        'meta_description' => 'Gyengén savas galvanikus horganyzás az ARGENTO GROUP-nál, Marosvásárhelyen (Târgu Mureș): függesztve vagy dobban, passziválás és top coat. Milyen adatokat küldjön az ajánlatkéréshez.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen alkatrészek horganyozhatók, és hogyan',
@@ -205,7 +205,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Hogyan indul az alkatrész elemzése',
-                'body' => 'A kizárólag horganyzásra vonatkozó ajánlatkéréseket közvetlenül az ELGAROM kezeli. Ha az alkatrész a csoporton belül készül, és utána horganyozni kell, a horganyzást ugyanabban az ajánlatkérésben jelezze: így a kérés az ELGAROM-hoz is eljut.',
+                'body' => 'A kizárólag horganyzásra vonatkozó ajánlatkéréseket közvetlenül az ARGENTO GROUP kezeli. Ha az alkatrész a csoporton belül készül, és utána horganyozni kell, a horganyzást ugyanabban az ajánlatkérésben jelezze.',
                 'files' => 'Elfogadott fájlok: PDF (méretezett rajz), STEP/STP (3D-modell) vagy az alkatrész fényképe (JPG, PNG). Bizalmas rajz később, titoktartási megállapodás aláírása után is küldhető.',
                 'checklist' => [
                     'Alapanyag (acélminőség; keménység vagy hőkezelés, ha van)',
@@ -223,9 +223,9 @@ return [
         'slug' => 'elektrolitno-potsinkovane',
         'nav' => 'Електролитно поцинковане',
         'title' => 'Слабокисело електролитно поцинковане, на окачване и в барабани',
-        'lead' => 'Антикорозионна защита чрез контролирано отлагане на цинков слой върху стоманени детайли. Процесът се изпълнява от ELGAROM в Търгу Муреш на автоматизирана линия, с пасивиране, а за дребните детайли и с топ коут.',
+        'lead' => 'Антикорозионна защита чрез контролирано отлагане на цинков слой върху стоманени детайли. Процесът се изпълнява от ARGENTO GROUP в Търгу Муреш на автоматизирана линия, с пасивиране, а за дребните детайли и с топ коут.',
         'meta_title' => 'Електролитно поцинковане, окачване и барабан | ARGENTO GROUP',
-        'meta_description' => 'Слабокисело електролитно поцинковане в ELGAROM, Търгу Муреш: на окачване или в барабани, пасивиране и топ коут. Какви данни да изпратите за оферта.',
+        'meta_description' => 'Слабокисело електролитно поцинковане в ARGENTO GROUP, Търгу Муреш: на окачване или в барабани, пасивиране и топ коут. Какви данни да изпратите за оферта.',
         'answers' => [
             'parts' => [
                 'h' => 'Кои детайли могат да се поцинковат и как',
@@ -254,7 +254,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Как детайлът постъпва за анализ',
-                'body' => 'Запитванията само за поцинковане се обработват директно от ELGAROM. Ако детайлът се произвежда в групата и след това трябва да бъде поцинкован, посочете поцинковането в същото запитване: то ще достигне и до ELGAROM.',
+                'body' => 'Запитванията само за поцинковане се обработват директно от ARGENTO GROUP. Ако детайлът се произвежда в групата и след това трябва да бъде поцинкован, посочете поцинковането в същото запитване.',
                 'files' => 'Приемани файлове: PDF (оразмерен чертеж), STEP/STP (3D модел) или снимка на детайла (JPG, PNG). Поверителен чертеж може да бъде изпратен по-късно, след подписване на споразумение за поверителност.',
                 'checklist' => [
                     'Основен материал (марка стомана; твърдост или термична обработка, ако е приложимо)',
@@ -272,9 +272,9 @@ return [
         'slug' => 'zincatura-elettrolitica',
         'nav' => 'Zincatura elettrolitica',
         'title' => 'Zincatura elettrolitica debolmente acida, a telaio e a rotobarile',
-        'lead' => 'Protezione dalla corrosione mediante deposito controllato di uno strato di zinco su pezzi in acciaio. Il processo è eseguito da ELGAROM a Târgu Mureș su un impianto automatizzato, con passivazione e, per i pezzi piccoli, top coat.',
+        'lead' => 'Protezione dalla corrosione mediante deposito controllato di uno strato di zinco su pezzi in acciaio. Il processo è eseguito da ARGENTO GROUP a Târgu Mureș su un impianto automatizzato, con passivazione e, per i pezzi piccoli, top coat.',
         'meta_title' => 'Zincatura elettrolitica a telaio e a rotobarile | ARGENTO GROUP',
-        'meta_description' => 'Zincatura elettrolitica debolmente acida presso ELGAROM, Târgu Mureș: a telaio o a rotobarile, passivazione e top coat. Quali dati inviare per un’offerta.',
+        'meta_description' => 'Zincatura elettrolitica debolmente acida presso ARGENTO GROUP, Târgu Mureș: a telaio o a rotobarile, passivazione e top coat. Quali dati inviare per un’offerta.',
         'answers' => [
             'parts' => [
                 'h' => 'Quali pezzi si possono zincare e come',
@@ -303,7 +303,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Come il pezzo entra in analisi',
-                'body' => 'Le richieste di sola zincatura sono gestite direttamente da ELGAROM. Se il pezzo viene prodotto all’interno del gruppo e deve poi essere zincato, indichi la zincatura nella stessa richiesta: arriverà anche a ELGAROM.',
+                'body' => 'Le richieste di sola zincatura sono gestite direttamente da ARGENTO GROUP. Se il pezzo viene prodotto all’interno del gruppo e deve poi essere zincato, indichi la zincatura nella stessa richiesta.',
                 'files' => 'File accettati: PDF (disegno quotato), STEP/STP (modello 3D) o una foto del pezzo (JPG, PNG). Un disegno riservato può essere inviato in seguito, dopo la firma di un accordo di riservatezza.',
                 'checklist' => [
                     'Materiale base (tipo di acciaio; durezza o trattamento termico, se presente)',
@@ -321,9 +321,9 @@ return [
         'slug' => 'zingage-electrolytique',
         'nav' => 'Zingage électrolytique',
         'title' => 'Zingage électrolytique en bain faiblement acide, à l’attache et au tonneau',
-        'lead' => 'Protection anticorrosion par dépôt contrôlé d’une couche de zinc sur des pièces en acier. Le procédé est réalisé par ELGAROM à Târgu Mureș, sur une ligne automatisée, avec passivation et, pour les petites pièces, top coat.',
+        'lead' => 'Protection anticorrosion par dépôt contrôlé d’une couche de zinc sur des pièces en acier. Le procédé est réalisé par ARGENTO GROUP à Târgu Mureș, sur une ligne automatisée, avec passivation et, pour les petites pièces, top coat.',
         'meta_title' => 'Zingage électrolytique à l’attache et au tonneau | ARGENTO GROUP',
-        'meta_description' => 'Zingage électrolytique faiblement acide chez ELGAROM, Târgu Mureș : à l’attache ou au tonneau, passivation et top coat. Quelles données envoyer pour un devis.',
+        'meta_description' => 'Zingage électrolytique faiblement acide chez ARGENTO GROUP, Târgu Mureș : à l’attache ou au tonneau, passivation et top coat. Quelles données envoyer pour un devis.',
         'answers' => [
             'parts' => [
                 'h' => 'Quelles pièces peuvent être zinguées et comment',
@@ -352,7 +352,7 @@ return [
             ],
             'intake' => [
                 'h' => 'Comment votre pièce est prise en charge',
-                'body' => 'Les demandes portant uniquement sur le zingage sont traitées directement par ELGAROM. Si la pièce est fabriquée au sein du groupe et doit ensuite être zinguée, mentionnez le zingage dans la même demande : elle parviendra aussi à ELGAROM.',
+                'body' => 'Les demandes portant uniquement sur le zingage sont traitées directement par ARGENTO GROUP. Si la pièce est fabriquée au sein du groupe et doit ensuite être zinguée, mentionnez le zingage dans la même demande.',
                 'files' => 'Fichiers acceptés : PDF (plan coté), STEP/STP (modèle 3D) ou une photo de la pièce (JPG, PNG). Un plan confidentiel peut être envoyé plus tard, après signature d’un accord de confidentialité.',
                 'checklist' => [
                     'Matière de base (nuance d’acier ; dureté ou traitement thermique, le cas échéant)',

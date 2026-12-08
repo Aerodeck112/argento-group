@@ -35,7 +35,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Ce repere se pot produce',
-                'body' => "Piese metalice în serie, livrate ca repere finite: piese ștanțate și îndoite din tablă, piese ambutisate (cu cavitate, obținute prin deformarea la rece a tablei subțiri) și piese prelucrate prin așchiere. Punctul de plecare poate fi desenul tehnic sau o piesă fizică: dacă nu există desen, desenele tehnice și modelul 3D se întocmesc după piesă.\n\nÎn grup, producția de serie se execută la Grup Simex. Ștanțele și matrițele de deformare la rece se proiectează și se execută la FEPO; sunt scule pentru presă, nu matrițe de injecție sau de turnare. Zincarea electrolitică, dacă finisajul o cere, se face la ELGAROM.",
+                'body' => "Piese metalice în serie, livrate ca repere finite: piese ștanțate și îndoite din tablă, piese ambutisate (cu cavitate, obținute prin deformarea la rece a tablei subțiri) și piese prelucrate prin așchiere. Punctul de plecare poate fi desenul tehnic sau o piesă fizică: dacă nu există desen, desenele tehnice și modelul 3D se întocmesc după piesă.\n\nProducția de serie se execută în ARGENTO GROUP. Tot aici se proiectează și se execută ștanțele și matrițele de deformare la rece; sunt scule pentru presă, nu matrițe de injecție sau de turnare. Zincarea electrolitică, dacă finisajul o cere, se face tot în cadrul ARGENTO GROUP.",
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
@@ -77,7 +77,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Which parts we can make',
-                'body' => "Metal parts in series, delivered as finished components: parts stamped and bent from sheet metal, deep-drawn parts (hollow parts obtained by cold forming of thin sheet) and machined parts. The starting point can be a technical drawing or a physical part: if no drawing exists, the technical drawings and the 3D model are prepared from the part.\n\nWithin the group, series production is carried out by Grup Simex. Stamping and cold-forming dies are designed and built by FEPO; these are press tools, not injection or casting moulds. Electrolytic zinc plating, where the finish requires it, is carried out by ELGAROM.",
+                'body' => "Metal parts in series, delivered as finished components: parts stamped and bent from sheet metal, deep-drawn parts (hollow parts obtained by cold forming of thin sheet) and machined parts. The starting point can be a technical drawing or a physical part: if no drawing exists, the technical drawings and the 3D model are prepared from the part.\n\nSeries production is carried out by ARGENTO GROUP. Stamping and cold-forming dies are also designed and built within ARGENTO GROUP; these are press tools, not injection or casting moulds. Electrolytic zinc plating, where the finish requires it, is likewise carried out within ARGENTO GROUP.",
             ],
             'applications' => [
                 'h' => 'For which applications',
@@ -119,7 +119,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Welche Teile wir fertigen können',
-                'body' => "Metallteile in Serie, geliefert als Fertigteile: aus Blech gestanzte und gebogene Teile, Tiefziehteile (mit Hohlform, durch Kaltumformung von dünnem Blech hergestellt) und spanend bearbeitete Teile. Ausgangspunkt kann eine technische Zeichnung oder ein Musterteil sein: Liegt keine Zeichnung vor, werden die technischen Zeichnungen und das 3D-Modell anhand des Musterteils erstellt.\n\nInnerhalb der Gruppe erfolgt die Serienfertigung bei Grup Simex. Stanz- und Umformwerkzeuge für die Kaltumformung werden bei FEPO konstruiert und gebaut; es handelt sich um Pressenwerkzeuge, nicht um Spritzgieß- oder Gießformen. Die galvanische Verzinkung übernimmt, sofern sie gefordert ist, ELGAROM.",
+                'body' => "Metallteile in Serie, geliefert als Fertigteile: aus Blech gestanzte und gebogene Teile, Tiefziehteile (mit Hohlform, durch Kaltumformung von dünnem Blech hergestellt) und spanend bearbeitete Teile. Ausgangspunkt kann eine technische Zeichnung oder ein Musterteil sein: Liegt keine Zeichnung vor, werden die technischen Zeichnungen und das 3D-Modell anhand des Musterteils erstellt.\n\nDie Serienfertigung erfolgt bei ARGENTO GROUP. Auch die Stanz- und Umformwerkzeuge für die Kaltumformung werden bei ARGENTO GROUP konstruiert und gebaut; es handelt sich um Pressenwerkzeuge, nicht um Spritzgieß- oder Gießformen. Die galvanische Verzinkung übernimmt, sofern sie gefordert ist, ebenfalls ARGENTO GROUP.",
             ],
             'applications' => [
                 'h' => 'Für welche Anwendungen',
@@ -161,7 +161,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Milyen alkatrészeket gyárthatunk',
-                'body' => "Sorozatgyártású fémalkatrészek, készre gyártva: lemezből sajtolt és hajlított alkatrészek, mélyhúzott alkatrészek (üreges kialakítással, vékony lemez hidegalakításával) és forgácsolt alkatrészek. A kiindulópont lehet műszaki rajz vagy fizikai alkatrész: ha nincs rajz, a műszaki rajzok és a 3D-modell az alkatrész alapján készülnek el.\n\nA csoporton belül a sorozatgyártást a Grup Simex végzi. A sajtoló- és hidegalakító szerszámokat a FEPO tervezi és gyártja; ezek présszerszámok, nem fröccsöntő szerszámok vagy öntőformák. A galvanikus horganyzást, ha a felületkezelés megköveteli, az ELGAROM végzi.",
+                'body' => "Sorozatgyártású fémalkatrészek, készre gyártva: lemezből sajtolt és hajlított alkatrészek, mélyhúzott alkatrészek (üreges kialakítással, vékony lemez hidegalakításával) és forgácsolt alkatrészek. A kiindulópont lehet műszaki rajz vagy fizikai alkatrész: ha nincs rajz, a műszaki rajzok és a 3D-modell az alkatrész alapján készülnek el.\n\nA sorozatgyártást az ARGENTO GROUP végzi. A sajtoló- és hidegalakító szerszámokat szintén az ARGENTO GROUP tervezi és gyártja; ezek présszerszámok, nem fröccsöntő szerszámok vagy öntőformák. A galvanikus horganyzást, ha a felületkezelés megköveteli, ugyancsak az ARGENTO GROUP végzi.",
             ],
             'applications' => [
                 'h' => 'Milyen alkalmazásokhoz',
@@ -203,7 +203,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Какви детайли можем да произвеждаме',
-                'body' => "Серийни метални детайли, доставяни като готови компоненти: щанцовани и огънати детайли от ламарина, дълбоко изтеглени детайли (с кухина, получени чрез студено деформиране на тънка ламарина) и механично обработени детайли. Отправна точка може да бъде технически чертеж или физически детайл: ако няма чертеж, техническите чертежи и 3D моделът се изготвят по детайла.\n\nВ рамките на групата серийното производство се извършва от Grup Simex. Щанците и матриците за студено деформиране се проектират и изработват от FEPO; това са инструменти за преса, а не шприцформи или леярски форми. Електролитното поцинковане, когато повърхностната обработка го изисква, се извършва от ELGAROM.",
+                'body' => "Серийни метални детайли, доставяни като готови компоненти: щанцовани и огънати детайли от ламарина, дълбоко изтеглени детайли (с кухина, получени чрез студено деформиране на тънка ламарина) и механично обработени детайли. Отправна точка може да бъде технически чертеж или физически детайл: ако няма чертеж, техническите чертежи и 3D моделът се изготвят по детайла.\n\nСерийното производство се извършва от ARGENTO GROUP. Щанците и матриците за студено деформиране се проектират и изработват също в ARGENTO GROUP; това са инструменти за преса, а не шприцформи или леярски форми. Електролитното поцинковане, когато повърхностната обработка го изисква, се извършва отново в рамките на ARGENTO GROUP.",
             ],
             'applications' => [
                 'h' => 'За какви приложения',
@@ -245,7 +245,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Quali pezzi si possono produrre',
-                'body' => "Componenti metallici in serie, consegnati come pezzi finiti: pezzi tranciati e piegati da lamiera, pezzi imbutiti (con una cavità, ottenuti per deformazione a freddo di lamiera sottile) e pezzi lavorati meccanicamente. Il punto di partenza può essere un disegno tecnico o un pezzo fisico: se il disegno non esiste, i disegni tecnici e il modello 3D vengono ricavati dal pezzo.\n\nAll’interno del gruppo la produzione di serie è eseguita da Grup Simex. Gli stampi di tranciatura e di deformazione a freddo sono progettati e costruiti da FEPO; si tratta di stampi per pressa, non di stampi a iniezione o per fonderia. La zincatura elettrolitica, quando la finitura la richiede, è eseguita da ELGAROM.",
+                'body' => "Componenti metallici in serie, consegnati come pezzi finiti: pezzi tranciati e piegati da lamiera, pezzi imbutiti (con una cavità, ottenuti per deformazione a freddo di lamiera sottile) e pezzi lavorati meccanicamente. Il punto di partenza può essere un disegno tecnico o un pezzo fisico: se il disegno non esiste, i disegni tecnici e il modello 3D vengono ricavati dal pezzo.\n\nLa produzione di serie è eseguita da ARGENTO GROUP. Anche gli stampi di tranciatura e di deformazione a freddo sono progettati e costruiti all’interno di ARGENTO GROUP; si tratta di stampi per pressa, non di stampi a iniezione o per fonderia. La zincatura elettrolitica, quando la finitura la richiede, è eseguita sempre da ARGENTO GROUP.",
             ],
             'applications' => [
                 'h' => 'Per quali applicazioni',
@@ -287,7 +287,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Quelles pièces nous pouvons produire',
-                'body' => "Des pièces métalliques en série, livrées comme composants finis : pièces découpées et pliées en tôle, pièces embouties (avec une cavité, obtenues par formage à froid de tôle mince) et pièces usinées. Le point de départ peut être un plan technique ou une pièce physique : en l’absence de plan, les plans techniques et le modèle 3D sont établis d’après la pièce.\n\nAu sein du groupe, la production de série est réalisée par Grup Simex. Les outils de découpage et de formage à froid sont conçus et fabriqués par FEPO ; il s’agit d’outils de presse, et non de moules d’injection ou de fonderie. Le zingage électrolytique, lorsque la finition l’exige, est réalisé par ELGAROM.",
+                'body' => "Des pièces métalliques en série, livrées comme composants finis : pièces découpées et pliées en tôle, pièces embouties (avec une cavité, obtenues par formage à froid de tôle mince) et pièces usinées. Le point de départ peut être un plan technique ou une pièce physique : en l’absence de plan, les plans techniques et le modèle 3D sont établis d’après la pièce.\n\nLa production de série est réalisée par ARGENTO GROUP. Les outils de découpage et de formage à froid sont eux aussi conçus et fabriqués au sein d’ARGENTO GROUP ; il s’agit d’outils de presse, et non de moules d’injection ou de fonderie. Le zingage électrolytique, lorsque la finition l’exige, est également réalisé par ARGENTO GROUP.",
             ],
             'applications' => [
                 'h' => 'Pour quelles applications',

@@ -49,9 +49,9 @@ class ContentSeeder extends Seeder
             'hala-prese' => ['Hala de prese pentru ștanțare', 'stantare'],
             'rulou-tabla' => ['Rulou de tablă pregătit pentru alimentarea presei', 'stantare'],
             'piese-perforate' => ['Piese metalice perforate, obținute prin ștanțare', 'stantare'],
-            'linia-zincare-bai' => ['Băile liniei de zincare electrolitică ELGAROM', 'zincare'],
-            'centrifuge-top-coating' => ['Centrifuge pentru top coating la piese mici, ELGAROM', 'zincare'],
-            'laborator-chimic' => ['Laboratorul chimic ELGAROM', 'zincare'],
+            'linia-zincare-bai' => ['Băile liniei de zincare electrolitică ARGENTO GROUP', 'zincare'],
+            'centrifuge-top-coating' => ['Centrifuge pentru top coating la piese mici', 'zincare'],
+            'laborator-chimic' => ['Laboratorul chimic al liniei de zincare', 'zincare'],
             'logo-argento-alb' => ['ARGENTO GROUP', 'identitate'],  // logo-ul website 8 (alb, pentru fundal închis)
             'logo-fepo' => ['FEPO', 'identitate'],
             'logo-grup-simex' => ['Grup Simex', 'identitate'],

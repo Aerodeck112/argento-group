@@ -22,18 +22,18 @@ return [
         'slug' => 'prelucrari-cnc',
         'nav' => 'Prelucrări CNC',
         'title' => 'Prelucrări CNC: strunjire și frezare',
-        'lead' => 'Piese strunjite, frezate și găurite după desen, executate de Grup Simex pe mașini CNC, în serii mici și mari: pentru comenzile clienților și pentru componente de ștanțe și matrițe.',
+        'lead' => 'Piese strunjite, frezate și găurite după desen, executate de ARGENTO GROUP pe mașini CNC, în serii mici și mari: pentru comenzile clienților și pentru componente de ștanțe și matrițe.',
         'meta_title' => 'Prelucrări CNC: strunjire și frezare | ARGENTO GROUP',
         'meta_description' => 'Strunjire, frezare și găurire CNC după desen: ce repere se pot executa, ce date trimiteți pentru ofertă și cum se validează piesa. Trimiteți desenul.',
         'answers' => [
             'parts' => [
                 'h' => 'Ce repere se pot produce',
-                'body' => "Strunjirea se potrivește pieselor de revoluție: arbori, bucșe, bolțuri, flanșe, piese filetate. Frezarea se potrivește pieselor prismatice: plăci, suporturi, carcase, piese cu buzunare, canale și contururi. Găurirea completează ambele operații, pentru găuri de trecere și găuri filetate.\n\nGrup Simex execută aceste operații atât pentru repere comandate de clienți, cât și pentru componente de ștanțe și matrițe de deformare la rece. Se prelucrează materiale metalice și, la cerere, nemetalice, în serii mici și mari.",
+                'body' => "Strunjirea se potrivește pieselor de revoluție: arbori, bucșe, bolțuri, flanșe, piese filetate. Frezarea se potrivește pieselor prismatice: plăci, suporturi, carcase, piese cu buzunare, canale și contururi. Găurirea completează ambele operații, pentru găuri de trecere și găuri filetate.\n\nARGENTO GROUP execută aceste operații atât pentru repere comandate de clienți, cât și pentru componente de ștanțe și matrițe de deformare la rece. Se prelucrează materiale metalice și, la cerere, nemetalice, în serii mici și mari.",
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
                 'body' => 'Piese pentru echipamente și utilaje industriale, componente mecanice pentru ansambluri, piese de schimb executate după o piesă fizică, componente pentru ștanțe și matrițe de deformare la rece.',
-                'note' => 'Operațiile conexe din grup, cum sunt electroeroziunea la Grup Simex și zincarea electrolitică la ELGAROM, se pot discuta în aceeași cerere.',
+                'note' => 'Operațiile conexe, cum sunt electroeroziunea și zincarea electrolitică, tot în ARGENTO GROUP, se pot discuta în aceeași cerere.',
             ],
             'limits' => [
                 'h' => 'În ce limite',
@@ -64,18 +64,18 @@ return [
         'slug' => 'cnc-machining',
         'nav' => 'CNC machining',
         'title' => 'CNC machining: turning and milling',
-        'lead' => 'Turned, milled and drilled parts made to drawing on CNC machines by Grup Simex, in small and large batches: for customer orders and for stamping and forming die components.',
+        'lead' => 'Turned, milled and drilled parts made to drawing on CNC machines by ARGENTO GROUP, in small and large batches: for customer orders and for stamping and forming die components.',
         'meta_title' => 'CNC machining: turning and milling | ARGENTO GROUP',
         'meta_description' => 'CNC turning, milling and drilling to drawing: which parts can be made, what to send for a quotation and how the part is validated. Send your drawing for review.',
         'answers' => [
             'parts' => [
                 'h' => 'Which parts we can make',
-                'body' => "Turning suits rotational parts: shafts, bushings, pins, flanges, threaded parts. Milling suits prismatic parts: plates, brackets, housings, parts with pockets, slots and contours. Drilling complements both operations, for through holes and tapped holes.\n\nGrup Simex carries out these operations both for parts ordered by customers and for components of cold-forming stamping dies. Both metals and, on request, non-metallic materials can be machined, in small and large batches.",
+                'body' => "Turning suits rotational parts: shafts, bushings, pins, flanges, threaded parts. Milling suits prismatic parts: plates, brackets, housings, parts with pockets, slots and contours. Drilling complements both operations, for through holes and tapped holes.\n\nARGENTO GROUP carries out these operations both for parts ordered by customers and for components of cold-forming stamping dies. Both metals and, on request, non-metallic materials can be machined, in small and large batches.",
             ],
             'applications' => [
                 'h' => 'For which applications',
                 'body' => 'Parts for industrial equipment and machinery, mechanical components for assemblies, replacement parts made from a physical sample, components for cold-forming stamping dies.',
-                'note' => 'Related operations within the group, such as electrical discharge machining at Grup Simex and electrolytic zinc plating at ELGAROM, can be discussed in the same request.',
+                'note' => 'Related operations within ARGENTO GROUP, such as electrical discharge machining and electrolytic zinc plating, can be discussed in the same request.',
             ],
             'limits' => [
                 'h' => 'Within which limits',
@@ -106,18 +106,18 @@ return [
         'slug' => 'cnc-bearbeitung',
         'nav' => 'CNC-Bearbeitung',
         'title' => 'CNC-Bearbeitung: Drehen und Fräsen',
-        'lead' => 'Dreh-, Fräs- und Bohrteile nach Zeichnung, von Grup Simex auf CNC-Maschinen gefertigt, in kleinen und großen Serien: für Kundenaufträge und für Komponenten von Stanz- und Umformwerkzeugen.',
+        'lead' => 'Dreh-, Fräs- und Bohrteile nach Zeichnung, von ARGENTO GROUP auf CNC-Maschinen gefertigt, in kleinen und großen Serien: für Kundenaufträge und für Komponenten von Stanz- und Umformwerkzeugen.',
         'meta_title' => 'CNC-Bearbeitung: Drehen und Fräsen | ARGENTO GROUP',
         'meta_description' => 'CNC-Drehen, -Fräsen und -Bohren nach Zeichnung: welche Teile möglich sind, welche Daten Sie für ein Angebot senden und wie das Teil freigegeben wird.',
         'answers' => [
             'parts' => [
                 'h' => 'Welche Teile wir fertigen können',
-                'body' => "Drehen eignet sich für rotationssymmetrische Teile: Wellen, Buchsen, Bolzen, Flansche, Gewindeteile. Fräsen eignet sich für prismatische Teile: Platten, Halter, Gehäuse, Teile mit Taschen, Nuten und Konturen. Bohren ergänzt beide Verfahren für Durchgangs- und Gewindebohrungen.\n\nGrup Simex führt diese Arbeitsgänge sowohl für Kundenteile als auch für Komponenten von Stanz- und Umformwerkzeugen der Kaltumformung aus. Bearbeitet werden metallische und auf Anfrage auch nichtmetallische Werkstoffe, in kleinen und großen Serien.",
+                'body' => "Drehen eignet sich für rotationssymmetrische Teile: Wellen, Buchsen, Bolzen, Flansche, Gewindeteile. Fräsen eignet sich für prismatische Teile: Platten, Halter, Gehäuse, Teile mit Taschen, Nuten und Konturen. Bohren ergänzt beide Verfahren für Durchgangs- und Gewindebohrungen.\n\nARGENTO GROUP führt diese Arbeitsgänge sowohl für Kundenteile als auch für Komponenten von Stanz- und Umformwerkzeugen der Kaltumformung aus. Bearbeitet werden metallische und auf Anfrage auch nichtmetallische Werkstoffe, in kleinen und großen Serien.",
             ],
             'applications' => [
                 'h' => 'Für welche Anwendungen',
                 'body' => 'Teile für Industrieanlagen und Maschinen, mechanische Komponenten für Baugruppen, Ersatzteile nach Musterteil, Komponenten für Stanz- und Umformwerkzeuge der Kaltumformung.',
-                'note' => 'Verwandte Arbeitsgänge innerhalb der Gruppe, etwa die Funkenerosion bei Grup Simex und die galvanische Verzinkung bei ELGAROM, können in derselben Anfrage besprochen werden.',
+                'note' => 'Verwandte Arbeitsgänge innerhalb von ARGENTO GROUP, etwa die Funkenerosion und die galvanische Verzinkung, können in derselben Anfrage besprochen werden.',
             ],
             'limits' => [
                 'h' => 'In welchen Grenzen',
@@ -148,18 +148,18 @@ return [
         'slug' => 'cnc-megmunkalas',
         'nav' => 'CNC-megmunkálás',
         'title' => 'CNC-megmunkálás: esztergálás és marás',
-        'lead' => 'Rajz szerint esztergált, mart és fúrt alkatrészek, amelyeket a Grup Simex CNC-gépeken gyárt kis- és nagysorozatban: ügyfélmegrendelésekre, valamint sajtoló- és alakítószerszámok elemeihez.',
+        'lead' => 'Rajz szerint esztergált, mart és fúrt alkatrészek, amelyeket az ARGENTO GROUP CNC-gépeken gyárt kis- és nagysorozatban: ügyfélmegrendelésekre, valamint sajtoló- és alakítószerszámok elemeihez.',
         'meta_title' => 'CNC-megmunkálás: esztergálás és marás | ARGENTO GROUP',
         'meta_description' => 'CNC-esztergálás, -marás és -fúrás rajz szerint: milyen alkatrészek készülhetnek, milyen adatokat küldjön ajánlatkéréshez, és hogyan validáljuk az alkatrészt.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen alkatrészeket gyárthatunk',
-                'body' => "Az esztergálás forgástestekhez illik: tengelyek, perselyek, csapok, karimák, menetes alkatrészek. A marás prizmatikus alkatrészekhez illik: lapok, tartók, házak, zsebekkel, hornyokkal és kontúrokkal ellátott alkatrészek. A fúrás mindkét műveletet kiegészíti átmenő és menetes furatokhoz.\n\nA Grup Simex ezeket a műveleteket az ügyfelek által rendelt alkatrészekhez és a hidegalakító sajtoló- és alakítószerszámok elemeihez egyaránt végzi. Fémes és – kérésre – nemfémes anyagokat is megmunkál, kis- és nagysorozatban.",
+                'body' => "Az esztergálás forgástestekhez illik: tengelyek, perselyek, csapok, karimák, menetes alkatrészek. A marás prizmatikus alkatrészekhez illik: lapok, tartók, házak, zsebekkel, hornyokkal és kontúrokkal ellátott alkatrészek. A fúrás mindkét műveletet kiegészíti átmenő és menetes furatokhoz.\n\nAz ARGENTO GROUP ezeket a műveleteket az ügyfelek által rendelt alkatrészekhez és a hidegalakító sajtoló- és alakítószerszámok elemeihez egyaránt végzi. Fémes és – kérésre – nemfémes anyagokat is megmunkál, kis- és nagysorozatban.",
             ],
             'applications' => [
                 'h' => 'Milyen alkalmazásokhoz',
                 'body' => 'Ipari berendezések és gépek alkatrészei, szerelt egységek mechanikus elemei, fizikai minta alapján gyártott pótalkatrészek, hidegalakító sajtoló- és alakítószerszámok elemei.',
-                'note' => 'A csoporton belüli kapcsolódó műveletek – például a szikraforgácsolás a Grup Simexnél és a galvanikus horganyzás az ELGAROM-nál – ugyanabban az ajánlatkérésben egyeztethetők.',
+                'note' => 'Az ARGENTO GROUP-on belüli kapcsolódó műveletek – például a szikraforgácsolás és a galvanikus horganyzás – ugyanabban az ajánlatkérésben egyeztethetők.',
             ],
             'limits' => [
                 'h' => 'Milyen határok között',
@@ -190,18 +190,18 @@ return [
         'slug' => 'cnc-obrabotka',
         'nav' => 'CNC обработка',
         'title' => 'CNC обработка: струговане и фрезоване',
-        'lead' => 'Струговани, фрезовани и пробити детайли по чертеж, изработвани от Grup Simex на CNC машини в малки и големи серии: по поръчка на клиенти и като компоненти за щанци и матрици.',
+        'lead' => 'Струговани, фрезовани и пробити детайли по чертеж, изработвани от ARGENTO GROUP на CNC машини в малки и големи серии: по поръчка на клиенти и като компоненти за щанци и матрици.',
         'meta_title' => 'CNC обработка: струговане и фрезоване | ARGENTO GROUP',
         'meta_description' => 'CNC струговане, фрезоване и пробиване по чертеж: какви детайли могат да се изработят, какви данни да изпратите за оферта и как се валидира детайлът. Изпратете чертежа си.',
         'answers' => [
             'parts' => [
                 'h' => 'Какви детайли можем да произвеждаме',
-                'body' => "Струговането е подходящо за ротационни детайли: валове, втулки, щифтове, фланци, детайли с резба. Фрезоването е подходящо за призматични детайли: плочи, стойки, корпуси, детайли с джобове, канали и контури. Пробиването допълва двете операции при проходни и резбови отвори.\n\nGrup Simex изпълнява тези операции както за детайли, поръчани от клиенти, така и за компоненти на щанци и матрици за студено деформиране. Обработват се метални и при заявка неметални материали, в малки и големи серии.",
+                'body' => "Струговането е подходящо за ротационни детайли: валове, втулки, щифтове, фланци, детайли с резба. Фрезоването е подходящо за призматични детайли: плочи, стойки, корпуси, детайли с джобове, канали и контури. Пробиването допълва двете операции при проходни и резбови отвори.\n\nARGENTO GROUP изпълнява тези операции както за детайли, поръчани от клиенти, така и за компоненти на щанци и матрици за студено деформиране. Обработват се метални и при заявка неметални материали, в малки и големи серии.",
             ],
             'applications' => [
                 'h' => 'За какви приложения',
                 'body' => 'Детайли за промишлено оборудване и машини, механични компоненти за възли, резервни части, изработени по физическа мостра, компоненти за щанци и матрици за студено деформиране.',
-                'note' => 'Свързаните операции в групата – например електроерозийната обработка в Grup Simex и електролитното поцинковане в ELGAROM – могат да бъдат обсъдени в същото запитване.',
+                'note' => 'Свързаните операции в ARGENTO GROUP – например електроерозийната обработка и електролитното поцинковане – могат да бъдат обсъдени в същото запитване.',
             ],
             'limits' => [
                 'h' => 'В какви граници',
@@ -232,18 +232,18 @@ return [
         'slug' => 'lavorazioni-cnc',
         'nav' => 'Lavorazioni CNC',
         'title' => 'Lavorazioni CNC: tornitura e fresatura',
-        'lead' => 'Pezzi torniti, fresati e forati a disegno, realizzati da Grup Simex su macchine CNC in piccole e grandi serie: su ordine dei clienti e come componenti per stampi di tranciatura e deformazione a freddo.',
+        'lead' => 'Pezzi torniti, fresati e forati a disegno, realizzati da ARGENTO GROUP su macchine CNC in piccole e grandi serie: su ordine dei clienti e come componenti per stampi di tranciatura e deformazione a freddo.',
         'meta_title' => 'Lavorazioni CNC: tornitura e fresatura | ARGENTO GROUP',
         'meta_description' => 'Tornitura, fresatura e foratura CNC a disegno: quali pezzi si possono realizzare, quali dati inviare per un’offerta e come viene validato il pezzo. Ci invii il disegno.',
         'answers' => [
             'parts' => [
                 'h' => 'Quali pezzi si possono produrre',
-                'body' => "La tornitura è adatta ai pezzi di rivoluzione: alberi, boccole, perni, flange, particolari filettati. La fresatura è adatta ai pezzi prismatici: piastre, staffe, carter, pezzi con tasche, cave e profili. La foratura completa entrambe le lavorazioni per fori passanti e filettati.\n\nGrup Simex esegue queste lavorazioni sia per pezzi ordinati dai clienti sia per componenti di stampi di tranciatura e deformazione a freddo. Si lavorano materiali metallici e, su richiesta, non metallici, in piccole e grandi serie.",
+                'body' => "La tornitura è adatta ai pezzi di rivoluzione: alberi, boccole, perni, flange, particolari filettati. La fresatura è adatta ai pezzi prismatici: piastre, staffe, carter, pezzi con tasche, cave e profili. La foratura completa entrambe le lavorazioni per fori passanti e filettati.\n\nARGENTO GROUP esegue queste lavorazioni sia per pezzi ordinati dai clienti sia per componenti di stampi di tranciatura e deformazione a freddo. Si lavorano materiali metallici e, su richiesta, non metallici, in piccole e grandi serie.",
             ],
             'applications' => [
                 'h' => 'Per quali applicazioni',
                 'body' => 'Particolari per impianti e macchine industriali, componenti meccanici per assiemi, ricambi realizzati da campione fisico, componenti per stampi di tranciatura e deformazione a freddo.',
-                'note' => 'Le lavorazioni correlate all’interno del gruppo, come l’elettroerosione presso Grup Simex e la zincatura elettrolitica presso ELGAROM, possono essere discusse nella stessa richiesta.',
+                'note' => 'Le lavorazioni correlate all’interno di ARGENTO GROUP, come l’elettroerosione e la zincatura elettrolitica, possono essere discusse nella stessa richiesta.',
             ],
             'limits' => [
                 'h' => 'Entro quali limiti',
@@ -274,18 +274,18 @@ return [
         'slug' => 'usinage-cnc',
         'nav' => 'Usinage CNC',
         'title' => 'Usinage CNC : tournage et fraisage',
-        'lead' => 'Des pièces tournées, fraisées et percées sur plan, réalisées par Grup Simex sur machines CNC en petites et grandes séries : pour les commandes des clients et pour des composants d’outils de découpage et de formage.',
+        'lead' => 'Des pièces tournées, fraisées et percées sur plan, réalisées par ARGENTO GROUP sur machines CNC en petites et grandes séries : pour les commandes des clients et pour des composants d’outils de découpage et de formage.',
         'meta_title' => 'Usinage CNC : tournage et fraisage | ARGENTO GROUP',
         'meta_description' => 'Tournage, fraisage et perçage CNC sur plan : quelles pièces peuvent être réalisées, quelles données envoyer pour un devis et comment la pièce est validée.',
         'answers' => [
             'parts' => [
                 'h' => 'Quelles pièces nous pouvons produire',
-                'body' => "Le tournage convient aux pièces de révolution : arbres, bagues, axes, brides, pièces filetées. Le fraisage convient aux pièces prismatiques : plaques, supports, carters, pièces avec poches, rainures et contours. Le perçage complète les deux opérations pour les trous débouchants et taraudés.\n\nGrup Simex réalise ces opérations aussi bien pour des pièces commandées par les clients que pour des composants d’outils de découpage et de formage à froid. Nous usinons des matériaux métalliques et, sur demande, non métalliques, en petites et grandes séries.",
+                'body' => "Le tournage convient aux pièces de révolution : arbres, bagues, axes, brides, pièces filetées. Le fraisage convient aux pièces prismatiques : plaques, supports, carters, pièces avec poches, rainures et contours. Le perçage complète les deux opérations pour les trous débouchants et taraudés.\n\nARGENTO GROUP réalise ces opérations aussi bien pour des pièces commandées par les clients que pour des composants d’outils de découpage et de formage à froid. Nous usinons des matériaux métalliques et, sur demande, non métalliques, en petites et grandes séries.",
             ],
             'applications' => [
                 'h' => 'Pour quelles applications',
                 'body' => 'Pièces pour équipements et machines industriels, composants mécaniques pour ensembles, pièces de rechange réalisées d’après un échantillon physique, composants pour outils de découpage et de formage à froid.',
-                'note' => 'Les opérations connexes au sein du groupe, comme l’électroérosion chez Grup Simex et le zingage électrolytique chez ELGAROM, peuvent être abordées dans la même demande.',
+                'note' => 'Les opérations connexes au sein d’ARGENTO GROUP, comme l’électroérosion et le zingage électrolytique, peuvent être abordées dans la même demande.',
             ],
             'limits' => [
                 'h' => 'Dans quelles limites',

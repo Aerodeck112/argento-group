@@ -12,6 +12,7 @@
         "php": "^8.3",
         "anthropic-ai/sdk": "^1.6",
         "bacon/bacon-qr-code": "^3.0",
+        "dompdf/dompdf": "^3.1",
         "laravel/framework": "^13.17",
         "pragmarx/google2fa": "^8.0"
     },

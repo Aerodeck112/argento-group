@@ -1,0 +1,51 @@
+URL: https://www.argento-group.com/hu/website/info
+
+GRUP SIMEX
+Információ a GRUP SIMEX instance of Odoo, the
+Open Source ERP
+.
+Telepített alkalmazások
+Értékesítések
+Az ajánlatkérésektől a számlákig
+Számlázás
+Számlák és kifizetések
+CRM
+Track leads and close opportunities
+Honlap
+Vállalati weboldal építő
+Projekt
+Organize and plan your projects
+E-mail marketing
+Tervezzen, küldjön és kövesse az e-maileket
+Munkaidő-nyilvántartások
+Track employee time on tasks
+Studio
+Odoo alkalmazások létrehozása és testreszabása
+Dokumentumok
+Dokumentum kezelés
+Munkavállalók
+Alkalmazott adatok központosítása
+Aláírás
+Send and request electronic signatures.
+Ügyfélszolgálat
+Track, prioritize, and solve customer tickets
+Kommunikáció
+Chat, mail gateway and private channels
+Kapcsolatok
+Központosítsa a címjegyzékét
+Naptár
+Schedule employees' meetings
+Közösségi marketing
+Manage your social media and website visitors
+Marketing automatizálás
+Build automated mailing campaigns
+Élő társalgás
+Csevegés a honlapja látogatóival
+Felmérések
+Send your surveys or share them live.
+SMS marketing
+Tervezzen, küldjön és kövessen SMS-eket
+Installed Localizations / Account Charts
+Románia - Könyvelés
+Romania - E-invoicing
+E-Invoice implementation for Romania

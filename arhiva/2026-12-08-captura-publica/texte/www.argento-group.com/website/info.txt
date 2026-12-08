@@ -1,0 +1,51 @@
+URL: https://www.argento-group.com/website/info
+
+GRUP SIMEX
+Informatie despre GRUP SIMEX instanță a Odoo, ERP-ul open source „
+”
+.
+Aplicații instalate
+Vânzări
+De la oferte la facturi
+Facturare
+Facturi & Plăți
+CRM
+Track leads and close opportunities
+Pagină web
+Enterprise website builder
+Proiect
+Organizați-vă și planificați-vă proiectele
+Marketing E-mail
+Compune, trimite și urmărește emailuri
+Fișe de pontaj
+Track employee time on tasks
+Studio
+Creați și personalizați aplicațiile Odoo
+Documente
+Managementul documentelor
+Angajați
+Centralizați informațiile despre angajați
+Semnați
+Trimiteți documente pentru a semna online și gestionați copii completate
+Serviciu de asistenta tehnica
+Track, prioritize, and solve customer tickets
+Mesagerie
+Chat, mail gateway și canale private
+Contacte
+Centralizează-ți agenda
+Calendar
+Programați întâlnirile angajaților
+Marketing social
+Gestionați-vă rețelele sociale și vizitatorii site-ului web
+Automatizarea marketingului
+Construiți campanii de mailing automatizate
+Live Chat
+Discutați cu vizitatorii site-ului dvs.
+Sondaje
+Trimiteți-vă sondajele sau partajați-le în direct.
+SMS Marketing
+Design, send and track SMS
+Localizări instalate / Diagramele contului
+România - Contabilitate
+Romania - E-invoicing
+Implementarea e-Factură pentru România

@@ -1,0 +1,196 @@
+URL: https://www.argento-group.com/en/politica-de-cookies
+
+Politica de cookies
+Acest website folosește atât cookies-uri proprii, cât și
+de la terți, pentru a furniza vizitatorilor o experiență cât mai bună de
+navigare și servicii adaptate nevoilor și interesului fiecăruia dintre aceștia.
+În conformitate cu Regulamentul (UE) 2016/679 al
+Parlamentului European și al Consiliului din 27 aprilie 2016 privind protecția
+persoanelor fizice în ceea ce privește prelucrarea datelor cu caracter personal
+și privind libera circulație a acestor date, și de abrogare a Directivei nr.
+95/46/CE (,,Regulamentul general privind protecția datelor”) și cu legislația
+națională relevantă în materia protecției datelor,
+tuturor vizitatorilor
+website-ului li se cere consimțământul înaintea transmiterii de cookies-uri în
+computerele acestora
+.
+Când vizitați pagina noastră de Internet, nu sunt
+transmise date cu caracter personal către serverul nostru decât dacă ne
+trimiteți în mod activ astfel de date. Singurele excepții sunt cookies-urile
+obligatorii din punct de vedere tehnic, care sunt esențiale pentru funcționarea
+paginii noastre de Internet.
+Instrumentul de analiză web Google Analytics este
+configurat în așa fel încât datele să fie înregistrate doar în mod anonim și să
+nu poată fi urmărite înapoi la persoane individuale.
+Toate celelalte tehnologii de la furnizori externi (de
+ex. Google Maps, plug-in-uri YouTube) sunt dezactivate în mod implicit, astfel
+încât să nu se transmită date terților atunci când vizitați pagina noastră de
+Internet.
+Aveți opțiunea de a accepta utilizarea altor cookies-uri
+în banner-ul cookie sau de a permite conținut extern pentru a îmbunătăți
+funcționalitatea și conținutul paginii noastre de Internet. În acest caz,
+furnizorii terți pot afla de la dvs. datele dvs. cu caracter personal.
+1.  Ce se înțelege prin
+cookies-uri?
+Cookie-ul este un fișier text de mici dimensiuni pe care
+un website îl salvează în calculatorul sau dispozitivul dvs. mobil atunci când
+îl vizitați. Datorită cookies-urilor, website-ul reține, pentru o perioadă de
+timp, acțiunile şi preferințele dvs. (login, limbă, dimensiunea caracterelor și
+alte preferințe de afișare). Astfel, nu mai trebuie să le reintroduceți ori de
+câte ori reveniți la website sau navigați de pe o pagină pe alta.
+Cookies-urile pot conține și date cu caracter personal,
+precum adresa dvs. IP. Prin urmare, stocăm cookies-uri numai dacă ați permis în
+mod explicit acest lucru în setările cookies-urilor de pe pagina noastră de
+Internet. Puteți revoca consimțământul dvs. pentru utilizarea cookies-urilor în
+orice moment, cu efect pentru viitor, ajustând setările de securitate ale
+browser-ului în consecință.
+Excepție fac cookies-urile care sunt esențiale din punct
+de vedere tehnic pentru funcționarea paginii noastre de Internet. Fără acestea
+nu puteți vizita sau naviga pe pagina noastră de Internet. Prin urmare, aceste
+cookies-uri sunt activate în general din oficiu.
+De asemenea, aveți posibilitatea de a dezactiva, în
+general, cookies-urile în browser-ul dvs. în orice moment. Acest lucru
+împiedică stocarea cookies-urilor pe dispozitivul dvs. În acest sens, atragem
+atenția că dezactivarea generală a cookies-urilor poate duce la
+disfuncționalități privind utilizarea paginii noastre de Internet.
+2.
+Cum se folosesc
+cookies-urile?
+Există 3 tipuri de cookies-uri
+utilizate în general:
+·
+Cookies-urile necesare
+: fac website-ul funcțional,
+oferind funcționalități de bază precum navigarea pe paginile website-ului și
+accesul la zonele securizate ale website-ului. Website-ul nu poate funcționa
+corect fără aceste cookies-uri.
+·
+Cookies-urile statistice
+: colectează și raportează
+informații în mod anonim și ajută proprietarii de website-uri să înțeleagă
+modul în care vizitatorii interacționează cu website-ul.
+·
+Cookies-urile de marketing
+: sunt folosite pentru a urmări
+vizitatorii pe website-urile lor de navigare. Scopul este de a oferi reclame
+relevante și captivante pentru fiecare vizitator.
+Mai există și categoria de
+Cookies-uri
+neclasificate
+, care sunt în curs de clasificare, respectiv de încadrare în una dintre
+cele 3 categorii principale.
+3.
+Ce sunt cookies-urile
+plasate de terți?
+Anumite secțiuni de conținut de pe website pot fi
+furnizate prin intermediul unor terțe părți. Aceste terțe părți pot plasa
+cookies-uri prin intermediul altui website și ele se numesc ,,third party
+cookies" pentru că nu sunt plasate de proprietarul website-ului respectiv.
+Furnizorii terți trebuie să respecte de asemenea, legea în vigoare și
+politicile de confidențialitate ale deținătorului website-ului.
+4.
+Care este durata de
+viaţă a unui cookie?
+Cookies-urile sunt administrate de webservere. Durata de
+viață a unui cookie poate varia semnificativ, depinzând de scopul pentru care
+este plasat. Unele cookies-uri sunt folosite exclusiv pentru o singură sesiune
+(
+session cookies
+) și nu mai sunt reținute, odată ce vizitatorul a
+părăsit website-ul, în timp ce alte cookies-uri sunt reținute și refolosite de
+fiecare dată când vizitatorul revine pe acel website (
+cookies-uri
+persistente
+). Cu toate acestea, cookies-urile pot fi șterse de un vizitator
+în orice moment prin intermediul setărilor browser-ului pe care îl folosește.
+5.
+Cum puteți controla
+cookies-urile?
+Puteți controla și/sau șterge cookies-urile după cum
+doriți – pentru detalii, consultați website-ul
+https://www.aboutcookies.org
+. Puteți șterge toate cookies-urile din calculatorul dvs.
+și puteți seta majoritatea browserelor să blocheze plasarea acestora. Dacă
+faceți acest lucru, este posibil să fiți nevoit să setați manual unele
+preferințe, de fiecare dată când vizitați website-ul. De asemenea, s-ar putea
+ca unele servicii sau opțiuni să nu funcționeze.
+Link-uri utile pentru controlul cookies-urilor în funcție
+de browser-ul pe care îl folosiți:
+·      
+Cookies
+în Internet Explorer (
+https://support.microsoft.com/en-us/help/17442/windows-internet-explorer-delete-manage-cookies
+)
+·      
+Cookies
+în Firefox (
+https://support.mozilla.org/en-US/kb/enable-and-disable-cookies-website-preferences
+)
+·      
+Cookies
+în Chrome (
+https://support.google.com/chrome/answer/95647?co=GENIE.Platform%3DAndroid&hl=en
+)
+·      
+Cookies
+în Opera (
+https://www.opera.com/help/tutorials/security/privacy/
+)
+Mai jos puteți consulta în mod specific cookies-urile
+folosite de
+www.argento-group.com
+după categoria acestora:
+Rezultatul Raportului de
+scanare a cookies-urilor (,,Cookie scan report’’) generat de modulul folosit –
+Cookie Script, la data
+de 06.06.2024
+pentru website-ul
+www.argento-group.com
+.
+Category of Cookie
+Purpose
+Examples
+Session & Security
+(essential)
+Authenticate users, protect user data and allow the website to deliver the services users expects,
+                                                such as maintaining the content of their cart, or allowing file uploads.
+The website will not work properly if you reject or discard those cookies.
+session_id (Odoo)
+Preferences
+(essential)
+Remember information about the preferred look or behavior of the website, such as your preferred language or region.
+Your experience may be degraded if you discard those cookies, but the website will still work.
+frontend_lang (Odoo)
+Interaction History
+(optional)
+Used to collect information about your interactions with the website, the pages you've seen,
+                                                and any specific marketing campaign that brought you to the website.
+We may not be able to provide the best service to you if you reject those cookies, but the website will work.
+im_livechat_previous_operator_pid (Odoo)
+utm_campaign (Odoo)
+utm_source (Odoo)
+utm_medium (Odoo)
+Advertising & Marketing
+(optional)
+Used to make advertising more engaging to users and more valuable to publishers and advertisers,
+                                                such as providing more relevant ads when you visit other websites that display ads or to improve reporting on ad campaign performance.
+Note that some third-party services may install additional cookies on your browser in order to identify you.
+You may opt-out of a third-party's use of cookies by visiting the
+Network Advertising Initiative opt-out page
+.
+                                                The website will still work if you reject or discard those cookies.
+__gads (Google)
+__gac (Google)
+Analytics
+(optional)
+Understand how visitors engage with our website, via Google Analytics.
+                                                Learn more about
+Analytics cookies and privacy information.
+The website will still work if you reject or discard those cookies.
+_ga (Google)
+_gat (Google)
+_gid (Google)
+_gac_* (Google)
+You can choose to have your computer warn you each time a cookie is being sent, or you can choose to turn off all cookies.
+                            Each browser is a little different, so look at your browser's Help menu to learn the correct way to modify your cookies.
+We do not currently support Do Not Track signals, as there is no industry standard for compliance.

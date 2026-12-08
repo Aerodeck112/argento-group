@@ -1,28 +1,43 @@
-# Argento Group — hub tehnologic pentru producția de piese metalice
+# ARGENTO GROUP — hub industrial european pentru componente metalice
 
-## Misiune proiect
-Transformarea argento-group.com într-un hub de avangardă pentru grupul de firme din Târgu Mureș
-care acoperă tot lanțul de producție al componentelor metalice: proiectare ștanțe/matrițe →
-ștanțare, debitare, îndoire, sudură, prelucrare CNC → zincare electrolitică → control calitate.
+Brief-ul complet: `docs/BRIEF.md`. Vizitatorul principal e responsabilul de achiziții sau inginerul cu un reper de fabricat. KPI: cereri tehnice calificate și oportunități convertite.
 
-## Companiile grupului
-| Companie | Rol | Site |
+## Identitate (din brief)
+- Brand public: **ARGENTO GROUP**. Hub-ul prezintă **ELGAROM, FEPO și Grup Simex**. Grafia confirmată e „FEPO”.
+- **„Argento Metal” nu apare în textele comerciale noi.** Originalele rămân intacte în `arhiva/`.
+  Adresele `@argentometal.ro` (contact@, dpo@) sunt funcționale: nu se înlocuiesc automat.
+- Domeniu de lucru: argento-group.com (configurabil, staging). Domeniul canonic, DNS-ul și redirecționările se fac doar cu confirmare.
+
+| Companie | Rol după sursele grupului | Stare |
 |---|---|---|
-| Argento Metal | Elemente ștanțate și componente metalice (debitare, îndoire, sudură); operează argento-group.com, email @argentometal.ro | argento-group.com |
-| FEPO Steel Engineering | Inginerie, sculerie, construcție ștanțe/matrițe | fepo.ro |
-| Elgarom | Linie de zincare electrolitică (slab acidă), pasivare, topcoat | elgarom.ro — platformă nouă construită de noi în repo `Aerodeck112/elgarom` (Laravel 13, v1.1.1, RO/DE/EN/HU) |
-| Grup Simex SRL | Construcții metalice și părți componente (CAEN 2511), Nazna, jud. Mureș, înf. 2002 | repo `Aerodeck112/grupsimex` există, dar e gol pe GitHub |
-| Euronarcis | Companie soră, apare în link-urile site-ului vechi Elgarom; rol neconfirmat | euronarcis.com |
+| Grup Simex SRL | „firma de bază” a grupului (`/grupsimex`): strunjire, frezare, electroeroziune, așchiere. Nazna, jud. Mureș, CUI 14953210 | repo `Aerodeck112/grupsimex` gol |
+| ELGAROM | Zincare electrolitică slab acidă (agățat și tamburi), Str. Barajului 3, Târgu Mureș | platformă proprie în `Aerodeck112/elgarom` (Laravel 13, v1.1.1) |
+| FEPO (Steel Engineering) | Site-ul vechi: „inginerie, fabricarea sculelor, construcția de ștanțe și matrițe”. **Rolul exact e de documentat** | fepo.ro are SSL expirat (2026-12-01) |
+| Euro Narcis | Folosește aceeași bază Odoo (euronarcis.com = website 7). **Nu face parte din hub** dacă nu se confirmă | — |
 
-Atenție: Simex SA / Simex Grup din Șimleu Silvaniei (mobilier) NU face parte din grup.
+Atenție: Simex SA din Șimleu Silvaniei (mobilier) nu are legătură cu grupul.
 
-## Proiecte conexe
-- `Aerodeck112/elgarom`: platforma Elgarom. Pentru arhitectură, direcție vizuală și pachete cPanel, citește `docs/PROIECT.md` și `docs/DIRECTIE-VIZUALA.md`.
-  Stilul hub-ului trebuie să fie din aceeași familie cu Elgarom (Archivo, grafit/zinc, colț teșit 45°). Fiecare companie își păstrează culorile de brand.
-- Toate site-urile sunt livrate cu „POWERED BY VITIM” în subsol.
+## Site-ul vechi — reguli critice
+- argento-group.com = **website 8** în baza **Odoo 19.0 Enterprise** `euronarcis` (Odoo Online). Aceeași bază ține ERP-ul (facturare, e-Factură, CRM, angajați, documente) și euronarcis.com.
+- **Nu se șterge niciodată baza.** Dezafectarea înseamnă doar website 8, după restaurare verificată și aprobare scrisă. Vezi `docs/PLAN-VERIFICARE-RESTAURARE.md`.
+- Backup-urile native (dump, filestore) **nu intră în git**: repo-ul e public.
+- Captura publică: `arhiva/2026-12-08-captura-publica/` (manifest SHA-256, offline, capturi). Scripturile sunt în `tools/arhivare/`.
 
-## Reguli de lucru
-- Limba principală a conținutului: română; versiuni EN (prioritar, export) și HU.
-- Nu publica cifre financiare sau date despre clienți fără confirmarea grupului.
-- Logo-urile partenerilor (Meusburger, voestalpine, Bosch Rexroth etc.) nu se prezintă ca clienți fără acord scris.
-- Rezultatele scanărilor și cercetărilor stau în `docs/research/`.
+## Afirmații tehnice
+- Orice valoare (capacități, 63–315 tf, toleranțe, vechime, ISO, clienți, sectoare) intră în registrul de validare, cu sursă, responsabil și dată de revizie.
+- Se publică doar după aprobare.
+- Gabaritul de zincare e în conflict: 1950 × 1000 × 450 (argento) vs 1900 × 1200 × 450 mm (elgarom). Trebuie reconciliat.
+- Logo-urile partenerilor (Meusburger, voestalpine, Bosch Rexroth, Hoffmann, Walter, Büttner) nu se prezintă ca clienți.
+- Se distinge ștanța sau matrița de deformare la rece de matrița de injecție sau turnare.
+- EN: „progressive stamping die”, „electrolytic zinc plating”.
+
+## Identitate vizuală măsurată (tema Odoo)
+- Galben `#FFC40E`, negru `#0F1011`, gri `#E9ECEF`, alb.
+- Fonturi: Bebas Neue (titluri), Montserrat (text).
+- Galbenul se folosește doar pentru selecție, mișcare mecanică și acțiunile principale.
+
+## Tehnic
+- Laravel + MySQL/MariaDB pe cPanel, cu instalare fără SSH, Node sau Composer. Același model ca platforma Elgarom: actualizări ZIP semnate Ed25519, outbox și cozi în DB plus cron.
+- Limbi: RO (fără prefix), EN, HU, DE, BG, IT, FR.
+- Rezultatele cercetării: `docs/research/`. Harta de migrare: `docs/migrare/harta-migrare.csv`.
+- Subsol: „POWERED BY VITIM”.

@@ -352,5 +352,9 @@
     "Când aveți nevoie de prima livrare?": "Quando le serve la prima consegna?",
     "În ce ansamblu sau aplicație se montează piesa?": "In quale assieme o applicazione viene montato il pezzo?",
     "{1} :count zi|[2,*] :count zile": "{1} :count giorno|[2,*] :count giorni",
-    "Cod de TVA": "Partita IVA"
+    "Cod de TVA": "Partita IVA",
+    "Dezabonare": "Annulla iscrizione",
+    "Adresa :email a fost exclusă. Nu veți mai primi mesaje de la noi.": "L'indirizzo :email è stato escluso. Non riceverà più messaggi da parte nostra.",
+    "Confirmați că nu mai doriți mesaje de la ARGENTO GROUP la adresa :email.": "Confermi di non voler più ricevere messaggi da ARGENTO GROUP all'indirizzo :email.",
+    "Confirm dezabonarea": "Confermo la cancellazione"
 }

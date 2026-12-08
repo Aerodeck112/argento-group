@@ -98,6 +98,17 @@ class Outbox
             $html = $this->render($m);
             Mail::mailer('smtp')->html($html, function ($msg) use ($m) {
                 $msg->to($m->to_email, $m->to_name)->subject($m->subject);
+                if (! empty($m->payload['reply_to'])) {
+                    $msg->replyTo($m->payload['reply_to'], $m->payload['reply_name'] ?? null);
+                }
+                if ($m->template === 'outreach') {
+                    // Antete pentru dezabonare cu un clic (RFC 8058), pe lângă linkul din text.
+                    $cm = \App\Models\CampaignMessage::find($m->payload['message_id'] ?? 0);
+                    if ($cm) {
+                        $msg->getHeaders()->addTextHeader('List-Unsubscribe', '<'.\App\Services\Prospecting\Outreach::optOutUrl($cm).'>');
+                        $msg->getHeaders()->addTextHeader('List-Unsubscribe-Post', 'List-Unsubscribe=One-Click');
+                    }
+                }
                 if ($m->template === 'team_new_quote' && ($q = QuoteRequest::find($m->payload['quote_id'] ?? 0))) {
                     $msg->replyTo($q->email, $q->name);
                 }
@@ -164,6 +175,9 @@ class Outbox
             'client_confirmation' => $this->inLocale($quote?->locale, fn () => view('emails.client-confirmation', ['q' => $quote])->render()),
             'client_offer' => $this->inLocale(($offer = \App\Models\Offer::find($m->payload['offer_id'] ?? 0))?->locale, fn () => view('emails.client-offer', ['q' => $quote, 'o' => $offer])->render()),
             'client_clarification' => $this->inLocale($quote?->locale, fn () => view('emails.client-clarification', ['q' => $quote, 'questions' => $m->payload['questions'] ?? [], 'text' => (string) ($m->payload['text'] ?? '')])->render()),
+            'outreach' => ($cm = \App\Models\CampaignMessage::find($m->payload['message_id'] ?? 0))
+                ? view('emails.outreach', ['body' => \App\Services\Prospecting\Outreach::render($cm), 'lang' => $cm->language])->render()
+                : throw new \RuntimeException('Mesajul campaniei nu mai există.'),
             'test' => view('emails.test')->render(),
             default => throw new \RuntimeException('Șablon email necunoscut: '.$m->template),
         };

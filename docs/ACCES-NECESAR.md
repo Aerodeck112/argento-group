@@ -20,6 +20,7 @@ Stare la 2026-12-08. Fără punctele 1–2, arhiva rămâne doar publică, iar s
 | 14 | **fepo.ro**: certificat SSL reînnoit, iar apoi acces la conținut | Inventarul FEPO și rolul exact. Certificatul `*.fepo.ro` a expirat pe 2026-12-01 | Hostingul FEPO (82.79.129.72) | ridicată |
 | 15 | Codul site-ului **Grup Simex** (repo `Aerodeck112/grupsimex` e gol, deși există o versiune „0.1.4”) | Reutilizare și coerență în hub | VITIM | medie |
 | 16 | Cheile de integrare: API AI, SMTP, API-uri de căutare pentru prospectare, OAuth Google | Modulele RFQ, asistent și prospectare. Fără cheie, integrarea rămâne explicit „neconfigurată” | Beneficiarul | la etapa respectivă |
+| 17 | **Reguli de contact pe țară** pentru prospectare: pe ce temei se poate scrie adreselor de departament, generale sau nominale, plus intervalul minim între mesaje (per țară, documentat) | Campaniile. Fără o regulă activă și revizuită de administrator, orice mesaj e exclus la verificare. Trimiterea reală mai cere producție, `OUTREACH_REAL_SENDING=true` și bifa din Setări | Beneficiarul, cu consultantul juridic | înainte de prima campanie reală |
 
 ## Ce pot face fără aceste accese
 - Captura publică e făcută și verificată (`arhiva/2026-12-08-captura-publica/`). O pot repeta oricând pentru reconcilierea finală.

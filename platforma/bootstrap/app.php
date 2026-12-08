@@ -22,6 +22,8 @@ return Application::configure(basePath: dirname(__DIR__))
             'locale' => \App\Http\Middleware\SetLocale::class,
         ]);
         $middleware->redirectGuestsTo(fn () => route('admin.login'));
+        // Dezabonarea cu un clic (RFC 8058) vine din clientul de email, fără token CSRF; linkul este semnat.
+        $middleware->validateCsrfTokens(except: ['dezabonare/*']);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

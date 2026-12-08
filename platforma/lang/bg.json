@@ -352,5 +352,9 @@
     "Când aveți nevoie de prima livrare?": "Кога Ви е необходима първата доставка?",
     "În ce ansamblu sau aplicație se montează piesa?": "В какъв възел или приложение се монтира детайлът?",
     "{1} :count zi|[2,*] :count zile": "{1} :count ден|[2,*] :count дни",
-    "Cod de TVA": "ДДС номер"
+    "Cod de TVA": "ДДС номер",
+    "Dezabonare": "Отписване",
+    "Adresa :email a fost exclusă. Nu veți mai primi mesaje de la noi.": "Адресът :email е изключен. Няма да получавате повече съобщения от нас.",
+    "Confirmați că nu mai doriți mesaje de la ARGENTO GROUP la adresa :email.": "Потвърдете, че не желаете повече съобщения от ARGENTO GROUP на адрес :email.",
+    "Confirm dezabonarea": "Потвърждавам отписването"
 }

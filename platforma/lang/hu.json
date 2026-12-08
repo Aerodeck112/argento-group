@@ -352,5 +352,9 @@
     "Când aveți nevoie de prima livrare?": "Mikorra van szüksége az első szállításra?",
     "În ce ansamblu sau aplicație se montează piesa?": "Milyen szerelvénybe vagy alkalmazásba kerül az alkatrész?",
     "{1} :count zi|[2,*] :count zile": "{1} :count nap|[2,*] :count nap",
-    "Cod de TVA": "Közösségi adószám"
+    "Cod de TVA": "Közösségi adószám",
+    "Dezabonare": "Leiratkozás",
+    "Adresa :email a fost exclusă. Nu veți mai primi mesaje de la noi.": "A(z) :email címet töröltük. Több üzenetet nem kap tőlünk.",
+    "Confirmați că nu mai doriți mesaje de la ARGENTO GROUP la adresa :email.": "Kérjük, erősítse meg, hogy a(z) :email címre nem kér több üzenetet az ARGENTO GROUP-tól.",
+    "Confirm dezabonarea": "Leiratkozás megerősítése"
 }

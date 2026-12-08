@@ -77,6 +77,18 @@ Artisan::command('argento:admin {email} {--name=Administrator}', function () {
     $this->info('La autentificare se configurează din nou 2FA.');
 })->purpose('Recuperare acces: creează/resetează un administrator (parolă nouă, 2FA resetat)');
 
+Artisan::command('argento:prospect', function (\App\Services\Prospecting\Engine $engine) {
+    $n = $engine->process();
+    $this->info("Site-uri analizate: $n");
+})->purpose('Avansează căutările de firme în loturi scurte (robots.txt, pauze între cereri)');
+
+Artisan::command('argento:outreach', function (\App\Services\Prospecting\Outreach $outreach) {
+    $n = $outreach->process(20);
+    $this->info("Trimise: {$n['trimis']}, simulate: {$n['simulat']}, excluse la verificare: {$n['exclus']}");
+})->purpose('Procesează mesajele de campanie programate (cu verificarea eligibilității chiar înainte de trimitere)');
+
 Schedule::command('argento:mail')->everyMinute()->withoutOverlapping();
+Schedule::command('argento:prospect')->everyMinute()->withoutOverlapping(10);
+Schedule::command('argento:outreach')->everyFiveMinutes()->withoutOverlapping(10);
 Schedule::command('argento:prune')->dailyAt('03:10');
 Schedule::command('argento:backup')->dailyAt('02:40')->withoutOverlapping();

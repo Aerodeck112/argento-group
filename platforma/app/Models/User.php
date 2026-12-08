@@ -11,7 +11,7 @@ class User extends Authenticatable
         'admin' => ['*'],
         'marketing' => ['dashboard', 'content', 'media', 'seo', 'translations', 'ai.knowledge', 'quotes.view'],
         'engineer' => ['dashboard', 'quotes.view', 'quotes.manage', 'quotes.files', 'claims', 'technical', 'offers.view', 'offers.edit', 'offers.approve_tech'],
-        'sales' => ['dashboard', 'quotes.view', 'quotes.manage', 'quotes.export', 'quotes.files', 'routing', 'offers.view', 'offers.edit', 'offers.approve_sales', 'offers.send', 'rates.manage'],
+        'sales' => ['dashboard', 'quotes.view', 'quotes.manage', 'quotes.export', 'quotes.files', 'routing', 'offers.view', 'offers.edit', 'offers.approve_sales', 'offers.send', 'rates.manage', 'prospecting'],
         'viewer' => ['dashboard', 'quotes.view', 'offers.view'],
     ];
 

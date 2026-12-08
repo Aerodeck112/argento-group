@@ -41,6 +41,32 @@ Route::prefix('admin')->name('admin.')->group(function () {
         });
 
         // Pages & sections
+        Route::middleware('admin.can:prospecting')->group(function () {
+            Route::get('prospectare', [Admin\ProspectingController::class, 'index'])->name('prospects.index');
+            Route::get('prospectare/cautari', [Admin\ProspectingController::class, 'searches'])->name('prospects.searches');
+            Route::post('prospectare/cautari', [Admin\ProspectingController::class, 'storeSearch'])->middleware('throttle:20,1')->name('prospects.searches.store');
+            Route::post('prospectare/cautari/{search}/ruleaza', [Admin\ProspectingController::class, 'runSearch'])->middleware('throttle:10,1')->name('prospects.searches.run');
+            Route::post('prospectare/cautari/{search}/opreste', [Admin\ProspectingController::class, 'stopSearch'])->name('prospects.searches.stop');
+            Route::get('prospectare/excluderi', [Admin\ProspectingController::class, 'suppressions'])->name('prospects.suppressions');
+            Route::post('prospectare/excluderi', [Admin\ProspectingController::class, 'storeSuppression'])->name('prospects.suppressions.store');
+            Route::get('prospectare/reguli', [Admin\ProspectingController::class, 'rules'])->name('prospects.rules');
+            Route::post('prospectare/reguli', [Admin\ProspectingController::class, 'storeRule'])->middleware('admin.recent')->name('prospects.rules.store');
+            Route::post('prospectare/contacte/{contact}/exclude', [Admin\ProspectingController::class, 'contactFlag'])->name('prospects.contact.flag');
+            Route::get('prospectare/{prospect}', [Admin\ProspectingController::class, 'show'])->name('prospects.show');
+            Route::put('prospectare/{prospect}', [Admin\ProspectingController::class, 'update'])->name('prospects.update');
+
+            Route::get('campanii', [Admin\CampaignsController::class, 'index'])->name('campaigns.index');
+            Route::post('campanii', [Admin\CampaignsController::class, 'store'])->name('campaigns.store');
+            Route::post('campanii/proceseaza', [Admin\CampaignsController::class, 'run'])->middleware('throttle:10,1')->name('campaigns.run');
+            Route::get('campanii/{campaign}', [Admin\CampaignsController::class, 'show'])->name('campaigns.show');
+            Route::post('campanii/{campaign}/firme', [Admin\CampaignsController::class, 'addProspects'])->name('campaigns.add');
+            Route::put('campanii/{campaign}/mesaje/{message}', [Admin\CampaignsController::class, 'updateMessage'])->name('campaigns.message.update');
+            Route::post('campanii/{campaign}/mesaje/{message}/aproba', [Admin\CampaignsController::class, 'approveMessage'])->name('campaigns.message.approve');
+            Route::post('campanii/{campaign}/programeaza', [Admin\CampaignsController::class, 'schedule'])->name('campaigns.schedule');
+            Route::post('campanii/{campaign}/aproba', [Admin\CampaignsController::class, 'approve'])->middleware('admin.recent')->name('campaigns.approve');
+            Route::post('campanii/{campaign}/opreste', [Admin\CampaignsController::class, 'stop'])->name('campaigns.stop');
+        });
+
         Route::middleware('admin.can:content')->group(function () {
             Route::get('pagini', [Admin\PagesController::class, 'index'])->name('pages.index');
             Route::get('pagini/noua', [Admin\PagesController::class, 'create'])->name('pages.create');

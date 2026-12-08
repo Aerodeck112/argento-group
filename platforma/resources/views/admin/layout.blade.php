@@ -26,6 +26,13 @@
             ['admin.settings.edit:company', 'Companie, contact, subsol', 'content', null],
             ['admin.settings.edit:languages', 'Limbi', 'content', null],
         ],
+        'Prospectare' => [
+            ['admin.prospects.index', 'Firme identificate', 'prospecting', null],
+            ['admin.prospects.searches', 'Căutări', 'prospecting', null],
+            ['admin.campaigns.index', 'Campanii', 'prospecting', null],
+            ['admin.prospects.suppressions', 'Listă de excludere', 'prospecting', null],
+            ['admin.prospects.rules', 'Reguli de contact', 'prospecting', null],
+        ],
         'Marketing' => [
             ['admin.settings.edit:seo', 'SEO', 'seo', null],
             ['admin.res.index:redirects', 'Redirect-uri', 'seo', null],

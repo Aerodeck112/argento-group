@@ -352,5 +352,9 @@
     "Când aveți nevoie de prima livrare?": "When do you need the first delivery?",
     "În ce ansamblu sau aplicație se montează piesa?": "In which assembly or application is the part used?",
     "{1} :count zi|[2,*] :count zile": "{1} :count day|[2,*] :count days",
-    "Cod de TVA": "VAT number"
+    "Cod de TVA": "VAT number",
+    "Dezabonare": "Unsubscribe",
+    "Adresa :email a fost exclusă. Nu veți mai primi mesaje de la noi.": "The address :email has been removed. You will not receive any further messages from us.",
+    "Confirmați că nu mai doriți mesaje de la ARGENTO GROUP la adresa :email.": "Please confirm that you no longer wish to receive messages from ARGENTO GROUP at :email.",
+    "Confirm dezabonarea": "Confirm unsubscribe"
 }

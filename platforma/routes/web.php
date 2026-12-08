@@ -15,6 +15,9 @@ Route::get('/documente/{document}/{slug?}', [SeoController::class, 'document'])-
 // Form endpoints are shared by all languages; the form sends its language in _locale.
 Route::post('/solicita-oferta', [QuoteController::class, 'store'])->middleware('throttle:20,10')->name('quote.store');
 Route::post('/mesaj', [QuoteController::class, 'message'])->middleware('throttle:20,10')->name('message.store');
+// Dezabonare din mesajele de prospectare: link semnat; GET arată confirmarea, POST execută (și „one-click”).
+Route::get('/dezabonare/{message}', [\App\Http\Controllers\OptOutController::class, 'show'])->middleware(['signed', 'throttle:30,1'])->whereNumber('message')->name('outreach.optout');
+Route::post('/dezabonare/{message}', [\App\Http\Controllers\OptOutController::class, 'store'])->middleware(['signed', 'throttle:30,1'])->whereNumber('message')->name('outreach.optout.store');
 
 require __DIR__.'/admin.php';
 require __DIR__.'/assistant.php';

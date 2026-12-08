@@ -59,4 +59,44 @@ return [
     'mail' => [
         'max_attempts' => 8,
     ],
+
+    // Prospectare (brief §7). Dicționarele sunt indicii pentru operator, nu concluzii:
+    // o potrivire găsită aici rămâne „ipoteză” până la o cerere explicită, datată.
+    'prospecting' => [
+        // Trimiterea reală e oprită implicit; pe staging rămâne oprită orice s-ar seta (doar simulare).
+        'real_sending' => env('OUTREACH_REAL_SENDING', false),
+        'user_agent' => 'ArgentoGroupProspecting/1.0 (+https://argento-group.com/contact)',
+        'timeout' => 12,
+        'max_page_bytes' => 1500000,
+        'host_delay_ms' => 1500,           // pauză între două cereri către același site
+        'pages_per_site' => 4,             // pagina principală + paginile de contact / achiziții găsite
+        'batch_sites' => 3,                // site-uri analizate la o rulare de cron (loturi scurte)
+        'industries' => [
+            'echipamente_electrice' => ['label' => 'Echipamente electrice și automatizări', 'words' => ['schaltschrank', 'gehäuse', 'elektrotechnik', 'switchgear', 'enclosure', 'electrical', 'kapcsolószekrény', 'villamos', 'armoire électrique', 'quadri elettrici', 'tablouri electrice', 'електрически табла']],
+            'auto' => ['label' => 'Componente auto', 'words' => ['automotive', 'fahrzeug', 'kfz', 'járműipar', 'autóipar', 'automobile', 'automobilistico', 'автомобил', 'componente auto']],
+            'hvac' => ['label' => 'HVAC, încălzire, ventilație', 'words' => ['lüftung', 'heizung', 'klima', 'hvac', 'ventilation', 'szellőz', 'fűtés', 'chauffage', 'riscaldamento', 'ventilazione', 'вентилация', 'отопление']],
+            'mobilier_metalic' => ['label' => 'Mobilier și rafturi metalice', 'words' => ['regal', 'ladenbau', 'shelving', 'racking', 'polcrendszer', 'rayonnage', 'scaffalature', 'стелажи']],
+            'utilaje' => ['label' => 'Utilaje și echipamente industriale', 'words' => ['maschinenbau', 'anlagenbau', 'machinery', 'gépgyártás', 'machines spéciales', 'macchine', 'машиностроене']],
+            'constructii' => ['label' => 'Construcții și accesorii de montaj', 'words' => ['befestigungstechnik', 'montagesystem', 'fastening', 'rögzítéstechnika', 'fixation', 'fissaggio', 'крепежни']],
+        ],
+        // Indicii de produs → procesul ARGENTO GROUP care ar putea fi relevant.
+        'process_hints' => [
+            'stantare_progresiva' => ['stanzteil', 'stanzteile', 'blechteil', 'blechteile', 'halterung', 'halter', 'winkel', 'stamped part', 'stamping', 'bracket', 'sheet metal part', 'clip', 'lemezalkatrész', 'sajtolt', 'tartó', 'pièce emboutie', 'pièce découpée', 'équerre', 'staffa', 'tranciati', 'lamiera', 'щанцовани', 'скоба', 'piese ștanțate', 'suport metalic'],
+            'productie_piese' => ['gehäuse aus stahlblech', 'stahlblechgehäuse', 'metal enclosure', 'steel housing', 'fémház', 'boîtier métallique', 'carcassa metallica', 'метален корпус', 'carcasă metalică'],
+            'zincare_electrolitica' => ['verzinkt', 'galvanisch verzinkt', 'zinc plated', 'galvanized', 'horganyzott', 'zingué', 'zincato', 'поцинкован', 'zincat'],
+            'prelucrari_cnc' => ['drehteil', 'drehteile', 'frästeil', 'frästeile', 'turned part', 'milled part', 'esztergált', 'mart alkatrész', 'pièce usinée', 'pezzi torniti', 'струговани', 'piese strunjite'],
+        ],
+        // Linkuri spre paginile pe care firmele își publică adresele de contact sau de achiziții.
+        'contact_link_words' => ['kontakt', 'contact', 'impressum', 'imprint', 'einkauf', 'purchasing', 'procurement', 'supplier', 'lieferant', 'beszerz', 'kapcsolat', 'fournisseur', 'achats', 'acquisti', 'fornitori', 'контакти', 'доставчици', 'achizitii', 'furnizori'],
+        // Prefixe de adresă: departament (prioritar) și generale.
+        'department_prefixes' => [
+            'achizitii' => ['einkauf', 'purchasing', 'procurement', 'purchase', 'buying', 'supplier', 'beszerzes', 'achats', 'acquisti', 'zakupki', 'achizitii', 'aprovizionare'],
+            'tehnic' => ['technik', 'engineering', 'konstruktion', 'tech'],
+            'vanzari' => ['vertrieb', 'sales', 'ertekesites', 'vente', 'commerciale', 'vanzari'],
+        ],
+        'general_prefixes' => ['info', 'office', 'kontakt', 'contact', 'mail', 'post', 'iroda', 'ufficio', 'bureau'],
+        'portal_words' => ['lieferantenportal', 'supplier portal', 'supplier registration', 'beszállítói portál', 'portail fournisseur', 'portale fornitori', 'портал за доставчици'],
+        // O cerere activă de achiziție: anunț explicit + dată în apropiere.
+        'active_request_words' => ['ausschreibung', 'anfrage für', 'wir suchen lieferanten', 'request for quotation', 'call for tender', 'tender', 'rfq', 'pályázat', 'beszállítót keresünk', "appel d'offres", 'gara d’appalto', 'gara di appalto', 'търг', 'licitație', 'cerere de ofertă'],
+    ],
 ];

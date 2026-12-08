@@ -26,17 +26,17 @@ return [
         'slug' => 'proiectare-stante',
         'nav' => 'Proiectare ștanțe',
         'title' => 'Proiectare și construcție ștanțe pentru deformare la rece',
-        'lead' => 'Ștanțe progresive și matrițe de deformare la rece, proiectate și executate de FEPO pentru reperul dvs. din tablă: de la dispunerea în bandă și simulare până la proba sculei pe presă.',
+        'lead' => 'Ștanțe progresive și matrițe de deformare la rece, proiectate și executate de ARGENTO GROUP pentru reperul dvs. din tablă: de la dispunerea în bandă și simulare până la proba sculei pe presă.',
         'meta_title' => 'Proiectare și construcție ștanțe progresive | ARGENTO GROUP',
         'meta_description' => 'Ștanțe progresive și matrițe de deformare la rece: cum se proiectează și se probează scula, ce determină limitele și ce trimiteți pentru ofertă.',
         'answers' => [
             'parts' => [
                 'h' => 'Ce scule proiectăm și executăm',
-                'body' => "FEPO proiectează și execută scule de presă pentru deformarea la rece a tablei: ștanțe progresive, în care banda trece prin mai multe stații până la piesa finită, ștanțe pentru operații separate (decupare, perforare, îndoire) și matrițe de ambutisare la rece. Aceste scule taie și deformează tabla pe presă, fără încălzirea ei; nu sunt matrițe de injecție sau de turnare pentru mase plastice ori metale topite.\n\nProiectarea pornește de la reper: echipa de proiectare și simulare stabilește dispunerea piesei în bandă și succesiunea operațiilor și, acolo unde forma o cere, verifică deformarea prin simulare. Execuția începe cu alegerea oțelului de scule, continuă cu debitarea și prelucrarea automatizată a componentelor și se încheie cu tratamentele termice sau chimice necesare.\n\nScula este o investiție unică, ofertată separat de prețul pe piesă. Oferta clarifică și cui aparține scula, pe ce presă lucrează și cine răspunde de întreținerea ei.",
+                'body' => "ARGENTO GROUP proiectează și execută scule de presă pentru deformarea la rece a tablei: ștanțe progresive, în care banda trece prin mai multe stații până la piesa finită, ștanțe pentru operații separate (decupare, perforare, îndoire) și matrițe de ambutisare la rece. Aceste scule taie și deformează tabla pe presă, fără încălzirea ei; nu sunt matrițe de injecție sau de turnare pentru mase plastice ori metale topite.\n\nProiectarea pornește de la reper: echipa de proiectare și simulare stabilește dispunerea piesei în bandă și succesiunea operațiilor și, acolo unde forma o cere, verifică deformarea prin simulare. Execuția începe cu alegerea oțelului de scule, continuă cu debitarea și prelucrarea automatizată a componentelor și se încheie cu tratamentele termice sau chimice necesare.\n\nScula este o investiție unică, ofertată separat de prețul pe piesă. Oferta clarifică și cui aparține scula, pe ce presă lucrează și cine răspunde de întreținerea ei.",
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
-                'body' => 'Scule pentru producția de serie a pieselor din tablă: suporturi și console, balamale, panouri, componente pentru industria auto și pentru electrocasnice. Piesele pot fi ștanțate apoi în cadrul grupului și finisate prin zincare electrolitică la ELGAROM; condițiile se stabilesc în ofertă.',
+                'body' => 'Scule pentru producția de serie a pieselor din tablă: suporturi și console, balamale, panouri, componente pentru industria auto și pentru electrocasnice. Piesele pot fi apoi ștanțate și finisate prin zincare electrolitică, tot în ARGENTO GROUP; condițiile se stabilesc în ofertă.',
                 'note' => 'Exemplu din arhiva site-ului: o ștanță progresivă pentru o balama. Proiectele și clienții se prezintă separat, doar cu acordul clienților.',
             ],
             'limits' => [
@@ -69,17 +69,17 @@ return [
         'slug' => 'stamping-die-design',
         'nav' => 'Stamping die design',
         'title' => 'Design and manufacture of stamping dies for cold forming',
-        'lead' => 'Progressive stamping dies and cold-forming dies, designed and built by FEPO for your sheet metal part: from strip layout and simulation to tryout on the press.',
+        'lead' => 'Progressive stamping dies and cold-forming dies, designed and built by ARGENTO GROUP for your sheet metal part: from strip layout and simulation to tryout on the press.',
         'meta_title' => 'Progressive stamping die design and manufacture | ARGENTO GROUP',
         'meta_description' => 'Progressive stamping dies and cold-forming dies: how the tool is designed and tried out, what determines the limits and what to send for a quotation.',
         'answers' => [
             'parts' => [
                 'h' => 'Which tools we design and build',
-                'body' => "FEPO designs and builds press tools for cold forming of sheet metal: progressive stamping dies, in which the strip passes through several stations until the part is finished, dies for single operations (blanking, piercing, bending) and dies for cold deep drawing. These tools cut and form the sheet on a press without heating it; they are not injection moulds or casting moulds for plastics or molten metal.\n\nDesign starts from the part: the design and simulation team defines the strip layout and the sequence of operations and, where the shape requires it, checks the forming by simulation. Manufacture begins with the choice of tool steel, continues with automated cutting and machining of the components and ends with the required heat or chemical treatments.\n\nThe tool is a one-off investment, quoted separately from the piece price. The quotation also clarifies who owns the tool, which press it runs on and who is responsible for its maintenance.",
+                'body' => "ARGENTO GROUP designs and builds press tools for cold forming of sheet metal: progressive stamping dies, in which the strip passes through several stations until the part is finished, dies for single operations (blanking, piercing, bending) and dies for cold deep drawing. These tools cut and form the sheet on a press without heating it; they are not injection moulds or casting moulds for plastics or molten metal.\n\nDesign starts from the part: the design and simulation team defines the strip layout and the sequence of operations and, where the shape requires it, checks the forming by simulation. Manufacture begins with the choice of tool steel, continues with automated cutting and machining of the components and ends with the required heat or chemical treatments.\n\nThe tool is a one-off investment, quoted separately from the piece price. The quotation also clarifies who owns the tool, which press it runs on and who is responsible for its maintenance.",
             ],
             'applications' => [
                 'h' => 'For which applications',
-                'body' => 'Tools for series production of sheet metal parts: brackets and mounts, hinges, panels, components for the automotive and household appliance industries. The parts can then be stamped within the group and finished by electrolytic zinc plating at ELGAROM; the conditions are set out in the quotation.',
+                'body' => 'Tools for series production of sheet metal parts: brackets and mounts, hinges, panels, components for the automotive and household appliance industries. The parts can then be stamped and finished by electrolytic zinc plating, also within ARGENTO GROUP; the conditions are set out in the quotation.',
                 'note' => 'Example from the website archive: a progressive stamping die for a hinge. Projects and customers are shown separately and only with customer consent.',
             ],
             'limits' => [
@@ -112,17 +112,17 @@ return [
         'slug' => 'stanzwerkzeugbau',
         'nav' => 'Stanzwerkzeugbau',
         'title' => 'Konstruktion und Bau von Stanzwerkzeugen für die Kaltumformung',
-        'lead' => 'Folgeverbundwerkzeuge und Umformwerkzeuge für die Kaltumformung, von FEPO für Ihr Blechteil konstruiert und gebaut: vom Streifenbild und der Simulation bis zur Erprobung auf der Presse.',
+        'lead' => 'Folgeverbundwerkzeuge und Umformwerkzeuge für die Kaltumformung, von ARGENTO GROUP für Ihr Blechteil konstruiert und gebaut: vom Streifenbild und der Simulation bis zur Erprobung auf der Presse.',
         'meta_title' => 'Konstruktion und Bau von Folgeverbundwerkzeugen | ARGENTO GROUP',
         'meta_description' => 'Folgeverbund- und Umformwerkzeuge für die Kaltumformung: Konstruktion und Erprobung, was die Grenzen bestimmt und was Sie für ein Angebot senden.',
         'answers' => [
             'parts' => [
                 'h' => 'Welche Werkzeuge wir konstruieren und bauen',
-                'body' => "FEPO konstruiert und baut Pressenwerkzeuge für die Kaltumformung von Blech: Folgeverbundwerkzeuge, in denen das Band mehrere Stufen bis zum fertigen Teil durchläuft, Stanzwerkzeuge für Einzeloperationen (Ausschneiden, Lochen, Biegen) sowie Tiefziehwerkzeuge. Diese Werkzeuge schneiden und formen das Blech auf der Presse, ohne es zu erwärmen; es handelt sich nicht um Spritzgieß- oder Gießformen für Kunststoffe oder Metallschmelzen.\n\nDie Konstruktion geht vom Teil aus: Das Konstruktions- und Simulationsteam legt das Streifenbild und die Reihenfolge der Arbeitsgänge fest und prüft, wo die Form es erfordert, die Umformung per Simulation. Die Fertigung beginnt mit der Wahl des Werkzeugstahls, setzt sich mit dem automatisierten Zuschnitt und der Bearbeitung der Bauteile fort und endet mit der erforderlichen Wärmebehandlung oder chemischen Behandlung.\n\nDas Werkzeug ist eine einmalige Investition und wird getrennt vom Stückpreis angeboten. Das Angebot klärt auch, wem das Werkzeug gehört, auf welcher Presse es läuft und wer für seine Wartung zuständig ist.",
+                'body' => "ARGENTO GROUP konstruiert und baut Pressenwerkzeuge für die Kaltumformung von Blech: Folgeverbundwerkzeuge, in denen das Band mehrere Stufen bis zum fertigen Teil durchläuft, Stanzwerkzeuge für Einzeloperationen (Ausschneiden, Lochen, Biegen) sowie Tiefziehwerkzeuge. Diese Werkzeuge schneiden und formen das Blech auf der Presse, ohne es zu erwärmen; es handelt sich nicht um Spritzgieß- oder Gießformen für Kunststoffe oder Metallschmelzen.\n\nDie Konstruktion geht vom Teil aus: Das Konstruktions- und Simulationsteam legt das Streifenbild und die Reihenfolge der Arbeitsgänge fest und prüft, wo die Form es erfordert, die Umformung per Simulation. Die Fertigung beginnt mit der Wahl des Werkzeugstahls, setzt sich mit dem automatisierten Zuschnitt und der Bearbeitung der Bauteile fort und endet mit der erforderlichen Wärmebehandlung oder chemischen Behandlung.\n\nDas Werkzeug ist eine einmalige Investition und wird getrennt vom Stückpreis angeboten. Das Angebot klärt auch, wem das Werkzeug gehört, auf welcher Presse es läuft und wer für seine Wartung zuständig ist.",
             ],
             'applications' => [
                 'h' => 'Für welche Anwendungen',
-                'body' => 'Werkzeuge für die Serienfertigung von Blechteilen: Halter und Konsolen, Scharniere, Paneele, Komponenten für die Automobil- und Haushaltsgeräteindustrie. Die Teile können anschließend innerhalb der Gruppe gestanzt und bei ELGAROM galvanisch verzinkt werden; die Bedingungen werden im Angebot festgelegt.',
+                'body' => 'Werkzeuge für die Serienfertigung von Blechteilen: Halter und Konsolen, Scharniere, Paneele, Komponenten für die Automobil- und Haushaltsgeräteindustrie. Die Teile können anschließend ebenfalls bei ARGENTO GROUP gestanzt und galvanisch verzinkt werden; die Bedingungen werden im Angebot festgelegt.',
                 'note' => 'Beispiel aus dem Archiv der Website: ein Folgeverbundwerkzeug für ein Scharnier. Projekte und Kunden zeigen wir getrennt und nur mit Zustimmung der Kunden.',
             ],
             'limits' => [
@@ -155,17 +155,17 @@ return [
         'slug' => 'sajtoloszerszam-tervezes',
         'nav' => 'Sajtolószerszám-tervezés',
         'title' => 'Sajtolószerszámok tervezése és gyártása hidegalakításhoz',
-        'lead' => 'Progresszív sajtolószerszámok és hidegalakító szerszámok, amelyeket a FEPO tervez és gyárt az Ön lemezalkatrészéhez: a szalagtervtől és a szimulációtól a présen végzett próbáig.',
+        'lead' => 'Progresszív sajtolószerszámok és hidegalakító szerszámok, amelyeket az ARGENTO GROUP tervez és gyárt az Ön lemezalkatrészéhez: a szalagtervtől és a szimulációtól a présen végzett próbáig.',
         'meta_title' => 'Progresszív sajtolószerszámok tervezése és gyártása | ARGENTO GROUP',
         'meta_description' => 'Progresszív sajtolószerszámok és hidegalakító szerszámok: tervezés és próba, mi határozza meg a korlátokat, és mit küldjön ajánlatkéréshez.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen szerszámokat tervezünk és gyártunk',
-                'body' => "A FEPO lemezek hidegalakítására szolgáló présszerszámokat tervez és gyárt: progresszív sajtolószerszámokat, amelyekben a szalag több állomáson halad át a kész alkatrészig, egyműveletes szerszámokat (kivágáshoz, lyukasztáshoz, hajlításhoz), valamint mélyhúzó szerszámokat hidegalakításhoz. Ezek a szerszámok a présen vágják és alakítják a lemezt, annak felmelegítése nélkül; nem műanyagok fröccsöntésére vagy olvadt fémek öntésére szolgáló formák.\n\nA tervezés az alkatrészből indul ki: a tervező és szimulációs csapat meghatározza a szalagtervet és a műveletek sorrendjét, és ahol a forma megkívánja, szimulációval ellenőrzi az alakítást. A gyártás a szerszámacél kiválasztásával kezdődik, a szerszámelemek automatizált darabolásával és megmunkálásával folytatódik, és a szükséges hőkezeléssel vagy kémiai kezeléssel zárul.\n\nA szerszám egyszeri beruházás, amelyet az ajánlatban a darabártól külön tételként adunk meg. Az ajánlat azt is tisztázza, kié a szerszám, melyik présen dolgozik, és ki felel a karbantartásáért.",
+                'body' => "Az ARGENTO GROUP lemezek hidegalakítására szolgáló présszerszámokat tervez és gyárt: progresszív sajtolószerszámokat, amelyekben a szalag több állomáson halad át a kész alkatrészig, egyműveletes szerszámokat (kivágáshoz, lyukasztáshoz, hajlításhoz), valamint mélyhúzó szerszámokat hidegalakításhoz. Ezek a szerszámok a présen vágják és alakítják a lemezt, annak felmelegítése nélkül; nem műanyagok fröccsöntésére vagy olvadt fémek öntésére szolgáló formák.\n\nA tervezés az alkatrészből indul ki: a tervező és szimulációs csapat meghatározza a szalagtervet és a műveletek sorrendjét, és ahol a forma megkívánja, szimulációval ellenőrzi az alakítást. A gyártás a szerszámacél kiválasztásával kezdődik, a szerszámelemek automatizált darabolásával és megmunkálásával folytatódik, és a szükséges hőkezeléssel vagy kémiai kezeléssel zárul.\n\nA szerszám egyszeri beruházás, amelyet az ajánlatban a darabártól külön tételként adunk meg. Az ajánlat azt is tisztázza, kié a szerszám, melyik présen dolgozik, és ki felel a karbantartásáért.",
             ],
             'applications' => [
                 'h' => 'Milyen alkalmazásokhoz',
-                'body' => 'Szerszámok lemezalkatrészek sorozatgyártásához: tartók és konzolok, zsanérok, panelek, alkatrészek az autóipar és a háztartásigép-ipar számára. Az alkatrészek ezután a csoporton belül sajtolhatók, és az ELGAROM-nál galvanikus horganyzással felületkezelhetők; a feltételeket az ajánlat rögzíti.',
+                'body' => 'Szerszámok lemezalkatrészek sorozatgyártásához: tartók és konzolok, zsanérok, panelek, alkatrészek az autóipar és a háztartásigép-ipar számára. Az alkatrészek ezután szintén az ARGENTO GROUP-nál sajtolhatók és galvanikus horganyzással felületkezelhetők; a feltételeket az ajánlat rögzíti.',
                 'note' => 'Példa a weboldal archívumából: progresszív sajtolószerszám egy zsanérhoz. A projekteket és az ügyfeleket külön, kizárólag az ügyfelek hozzájárulásával mutatjuk be.',
             ],
             'limits' => [
@@ -198,17 +198,17 @@ return [
         'slug' => 'proektirane-na-shtantsi',
         'nav' => 'Проектиране на щанци',
         'title' => 'Проектиране и изработка на щанци за студено деформиране',
-        'lead' => 'Прогресивни щанци и инструменти за студено деформиране, проектирани и изработени от FEPO за Вашия детайл от ламарина: от разкроя на лентата и симулацията до изпитването на инструмента на пресата.',
+        'lead' => 'Прогресивни щанци и инструменти за студено деформиране, проектирани и изработени от ARGENTO GROUP за Вашия детайл от ламарина: от разкроя на лентата и симулацията до изпитването на инструмента на пресата.',
         'meta_title' => 'Проектиране и изработка на прогресивни щанци | ARGENTO GROUP',
         'meta_description' => 'Прогресивни щанци и инструменти за студено деформиране: как се проектира и изпитва инструментът, какво определя границите и какво да изпратите за оферта.',
         'answers' => [
             'parts' => [
                 'h' => 'Какви инструменти проектираме и изработваме',
-                'body' => "FEPO проектира и изработва инструменти за преси за студено деформиране на ламарина: прогресивни щанци, в които лентата преминава през няколко позиции до готовия детайл, щанцови инструменти за отделни операции (изрязване, пробиване, огъване) и инструменти за студено дълбоко изтегляне. Тези инструменти режат и деформират ламарината на пресата, без да я нагряват; те не са шприцформи или леярски форми за пластмаси или разтопен метал.\n\nПроектирането започва от детайла: екипът по проектиране и симулация определя разкроя на лентата и последователността на операциите и, където формата го изисква, проверява деформирането чрез симулация. Изработката започва с избора на инструментална стомана, продължава с рязането на заготовките и автоматизираната механична обработка на компонентите и завършва с необходимата термична или химическа обработка.\n\nИнструментът е еднократна инвестиция и се посочва в офертата отделно от цената на детайл. Офертата изяснява също на кого принадлежи инструментът, на коя преса работи и кой отговаря за поддръжката му.",
+                'body' => "ARGENTO GROUP проектира и изработва инструменти за преси за студено деформиране на ламарина: прогресивни щанци, в които лентата преминава през няколко позиции до готовия детайл, щанцови инструменти за отделни операции (изрязване, пробиване, огъване) и инструменти за студено дълбоко изтегляне. Тези инструменти режат и деформират ламарината на пресата, без да я нагряват; те не са шприцформи или леярски форми за пластмаси или разтопен метал.\n\nПроектирането започва от детайла: екипът по проектиране и симулация определя разкроя на лентата и последователността на операциите и, където формата го изисква, проверява деформирането чрез симулация. Изработката започва с избора на инструментална стомана, продължава с рязането на заготовките и автоматизираната механична обработка на компонентите и завършва с необходимата термична или химическа обработка.\n\nИнструментът е еднократна инвестиция и се посочва в офертата отделно от цената на детайл. Офертата изяснява също на кого принадлежи инструментът, на коя преса работи и кой отговаря за поддръжката му.",
             ],
             'applications' => [
                 'h' => 'За какви приложения',
-                'body' => 'Инструменти за серийно производство на детайли от ламарина: стойки и конзоли, панти, панели, компоненти за автомобилната индустрия и за производството на домакински уреди. След това детайлите могат да бъдат щанцовани в рамките на групата и поцинковани електролитно в ELGAROM; условията се определят в офертата.',
+                'body' => 'Инструменти за серийно производство на детайли от ламарина: стойки и конзоли, панти, панели, компоненти за автомобилната индустрия и за производството на домакински уреди. След това детайлите могат да бъдат щанцовани и поцинковани електролитно, също в ARGENTO GROUP; условията се определят в офертата.',
                 'note' => 'Пример от архива на уебсайта: прогресивна щанца за панта. Проектите и клиентите се представят отделно и само със съгласието на клиентите.',
             ],
             'limits' => [
@@ -241,17 +241,17 @@ return [
         'slug' => 'progettazione-stampi-tranciatura',
         'nav' => 'Progettazione stampi',
         'title' => 'Progettazione e costruzione di stampi per la deformazione a freddo',
-        'lead' => 'Stampi progressivi e stampi per la deformazione a freddo, progettati e costruiti da FEPO per il Suo pezzo in lamiera: dalla disposizione sul nastro e dalla simulazione fino alla prova in pressa.',
+        'lead' => 'Stampi progressivi e stampi per la deformazione a freddo, progettati e costruiti da ARGENTO GROUP per il Suo pezzo in lamiera: dalla disposizione sul nastro e dalla simulazione fino alla prova in pressa.',
         'meta_title' => 'Stampi progressivi: progettazione e costruzione | ARGENTO GROUP',
         'meta_description' => 'Stampi progressivi e stampi per la deformazione a freddo: come si progetta e si prova lo stampo, cosa ne determina i limiti e cosa inviare per un’offerta.',
         'answers' => [
             'parts' => [
                 'h' => 'Quali stampi progettiamo e costruiamo',
-                'body' => "FEPO progetta e costruisce stampi per pressa destinati alla deformazione a freddo della lamiera: stampi progressivi, in cui il nastro attraversa più stazioni fino al pezzo finito, stampi per singole operazioni (tranciatura, foratura, piegatura) e stampi per l’imbutitura a freddo. Questi stampi tagliano e deformano la lamiera in pressa senza riscaldarla; non sono stampi a iniezione per materie plastiche né stampi di fonderia o pressofusione per metalli fusi.\n\nLa progettazione parte dal pezzo: il team di progettazione e simulazione definisce la disposizione del pezzo sul nastro e la sequenza delle operazioni e, dove la forma lo richiede, verifica la deformazione mediante simulazione. La costruzione inizia con la scelta dell’acciaio per utensili, prosegue con il taglio e la lavorazione automatizzati dei componenti e si conclude con i trattamenti termici o chimici necessari.\n\nLo stampo è un investimento una tantum, quotato separatamente rispetto al prezzo al pezzo. L’offerta chiarisce anche a chi appartiene lo stampo, su quale pressa lavora e chi ne cura la manutenzione.",
+                'body' => "ARGENTO GROUP progetta e costruisce stampi per pressa destinati alla deformazione a freddo della lamiera: stampi progressivi, in cui il nastro attraversa più stazioni fino al pezzo finito, stampi per singole operazioni (tranciatura, foratura, piegatura) e stampi per l’imbutitura a freddo. Questi stampi tagliano e deformano la lamiera in pressa senza riscaldarla; non sono stampi a iniezione per materie plastiche né stampi di fonderia o pressofusione per metalli fusi.\n\nLa progettazione parte dal pezzo: il team di progettazione e simulazione definisce la disposizione del pezzo sul nastro e la sequenza delle operazioni e, dove la forma lo richiede, verifica la deformazione mediante simulazione. La costruzione inizia con la scelta dell’acciaio per utensili, prosegue con il taglio e la lavorazione automatizzati dei componenti e si conclude con i trattamenti termici o chimici necessari.\n\nLo stampo è un investimento una tantum, quotato separatamente rispetto al prezzo al pezzo. L’offerta chiarisce anche a chi appartiene lo stampo, su quale pressa lavora e chi ne cura la manutenzione.",
             ],
             'applications' => [
                 'h' => 'Per quali applicazioni',
-                'body' => 'Stampi per la produzione di serie di pezzi in lamiera: staffe e mensole, cerniere, pannelli, componenti per l’industria automobilistica e degli elettrodomestici. I pezzi possono poi essere tranciati all’interno del gruppo e finiti con zincatura elettrolitica presso ELGAROM; le condizioni sono stabilite nell’offerta.',
+                'body' => 'Stampi per la produzione di serie di pezzi in lamiera: staffe e mensole, cerniere, pannelli, componenti per l’industria automobilistica e degli elettrodomestici. I pezzi possono poi essere tranciati e finiti con zincatura elettrolitica, sempre all’interno di ARGENTO GROUP; le condizioni sono stabilite nell’offerta.',
                 'note' => 'Esempio dall’archivio del sito: uno stampo progressivo per una cerniera. Progetti e clienti sono presentati separatamente e solo con il consenso dei clienti.',
             ],
             'limits' => [
@@ -284,17 +284,17 @@ return [
         'slug' => 'conception-outils-a-suivre',
         'nav' => 'Conception d’outils de presse',
         'title' => 'Conception et fabrication d’outils de presse pour la déformation à froid',
-        'lead' => 'Outils à suivre et outils de déformation à froid, conçus et fabriqués par FEPO pour votre pièce en tôle : de la mise en bande et de la simulation jusqu’aux essais sur presse.',
+        'lead' => 'Outils à suivre et outils de déformation à froid, conçus et fabriqués par ARGENTO GROUP pour votre pièce en tôle : de la mise en bande et de la simulation jusqu’aux essais sur presse.',
         'meta_title' => 'Conception et fabrication d’outils à suivre | ARGENTO GROUP',
         'meta_description' => 'Outils à suivre et outils de déformation à froid : comment l’outil est conçu et essayé, ce qui en fixe les limites et ce qu’il faut envoyer pour un devis.',
         'answers' => [
             'parts' => [
                 'h' => 'Quels outils nous concevons et fabriquons',
-                'body' => "FEPO conçoit et fabrique des outils de presse pour la déformation à froid de la tôle : outils à suivre, dans lesquels la bande traverse plusieurs postes jusqu’à la pièce finie, outils pour opérations séparées (découpage, poinçonnage, pliage) et outils d’emboutissage à froid. Ces outils découpent et déforment la tôle sur presse sans la chauffer ; ce ne sont pas des moules d’injection ni des moules de fonderie pour matières plastiques ou métaux en fusion.\n\nLa conception part de la pièce : l’équipe de conception et de simulation définit la mise en bande et la séquence des opérations et, lorsque la forme l’exige, vérifie la déformation par simulation. La fabrication commence par le choix de l’acier à outils, se poursuit par le débit et l’usinage automatisés des composants et se termine par les traitements thermiques ou chimiques nécessaires.\n\nL’outil est un investissement unique, chiffré séparément du prix à la pièce. Le devis précise aussi à qui appartient l’outil, sur quelle presse il travaille et qui en assure la maintenance.",
+                'body' => "ARGENTO GROUP conçoit et fabrique des outils de presse pour la déformation à froid de la tôle : outils à suivre, dans lesquels la bande traverse plusieurs postes jusqu’à la pièce finie, outils pour opérations séparées (découpage, poinçonnage, pliage) et outils d’emboutissage à froid. Ces outils découpent et déforment la tôle sur presse sans la chauffer ; ce ne sont pas des moules d’injection ni des moules de fonderie pour matières plastiques ou métaux en fusion.\n\nLa conception part de la pièce : l’équipe de conception et de simulation définit la mise en bande et la séquence des opérations et, lorsque la forme l’exige, vérifie la déformation par simulation. La fabrication commence par le choix de l’acier à outils, se poursuit par le débit et l’usinage automatisés des composants et se termine par les traitements thermiques ou chimiques nécessaires.\n\nL’outil est un investissement unique, chiffré séparément du prix à la pièce. Le devis précise aussi à qui appartient l’outil, sur quelle presse il travaille et qui en assure la maintenance.",
             ],
             'applications' => [
                 'h' => 'Pour quelles applications',
-                'body' => 'Outils pour la production en série de pièces en tôle : supports et consoles, charnières, panneaux, composants pour l’industrie automobile et l’électroménager. Les pièces peuvent ensuite être découpées au sein du groupe et finies par zingage électrolytique chez ELGAROM ; les conditions sont fixées dans le devis.',
+                'body' => 'Outils pour la production en série de pièces en tôle : supports et consoles, charnières, panneaux, composants pour l’industrie automobile et l’électroménager. Les pièces peuvent ensuite être découpées et finies par zingage électrolytique, toujours au sein d’ARGENTO GROUP ; les conditions sont fixées dans le devis.',
                 'note' => 'Exemple tiré des archives du site : un outil à suivre pour une charnière. Les projets et les clients sont présentés séparément, uniquement avec l’accord des clients.',
             ],
             'limits' => [

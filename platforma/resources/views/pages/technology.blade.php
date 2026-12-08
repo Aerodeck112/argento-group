@@ -25,8 +25,6 @@
         'stantare-progresiva' => [[__('Forța preselor'), 'stantare.prese']],
         'zincare-electrolitica' => [[__('Gabarit maxim pe dispozitiv'), 'zincare.gabarit'], [__('Încărcare maximă în tambur'), 'zincare.tambur']],
     ][$tech->key] ?? []), fn ($r) => $r['c']);
-    $pivotClaims = $companies->mapWithKeys(fn ($c) => [$c->id => $c->pivot->claim_id ? Claims::show(\App\Models\Claim::find($c->pivot->claim_id)?->key ?? '') : null]);
-    $executants = $companies->filter(fn ($c) => $pivotClaims[$c->id] ?? null);
     $a = $answers;
 @endphp
 @section('content')
@@ -142,18 +140,6 @@
     </section>
     @endif
 
-    @if ($executants->isNotEmpty())
-    <section class="sec sec--zinc">
-        <div class="wrap">
-            <h2>{{ __('Cine execută') }}</h2>
-            <ul class="cards">
-                @foreach ($executants as $c)
-                    <li class="card"><h3>{{ $c->name }} @if ($pivotClaims[$c->id]['pending'])<span class="badge badge--warn">{{ __('de validat') }}</span>@endif</h3><p>{{ $c->tr('summary') }}</p></li>
-                @endforeach
-            </ul>
-        </div>
-    </section>
-    @endif
 @endsection
 @push('end')
     @vite('resources/js/demo.js')

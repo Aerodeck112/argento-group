@@ -25,13 +25,13 @@ return [
         'slug' => 'electroeroziune',
         'nav' => 'Electroeroziune',
         'title' => 'Electroeroziune cu fir și cu electrod',
-        'lead' => 'Prelucrare prin descărcări electrice controlate, fără contact mecanic între sculă și piesă: pentru materiale dure, contururi complexe și componente de ștanțe și matrițe. Lucrarea se execută la Grup Simex.',
+        'lead' => 'Prelucrare prin descărcări electrice controlate, fără contact mecanic între sculă și piesă: pentru materiale dure, contururi complexe și componente de ștanțe și matrițe. Lucrarea se execută în ARGENTO GROUP.',
         'meta_title' => 'Electroeroziune cu fir și cu electrod | ARGENTO GROUP',
-        'meta_description' => 'Electroeroziune cu fir și cu electrod la Grup Simex: ce repere se pretează, ce decide fezabilitatea și ce date trimiteți pentru ofertă.',
+        'meta_description' => 'Electroeroziune cu fir și cu electrod în ARGENTO GROUP: ce repere se pretează, ce decide fezabilitatea și ce date trimiteți pentru ofertă.',
         'answers' => [
             'parts' => [
                 'h' => 'Ce repere se pot produce',
-                'body' => "Electroeroziunea îndepărtează materialul prin descărcări electrice controlate între un electrod și piesă, fără contact mecanic direct. De aceea se folosește pentru materiale dure, cum ar fi oțelul călit sau carbura, și pentru geometrii greu de obținut prin strunjire sau frezare.\n\nElectroeroziunea cu fir taie un contur pe toată înălțimea piesei: plăci active, poansoane, extractoare, profile și decupări interioare. Electroeroziunea cu electrod (prin pătrundere) copiază forma unui electrod în piesă: cavități, buzunare, colțuri interioare ascuțite, nervuri și detalii fine în zone greu accesibile.\n\nGrup Simex execută și strunjire și frezare, astfel încât reperul poate fi prelucrat convențional, iar electroeroziunea se aplică doar acolo unde geometria sau materialul o cer.",
+                'body' => "Electroeroziunea îndepărtează materialul prin descărcări electrice controlate între un electrod și piesă, fără contact mecanic direct. De aceea se folosește pentru materiale dure, cum ar fi oțelul călit sau carbura, și pentru geometrii greu de obținut prin strunjire sau frezare.\n\nElectroeroziunea cu fir taie un contur pe toată înălțimea piesei: plăci active, poansoane, extractoare, profile și decupări interioare. Electroeroziunea cu electrod (prin pătrundere) copiază forma unui electrod în piesă: cavități, buzunare, colțuri interioare ascuțite, nervuri și detalii fine în zone greu accesibile.\n\nARGENTO GROUP execută și strunjire și frezare, astfel încât reperul poate fi prelucrat convențional, iar electroeroziunea se aplică doar acolo unde geometria sau materialul o cer.",
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
@@ -67,13 +67,13 @@ return [
         'slug' => 'edm-machining',
         'nav' => 'Wire and sinker EDM',
         'title' => 'Wire EDM and sinker EDM',
-        'lead' => 'Machining by controlled electrical discharges, with no mechanical contact between tool and workpiece: for hard materials, complex contours and components for stamping dies and forming tools. The work is carried out at Grup Simex.',
+        'lead' => 'Machining by controlled electrical discharges, with no mechanical contact between tool and workpiece: for hard materials, complex contours and components for stamping dies and forming tools. The work is carried out within ARGENTO GROUP.',
         'meta_title' => 'Wire EDM and sinker EDM | ARGENTO GROUP',
-        'meta_description' => 'Wire EDM and sinker EDM at Grup Simex: which parts suit the process, what decides feasibility and what to send for a quotation. Send your drawing for review.',
+        'meta_description' => 'Wire EDM and sinker EDM at ARGENTO GROUP: which parts suit the process, what decides feasibility and what to send for a quotation. Send your drawing for review.',
         'answers' => [
             'parts' => [
                 'h' => 'Which parts we can make',
-                'body' => "Electrical discharge machining (EDM) removes material through controlled electrical discharges between an electrode and the workpiece, without direct mechanical contact. This is why it is used for hard materials such as hardened steel or carbide, and for geometries that are difficult to produce by turning or milling.\n\nWire EDM cuts a contour through the full height of the part: die plates, punches, ejectors, profiles and internal cut-outs. Sinker EDM reproduces the shape of an electrode in the workpiece: cavities, pockets, sharp internal corners, ribs and fine details in areas that are hard to reach.\n\nGrup Simex also offers turning and milling, so the part can be machined conventionally and EDM is applied only where the geometry or the material requires it.",
+                'body' => "Electrical discharge machining (EDM) removes material through controlled electrical discharges between an electrode and the workpiece, without direct mechanical contact. This is why it is used for hard materials such as hardened steel or carbide, and for geometries that are difficult to produce by turning or milling.\n\nWire EDM cuts a contour through the full height of the part: die plates, punches, ejectors, profiles and internal cut-outs. Sinker EDM reproduces the shape of an electrode in the workpiece: cavities, pockets, sharp internal corners, ribs and fine details in areas that are hard to reach.\n\nARGENTO GROUP also offers turning and milling, so the part can be machined conventionally and EDM is applied only where the geometry or the material requires it.",
             ],
             'applications' => [
                 'h' => 'For which applications',
@@ -109,13 +109,13 @@ return [
         'slug' => 'funkenerosion',
         'nav' => 'Funkenerosion',
         'title' => 'Drahterodieren und Senkerodieren',
-        'lead' => 'Bearbeitung durch kontrollierte elektrische Entladungen, ohne mechanischen Kontakt zwischen Werkzeug und Werkstück: für harte Werkstoffe, komplexe Konturen und Komponenten für Stanz- und Umformwerkzeuge. Die Bearbeitung erfolgt bei Grup Simex.',
+        'lead' => 'Bearbeitung durch kontrollierte elektrische Entladungen, ohne mechanischen Kontakt zwischen Werkzeug und Werkstück: für harte Werkstoffe, komplexe Konturen und Komponenten für Stanz- und Umformwerkzeuge. Die Bearbeitung erfolgt bei ARGENTO GROUP.',
         'meta_title' => 'Drahterodieren und Senkerodieren | ARGENTO GROUP',
-        'meta_description' => 'Drahterodieren und Senkerodieren bei Grup Simex: welche Teile sich eignen, was über die Machbarkeit entscheidet und welche Daten Sie für ein Angebot senden.',
+        'meta_description' => 'Drahterodieren und Senkerodieren bei ARGENTO GROUP: welche Teile sich eignen, was über die Machbarkeit entscheidet und welche Daten Sie für ein Angebot senden.',
         'answers' => [
             'parts' => [
                 'h' => 'Welche Teile wir fertigen können',
-                'body' => "Die Funkenerosion trägt Werkstoff durch kontrollierte elektrische Entladungen zwischen einer Elektrode und dem Werkstück ab, ohne direkten mechanischen Kontakt. Deshalb wird sie für harte Werkstoffe wie gehärteten Stahl oder Hartmetall eingesetzt und für Geometrien, die sich durch Drehen oder Fräsen nur schwer herstellen lassen.\n\nBeim Drahterodieren wird eine Kontur über die gesamte Höhe des Werkstücks geschnitten: Schneidplatten, Stempel, Auswerfer, Profile und Innendurchbrüche. Beim Senkerodieren bildet sich die Form einer Elektrode im Werkstück ab: Kavitäten, Taschen, scharfe Innenecken, Rippen und feine Details an schwer zugänglichen Stellen.\n\nGrup Simex bietet auch Drehen und Fräsen an. Das Teil kann daher konventionell bearbeitet werden, und erodiert wird nur dort, wo Geometrie oder Werkstoff es erfordern.",
+                'body' => "Die Funkenerosion trägt Werkstoff durch kontrollierte elektrische Entladungen zwischen einer Elektrode und dem Werkstück ab, ohne direkten mechanischen Kontakt. Deshalb wird sie für harte Werkstoffe wie gehärteten Stahl oder Hartmetall eingesetzt und für Geometrien, die sich durch Drehen oder Fräsen nur schwer herstellen lassen.\n\nBeim Drahterodieren wird eine Kontur über die gesamte Höhe des Werkstücks geschnitten: Schneidplatten, Stempel, Auswerfer, Profile und Innendurchbrüche. Beim Senkerodieren bildet sich die Form einer Elektrode im Werkstück ab: Kavitäten, Taschen, scharfe Innenecken, Rippen und feine Details an schwer zugänglichen Stellen.\n\nARGENTO GROUP bietet auch Drehen und Fräsen an. Das Teil kann daher konventionell bearbeitet werden, und erodiert wird nur dort, wo Geometrie oder Werkstoff es erfordern.",
             ],
             'applications' => [
                 'h' => 'Für welche Anwendungen',
@@ -151,13 +151,13 @@ return [
         'slug' => 'szikraforgacsolas',
         'nav' => 'Szikraforgácsolás',
         'title' => 'Huzalos és süllyesztő szikraforgácsolás',
-        'lead' => 'Megmunkálás szabályozott elektromos kisülésekkel, a szerszám és a munkadarab közötti mechanikai érintkezés nélkül: kemény anyagokhoz, összetett kontúrokhoz, valamint sajtoló- és alakítószerszámok elemeihez. A munkát a Grup Simex végzi.',
+        'lead' => 'Megmunkálás szabályozott elektromos kisülésekkel, a szerszám és a munkadarab közötti mechanikai érintkezés nélkül: kemény anyagokhoz, összetett kontúrokhoz, valamint sajtoló- és alakítószerszámok elemeihez. A munkát az ARGENTO GROUP végzi.',
         'meta_title' => 'Huzalos és süllyesztő szikraforgácsolás | ARGENTO GROUP',
-        'meta_description' => 'Huzalos és süllyesztő szikraforgácsolás a Grup Simexnél: milyen alkatrészekhez illik, mi dönti el a megvalósíthatóságot, és milyen adatokat küldjön ajánlatkéréshez.',
+        'meta_description' => 'Huzalos és süllyesztő szikraforgácsolás az ARGENTO GROUP-nál: milyen alkatrészekhez illik, mi dönti el a megvalósíthatóságot, és milyen adatokat küldjön ajánlatkéréshez.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen alkatrészeket gyárthatunk',
-                'body' => "A szikraforgácsolás az elektróda és a munkadarab között létrehozott, szabályozott elektromos kisülésekkel távolítja el az anyagot, közvetlen mechanikai érintkezés nélkül. Ezért alkalmazzák kemény anyagokhoz, például edzett acélhoz vagy keményfémhez, valamint esztergálással vagy marással nehezen előállítható geometriákhoz.\n\nA huzalos szikraforgácsolás a munkadarab teljes magasságában vág ki egy kontúrt: vágólapokat, bélyegeket, kidobókat, profilokat és belső kivágásokat. A süllyesztő szikraforgácsolás az elektróda alakját képezi le a munkadarabban: üregeket, zsebeket, éles belső sarkokat, bordákat és finom részleteket nehezen hozzáférhető helyeken.\n\nA Grup Simex esztergálást és marást is végez, így az alkatrész hagyományos módon megmunkálható, szikraforgácsolásra pedig csak ott kerül sor, ahol a geometria vagy az anyag megköveteli.",
+                'body' => "A szikraforgácsolás az elektróda és a munkadarab között létrehozott, szabályozott elektromos kisülésekkel távolítja el az anyagot, közvetlen mechanikai érintkezés nélkül. Ezért alkalmazzák kemény anyagokhoz, például edzett acélhoz vagy keményfémhez, valamint esztergálással vagy marással nehezen előállítható geometriákhoz.\n\nA huzalos szikraforgácsolás a munkadarab teljes magasságában vág ki egy kontúrt: vágólapokat, bélyegeket, kidobókat, profilokat és belső kivágásokat. A süllyesztő szikraforgácsolás az elektróda alakját képezi le a munkadarabban: üregeket, zsebeket, éles belső sarkokat, bordákat és finom részleteket nehezen hozzáférhető helyeken.\n\nAz ARGENTO GROUP esztergálást és marást is végez, így az alkatrész hagyományos módon megmunkálható, szikraforgácsolásra pedig csak ott kerül sor, ahol a geometria vagy az anyag megköveteli.",
             ],
             'applications' => [
                 'h' => 'Milyen alkalmazásokhoz',
@@ -193,13 +193,13 @@ return [
         'slug' => 'elektroeroziya',
         'nav' => 'Електроерозия',
         'title' => 'Електроерозия с тел и обемна електроерозия',
-        'lead' => 'Обработване чрез контролирани електрически разряди, без механичен контакт между инструмента и детайла: за твърди материали, сложни контури и компоненти за щанци и инструменти за студено деформиране. Обработката се извършва в Grup Simex.',
+        'lead' => 'Обработване чрез контролирани електрически разряди, без механичен контакт между инструмента и детайла: за твърди материали, сложни контури и компоненти за щанци и инструменти за студено деформиране. Обработката се извършва в ARGENTO GROUP.',
         'meta_title' => 'Електроерозия с тел и обемна електроерозия | ARGENTO GROUP',
-        'meta_description' => 'Електроерозия с тел и обемна електроерозия в Grup Simex: кои детайли са подходящи, какво определя изпълнимостта и какви данни да изпратите за оферта.',
+        'meta_description' => 'Електроерозия с тел и обемна електроерозия в ARGENTO GROUP: кои детайли са подходящи, какво определя изпълнимостта и какви данни да изпратите за оферта.',
         'answers' => [
             'parts' => [
                 'h' => 'Какви детайли можем да произвеждаме',
-                'body' => "Електроерозията отнема материал чрез контролирани електрически разряди между електрода и детайла, без пряк механичен контакт. Затова се използва за твърди материали, като закалена стомана или твърда сплав, и за геометрии, които трудно се получават чрез струговане или фрезоване.\n\nЕлектроерозията с тел изрязва контур по цялата височина на детайла: матрици, поансони, изхвъргачи, профили и вътрешни изрязвания. Обемната електроерозия възпроизвежда формата на електрода в детайла: кухини, джобове, остри вътрешни ъгли, ребра и фини елементи на труднодостъпни места.\n\nGrup Simex извършва също струговане и фрезоване, така че детайлът може да бъде обработен конвенционално, а електроерозията се прилага само там, където геометрията или материалът го изискват.",
+                'body' => "Електроерозията отнема материал чрез контролирани електрически разряди между електрода и детайла, без пряк механичен контакт. Затова се използва за твърди материали, като закалена стомана или твърда сплав, и за геометрии, които трудно се получават чрез струговане или фрезоване.\n\nЕлектроерозията с тел изрязва контур по цялата височина на детайла: матрици, поансони, изхвъргачи, профили и вътрешни изрязвания. Обемната електроерозия възпроизвежда формата на електрода в детайла: кухини, джобове, остри вътрешни ъгли, ребра и фини елементи на труднодостъпни места.\n\nARGENTO GROUP извършва също струговане и фрезоване, така че детайлът може да бъде обработен конвенционално, а електроерозията се прилага само там, където геометрията или материалът го изискват.",
             ],
             'applications' => [
                 'h' => 'За какви приложения',
@@ -235,13 +235,13 @@ return [
         'slug' => 'elettroerosione',
         'nav' => 'Elettroerosione',
         'title' => 'Elettroerosione a filo e a tuffo',
-        'lead' => 'Lavorazione mediante scariche elettriche controllate, senza contatto meccanico tra utensile e pezzo: per materiali duri, contorni complessi e componenti di stampi di tranciatura e deformazione a freddo. La lavorazione è eseguita da Grup Simex.',
+        'lead' => 'Lavorazione mediante scariche elettriche controllate, senza contatto meccanico tra utensile e pezzo: per materiali duri, contorni complessi e componenti di stampi di tranciatura e deformazione a freddo. La lavorazione è eseguita da ARGENTO GROUP.',
         'meta_title' => 'Elettroerosione a filo e a tuffo | ARGENTO GROUP',
-        'meta_description' => 'Elettroerosione a filo e a tuffo presso Grup Simex: quali pezzi sono adatti, cosa ne determina la fattibilità e quali dati inviare per un’offerta.',
+        'meta_description' => 'Elettroerosione a filo e a tuffo presso ARGENTO GROUP: quali pezzi sono adatti, cosa ne determina la fattibilità e quali dati inviare per un’offerta.',
         'answers' => [
             'parts' => [
                 'h' => 'Quali pezzi si possono produrre',
-                'body' => "L’elettroerosione asporta il materiale mediante scariche elettriche controllate tra un elettrodo e il pezzo, senza contatto meccanico diretto. Per questo si impiega su materiali duri, come l’acciaio temprato o il metallo duro, e per geometrie difficili da ottenere con tornitura o fresatura.\n\nL’elettroerosione a filo taglia un contorno su tutta l’altezza del pezzo: matrici, punzoni, estrattori, profili e aperture interne. L’elettroerosione a tuffo riproduce nel pezzo la forma di un elettrodo: cavità, tasche, spigoli interni vivi, nervature e dettagli fini in zone difficilmente accessibili.\n\nGrup Simex esegue anche tornitura e fresatura: il pezzo può quindi essere lavorato in modo convenzionale e l’elettroerosione si applica solo dove la geometria o il materiale lo richiedono.",
+                'body' => "L’elettroerosione asporta il materiale mediante scariche elettriche controllate tra un elettrodo e il pezzo, senza contatto meccanico diretto. Per questo si impiega su materiali duri, come l’acciaio temprato o il metallo duro, e per geometrie difficili da ottenere con tornitura o fresatura.\n\nL’elettroerosione a filo taglia un contorno su tutta l’altezza del pezzo: matrici, punzoni, estrattori, profili e aperture interne. L’elettroerosione a tuffo riproduce nel pezzo la forma di un elettrodo: cavità, tasche, spigoli interni vivi, nervature e dettagli fini in zone difficilmente accessibili.\n\nARGENTO GROUP esegue anche tornitura e fresatura: il pezzo può quindi essere lavorato in modo convenzionale e l’elettroerosione si applica solo dove la geometria o il materiale lo richiedono.",
             ],
             'applications' => [
                 'h' => 'Per quali applicazioni',
@@ -277,13 +277,13 @@ return [
         'slug' => 'electroerosion',
         'nav' => 'Électroérosion',
         'title' => 'Électroérosion à fil et par enfonçage',
-        'lead' => 'Usinage par décharges électriques contrôlées, sans contact mécanique entre l’outil et la pièce : pour les matériaux durs, les contours complexes et les composants d’outils de découpage et de formage à froid. Le travail est réalisé chez Grup Simex.',
+        'lead' => 'Usinage par décharges électriques contrôlées, sans contact mécanique entre l’outil et la pièce : pour les matériaux durs, les contours complexes et les composants d’outils de découpage et de formage à froid. Le travail est réalisé chez ARGENTO GROUP.',
         'meta_title' => 'Électroérosion à fil et par enfonçage | ARGENTO GROUP',
-        'meta_description' => 'Électroérosion à fil et par enfonçage chez Grup Simex : quelles pièces s’y prêtent, ce qui décide de la faisabilité et quelles données envoyer pour un devis.',
+        'meta_description' => 'Électroérosion à fil et par enfonçage chez ARGENTO GROUP : quelles pièces s’y prêtent, ce qui décide de la faisabilité et quelles données envoyer pour un devis.',
         'answers' => [
             'parts' => [
                 'h' => 'Quelles pièces nous pouvons produire',
-                'body' => "L’électroérosion enlève la matière par des décharges électriques contrôlées entre une électrode et la pièce, sans contact mécanique direct. Elle s’emploie donc pour les matériaux durs, comme l’acier trempé ou le carbure, et pour les géométries difficiles à obtenir en tournage ou en fraisage.\n\nL’électroérosion à fil découpe un contour sur toute la hauteur de la pièce : matrices, poinçons, éjecteurs, profils et découpes intérieures. L’électroérosion par enfonçage reproduit dans la pièce la forme d’une électrode : empreintes, poches, angles intérieurs vifs, nervures et détails fins dans des zones difficiles d’accès.\n\nGrup Simex réalise aussi le tournage et le fraisage : la pièce peut ainsi être usinée de façon conventionnelle, l’électroérosion n’intervenant que là où la géométrie ou la matière l’exigent.",
+                'body' => "L’électroérosion enlève la matière par des décharges électriques contrôlées entre une électrode et la pièce, sans contact mécanique direct. Elle s’emploie donc pour les matériaux durs, comme l’acier trempé ou le carbure, et pour les géométries difficiles à obtenir en tournage ou en fraisage.\n\nL’électroérosion à fil découpe un contour sur toute la hauteur de la pièce : matrices, poinçons, éjecteurs, profils et découpes intérieures. L’électroérosion par enfonçage reproduit dans la pièce la forme d’une électrode : empreintes, poches, angles intérieurs vifs, nervures et détails fins dans des zones difficiles d’accès.\n\nARGENTO GROUP réalise aussi le tournage et le fraisage : la pièce peut ainsi être usinée de façon conventionnelle, l’électroérosion n’intervenant que là où la géométrie ou la matière l’exigent.",
             ],
             'applications' => [
                 'h' => 'Pour quelles applications',

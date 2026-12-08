@@ -13,7 +13,6 @@
     $ops = $demo['ops'] ?? [];
     $fin = $demo['finish'] ?? [];
     $uid = 'demo-'.$tech->key;
-    $elgarom = \App\Models\Company::where('key', 'elgarom')->first();
     $ctaUrl = page_url('solicita-oferta').'?proces='.$tech->process.'&intrare=desen#formular';
 @endphp
 @if (count($stages) === 4)
@@ -187,7 +186,6 @@
                     <h3><span class="demo__num">04</span> {{ $stages[3]['title'] }}</h3>
                     <p><strong>{{ __('Ce vedeți') }}:</strong> {{ $stages[3]['sees'] }}</p>
                     <p><strong>{{ __('Ce aflați') }}:</strong> {{ $stages[3]['learns'] }}</p>
-                    @if ($elgarom && $elgarom->tr('role'))<p class="small"><span class="badge badge--line">ELGAROM</span> {{ $elgarom->tr('summary') }}</p>@endif
                 </div>
             </li>
         </ol>

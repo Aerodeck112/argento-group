@@ -4,6 +4,7 @@ Brief-ul complet: `docs/BRIEF.md`. Vizitatorul principal e responsabilul de achi
 
 ## Identitate (din brief)
 - Brand public: **ARGENTO GROUP**. Hub-ul prezintă **ELGAROM, FEPO și Grup Simex**. Grafia confirmată e „FEPO”.
+- **Peste tot scrie ARGENTO GROUP** (decizia beneficiarului, 08.12.2026): ARGENTO GROUP execută, proiectează și zincuiește în textele comerciale. ELGAROM, FEPO și Grup Simex se pomenesc doar unde e vorba de grup (secțiunea companii, subsol). Politicile păstrează operatorul legal GRUP SIMEX SRL. Rutarea internă a cererilor rămâne pe companii.
 - **„Argento Metal” nu apare în textele comerciale noi.** Originalele rămân intacte în `arhiva/`.
   Adresele `@argentometal.ro` (contact@, dpo@) sunt funcționale: nu se înlocuiesc automat.
 - Domeniu de lucru: argento-group.com (configurabil, staging). Domeniul canonic, DNS-ul și redirecționările se fac doar cu confirmare.

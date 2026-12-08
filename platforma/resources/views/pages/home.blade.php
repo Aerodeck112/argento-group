@@ -7,7 +7,7 @@
     <section class="hero on-dark" aria-labelledby="hero-title">
         <div class="wrap hero__in">
             <div class="hero__text">
-                <p class="eyebrow">ELGAROM · FEPO · GRUP SIMEX</p>
+                <p class="eyebrow">ARGENTO GROUP</p>
                 <h1 id="hero-title">{{ $data['title'] }}</h1>
                 @if (! empty($data['lead']))<p class="lead">{{ $data['lead'] }}</p>@endif
                 <div class="btn-row">

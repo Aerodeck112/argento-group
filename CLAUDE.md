@@ -10,9 +10,9 @@ Brief-ul complet: `docs/BRIEF.md`. Vizitatorul principal e responsabilul de achi
 
 | Companie | Rol după sursele grupului | Stare |
 |---|---|---|
-| Grup Simex SRL | „firma de bază” a grupului (`/grupsimex`): strunjire, frezare, electroeroziune, așchiere. Nazna, jud. Mureș, CUI 14953210 | repo `Aerodeck112/grupsimex` gol |
+| Grup Simex SRL | „firma de bază” a grupului (`/grupsimex`): ștanțare progresivă (confirmat 08.12.2026), strunjire, frezare, electroeroziune. Sediu: Str. Mureșului 1/A, Nazna, com. Sâncraiu de Mureș; CUI RO14953210, J26/846/2002 (ANAF). Operatorul de date al site-ului | repo `Aerodeck112/grupsimex` gol |
 | ELGAROM | Zincare electrolitică slab acidă (agățat și tamburi), Str. Barajului 3, Târgu Mureș | platformă proprie în `Aerodeck112/elgarom` (Laravel 13, v1.1.1) |
-| FEPO (Steel Engineering) | Site-ul vechi: „inginerie, fabricarea sculelor, construcția de ștanțe și matrițe”. **Rolul exact e de documentat** | fepo.ro are SSL expirat (2026-12-01) |
+| FEPO (Steel Engineering) | Proiectează și produce ștanțele (confirmat de beneficiar, 08.12.2026) | fepo.ro are SSL expirat (2026-12-01) |
 | Euro Narcis | Folosește aceeași bază Odoo (euronarcis.com = website 7). **Nu face parte din hub** dacă nu se confirmă | — |
 
 Atenție: Simex SA din Șimleu Silvaniei (mobilier) nu are legătură cu grupul.
@@ -26,7 +26,9 @@ Atenție: Simex SA din Șimleu Silvaniei (mobilier) nu are legătură cu grupul.
 ## Afirmații tehnice
 - Orice valoare (capacități, 63–315 tf, toleranțe, vechime, ISO, clienți, sectoare) intră în registrul de validare, cu sursă, responsabil și dată de revizie.
 - Se publică doar după aprobare.
-- Gabaritul de zincare e în conflict: 1950 × 1000 × 450 (argento) vs 1900 × 1200 × 450 mm (elgarom). Trebuie reconciliat.
+- Gabaritul de zincare: rămâne 1950 × 1000 × 450 mm (decizia beneficiarului, 08.12.2026). elgarom.ro afișează încă 1900 × 1200 × 450 mm: de aliniat acolo.
+- 08.12.2026: beneficiarul a aprobat global toate afirmațiile existente, cu verificare ulterioară una câte una. Afirmațiile noi intră tot prin registru.
+- Toate cererile (RFQ) ajung pe contact@argentometal.ro; ruta stabilește doar compania responsabilă.
 - Logo-urile partenerilor (Meusburger, voestalpine, Bosch Rexroth, Hoffmann, Walter, Büttner) nu se prezintă ca clienți.
 - Se distinge ștanța sau matrița de deformare la rece de matrița de injecție sau turnare.
 - EN: „progressive stamping die”, „electrolytic zinc plating”.

@@ -142,8 +142,8 @@ class HubTest extends TestCase
         $q = QuoteRequest::firstOrFail();
         $this->assertSame('zincare_electrolitica', $q->process);
         $this->assertSame('elgarom', $q->owner->key);
-        $this->assertTrue(MailOutbox::where('template', 'team_new_quote')->where('to_email', 'vanzari@elgarom.ro')->exists());
-        $this->assertFalse(MailOutbox::where('template', 'team_new_quote')->where('to_email', 'contact@argentometal.ro')->exists());
+        // decizia beneficiarului: toate cererile ajung pe adresa comună, o singură dată
+        $this->assertSame(['contact@argentometal.ro'], MailOutbox::where('template', 'team_new_quote')->pluck('to_email')->all());
         $this->assertStringStartsWith('Nous avons bien reçu', MailOutbox::where('template', 'client_confirmation')->value('subject'));
     }
 
@@ -153,9 +153,11 @@ class HubTest extends TestCase
         $q = QuoteRequest::with('companies')->firstOrFail();
         $this->assertSame('grup-simex', $q->owner->key);
         $roles = $q->companies->mapWithKeys(fn ($c) => [$c->key => $c->pivot->role])->all();
-        $this->assertSame(['grup-simex' => 'principal', 'elgarom' => 'implicat'], $roles);
-        // ELGAROM este notificată și vede cererea în CRM
-        $this->assertTrue(MailOutbox::where('template', 'team_new_quote')->where('to_email', 'vanzari@elgarom.ro')->exists());
+        ksort($roles);
+        // FEPO proiectează și produce ștanța, ELGAROM zincuiește: ambele sunt implicate
+        $this->assertSame(['elgarom' => 'implicat', 'fepo' => 'implicat', 'grup-simex' => 'principal'], $roles);
+        $this->assertSame(['contact@argentometal.ro'], MailOutbox::where('template', 'team_new_quote')->pluck('to_email')->all());
+        // ELGAROM vede cererea în CRM
         $zinc = $this->user('sales', [Company::where('key', 'elgarom')->value('id')], 'zinc@test.ro');
         $this->admin($zinc)->get('/admin/cereri/'.$q->id)->assertOk();
     }
@@ -182,25 +184,30 @@ class HubTest extends TestCase
         $this->assertNotSame('Alegeți dacă aveți un desen sau aveți nevoie de proiectare.', $errors->first('entry'));
     }
 
-    public function test_unvalidated_claims_are_never_published(): void
+    public function test_claims_lifecycle_controls_what_is_published(): void
     {
         $url = Technology::byProcess('stantare_progresiva')->url('ro');
-        $this->get($url)->assertOk()->assertDontSee('63–315')->assertDontSee('Industria auto');
+        // decizia beneficiarului: toate afirmațiile pornesc aprobate și sunt publice
+        $this->assertSame(0, Claim::where('status', '!=', 'aprobat')->count());
+        $this->get($url)->assertOk()->assertSee('63–315')->assertSee('Industria auto')->assertDontSee('de validat');
+        $this->get('/')->assertSee('1950 × 1000 × 450');
 
-        // previzualizarea de staging le arată, marcate „de validat”
+        // o afirmație trecută înapoi pe „nevalidat” dispare de pe site
+        $c = Claim::where('key', 'stantare.prese')->first();
+        $c->update(['status' => 'nevalidat']);
+        $this->get($url)->assertDontSee('63–315');
+
+        // previzualizarea de staging o arată, marcată „de validat”; în producție previzualizarea este ignorată
         Setting::put('claims.preview', true);
         $this->get($url)->assertSee('63–315')->assertSee('de validat');
-
-        // în producție previzualizarea este ignorată
         $this->app['env'] = 'production';
         $this->get($url)->assertDontSee('63–315');
         $this->app['env'] = 'testing';
         Setting::put('claims.preview', false);
 
-        // după aprobare, valoarea apare fără marcaj; aprobarea reține cine și când
+        // reaprobarea reține cine și când
         $admin = $this->user('admin');
         $this->actingAs($admin);
-        $c = Claim::where('key', 'stantare.prese')->first();
         $c->update(['status' => 'aprobat', 'review_due_at' => now()->addMonths(6)->toDateString()]);
         $this->assertSame($admin->id, $c->fresh()->approved_by);
         $this->assertNotNull($c->fresh()->approved_at);
@@ -209,6 +216,23 @@ class HubTest extends TestCase
         // revizia expirată retrage valoarea
         $c->update(['review_due_at' => now()->subDay()->toDateString()]);
         $this->get($url)->assertDontSee('63–315');
+    }
+
+    public function test_all_technology_pages_and_legal_pages_exist_in_every_language(): void
+    {
+        foreach (array_keys(Locales::all()) as $loc) {
+            foreach (Technology::orderBy('sort')->get() as $t) {
+                $this->assertTrue($t->is_published);
+                $this->get($t->url($loc))->assertOk()->assertSee($t->tr('title', $loc), false);
+            }
+            foreach (['politica-de-confidentialitate', 'politica-cookies'] as $key) {
+                $page = \App\Models\Page::where('translation_key', $key)->where('locale', $loc)->firstOrFail();
+                $this->get(Locales::prefix($loc).'/'.$page->slug)->assertOk()
+                    ->assertSee('GRUP SIMEX SRL')->assertSee('RO14953210')->assertSee('J26/846/2002')
+                    ->assertDontSee('{{')->assertDontSee('Ciornă')->assertDontSee('Draft');
+            }
+        }
+        $this->get('/zincare-electrolitica')->assertRedirect(Technology::byProcess('zincare_electrolitica')->url('ro'));
     }
 
     /** Brief: pe mobil, fără animații și fără JavaScript, conținutul demonstrației rămâne complet. */

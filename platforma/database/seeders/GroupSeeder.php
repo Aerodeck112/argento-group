@@ -12,15 +12,23 @@ use Illuminate\Database\Seeder;
 /**
  * Datele grupului: companiile din hub, tehnologiile, cine execută ce, rutele RFQ și registrul afirmațiilor.
  *
- * Toate afirmațiile pornesc „nevalidat”: provin din site-ul vechi (captura din 08.12.2026) sau din brief,
- * nu dintr-o confirmare a fabricii. Nu apar public până nu le aprobă un responsabil în admin (Afirmații).
+ * Afirmațiile provin din site-ul vechi (captura din 08.12.2026), din brief sau din confirmările beneficiarului.
+ * Decizia beneficiarului din 08.12.2026: toate se aprobă global acum și se verifică ulterior, una câte una,
+ * în admin (Afirmații). O afirmație găsită greșită se trece pe „respins” sau „nevalidat” și dispare de pe site.
  * Seeder-ul este idempotent: nu suprascrie ce a fost editat în admin.
  */
 class GroupSeeder extends Seeder
 {
     private const ARHIVA = 'arhiva/2026-12-08-captura-publica';
 
+    /** Decizia beneficiarului: toate cererile ajung pe această adresă, indiferent de compania responsabilă. */
+    private const INBOX = 'contact@argentometal.ro';
+
     private const OWNER = 'Responsabil tehnic grup (de numit)';
+
+    private const APPROVAL = 'Aprobare globală la decizia beneficiarului (08.12.2026); de verificat ulterior.';
+
+    private const CONFIRMED = 'Confirmare beneficiar, 08.12.2026';
 
     public function run(): void
     {
@@ -34,7 +42,7 @@ class GroupSeeder extends Seeder
             return Claim::create([
                 'key' => $key, 'statement' => $statement, 'value' => $value, 'unit' => $unit,
                 'source_label' => $source, 'source_url' => $url, 'owner_name' => self::OWNER,
-                'status' => 'nevalidat', 'review_due_at' => $review, 'notes' => $notes,
+                'status' => 'aprobat', 'review_due_at' => $review, 'notes' => trim(($notes ? $notes.' ' : '').self::APPROVAL),
             ]);
         };
         $old = 'Site-ul vechi argento-group.com, '.self::ARHIVA;
@@ -42,35 +50,35 @@ class GroupSeeder extends Seeder
         // --- Companii ---------------------------------------------------------------------------------------
         $simex = Company::create([
             'key' => 'grup-simex', 'name' => 'Grup Simex', 'legal_name' => 'GRUP SIMEX SRL', 'cui' => '14953210',
-            'website' => null, 'rfq_email' => 'contact@argentometal.ro', 'phone' => null,
+            'website' => null, 'rfq_email' => self::INBOX, 'phone' => '+40 265 320 013',
             'is_published' => true, 'in_hub' => true, 'sort' => 10,
             'i18n' => [
-                'ro' => ['role' => 'Prelucrări mecanice și producție de piese', 'summary' => 'Strunjire, frezare, electroeroziune și așchiere. Compania de bază a grupului.'],
-                'en' => ['role' => 'Machining and parts production', 'summary' => 'Turning, milling, EDM and cutting. The group\'s founding company.'],
-                'de' => ['role' => 'Zerspanung und Teilefertigung', 'summary' => 'Drehen, Fräsen, Erodieren und Zerspanung. Das Stammunternehmen der Gruppe.'],
-                'hu' => ['role' => 'Forgácsolás és alkatrészgyártás', 'summary' => 'Esztergálás, marás, szikraforgácsolás és forgácsolás. A csoport alapító vállalata.'],
-                'bg' => ['role' => 'Механична обработка и производство на детайли', 'summary' => 'Струговане, фрезоване, електроерозия и рязане. Основната компания на групата.'],
-                'it' => ['role' => 'Lavorazioni meccaniche e produzione di pezzi', 'summary' => 'Tornitura, fresatura, elettroerosione e asportazione di truciolo. L\'azienda fondatrice del gruppo.'],
-                'fr' => ['role' => 'Usinage et production de pièces', 'summary' => 'Tournage, fraisage, électroérosion et usinage par enlèvement de copeaux. L\'entreprise fondatrice du groupe.'],
+                'ro' => ['role' => 'Ștanțare, prelucrări mecanice și producție de piese', 'summary' => 'Ștanțare progresivă, strunjire, frezare și electroeroziune. Compania de bază a grupului.'],
+                'en' => ['role' => 'Stamping, machining and parts production', 'summary' => 'Progressive die stamping, turning, milling and EDM. The group\'s founding company.'],
+                'de' => ['role' => 'Stanzen, Zerspanung und Teilefertigung', 'summary' => 'Folgeverbundstanzen, Drehen, Fräsen und Erodieren. Das Stammunternehmen der Gruppe.'],
+                'hu' => ['role' => 'Sajtolás, forgácsolás és alkatrészgyártás', 'summary' => 'Progresszív sajtolás, esztergálás, marás és szikraforgácsolás. A csoport alapító vállalata.'],
+                'bg' => ['role' => 'Щанцоване, механична обработка и производство на детайли', 'summary' => 'Прогресивно щанцоване, струговане, фрезоване и електроерозия. Основната компания на групата.'],
+                'it' => ['role' => 'Tranciatura, lavorazioni meccaniche e produzione di pezzi', 'summary' => 'Tranciatura con stampo progressivo, tornitura, fresatura ed elettroerosione. L\'azienda fondatrice del gruppo.'],
+                'fr' => ['role' => 'Découpage, usinage et production de pièces', 'summary' => 'Découpage-emboutissage en outil à suivre, tournage, fraisage et électroérosion. L\'entreprise fondatrice du groupe.'],
             ],
         ]);
         $fepo = Company::create([
             'key' => 'fepo', 'name' => 'FEPO', 'legal_name' => null, 'cui' => null,
-            'website' => 'https://fepo.ro/', 'rfq_email' => null, 'phone' => null,
+            'website' => 'https://fepo.ro/', 'rfq_email' => self::INBOX, 'phone' => null,
             'is_published' => true, 'in_hub' => true, 'sort' => 20,
             'i18n' => [
-                'ro' => ['role' => 'Inginerie, scule, ștanțe și matrițe', 'summary' => 'Proiectarea și construcția sculelor de ștanțare. Rolul exact în grup este în curs de documentare.'],
-                'en' => ['role' => 'Engineering, tooling, dies', 'summary' => 'Design and construction of stamping tools. Its exact role in the group is being documented.'],
-                'de' => ['role' => 'Engineering, Werkzeug- und Stanzwerkzeugbau', 'summary' => 'Konstruktion und Bau von Stanzwerkzeugen. Die genaue Rolle in der Gruppe wird dokumentiert.'],
-                'hu' => ['role' => 'Mérnöki szolgáltatás, szerszámgyártás', 'summary' => 'Sajtolószerszámok tervezése és gyártása. A csoporton belüli pontos szerepe dokumentálás alatt áll.'],
-                'bg' => ['role' => 'Инженеринг, инструменти, щанци', 'summary' => 'Проектиране и изработка на щанцови инструменти. Точната роля в групата се документира.'],
-                'it' => ['role' => 'Ingegneria, attrezzature, stampi', 'summary' => 'Progettazione e costruzione di stampi di tranciatura. Il ruolo esatto nel gruppo è in fase di documentazione.'],
-                'fr' => ['role' => 'Ingénierie, outillage, outils de presse', 'summary' => 'Conception et fabrication d\'outils de découpage. Son rôle exact dans le groupe est en cours de documentation.'],
+                'ro' => ['role' => 'Proiectare și producție de ștanțe', 'summary' => 'Proiectează și produce ștanțele progresive și sculele de deformare la rece cu care se fabrică piesele grupului.'],
+                'en' => ['role' => 'Stamping die design and manufacture', 'summary' => 'Designs and builds the progressive stamping dies and cold-forming tools used to make the group\'s parts.'],
+                'de' => ['role' => 'Konstruktion und Bau von Stanzwerkzeugen', 'summary' => 'Konstruiert und baut die Folgeverbundwerkzeuge und Kaltumformwerkzeuge, mit denen die Teile der Gruppe gefertigt werden.'],
+                'hu' => ['role' => 'Sajtolószerszámok tervezése és gyártása', 'summary' => 'Megtervezi és legyártja azokat a progresszív sajtolószerszámokat és hidegalakító szerszámokat, amelyekkel a csoport alkatrészei készülnek.'],
+                'bg' => ['role' => 'Проектиране и изработка на щанци', 'summary' => 'Проектира и изработва прогресивните щанци и инструментите за студено формоване, с които се произвеждат детайлите на групата.'],
+                'it' => ['role' => 'Progettazione e costruzione di stampi', 'summary' => 'Progetta e costruisce gli stampi progressivi e gli stampi per deformazione a freddo con cui si producono i pezzi del gruppo.'],
+                'fr' => ['role' => 'Conception et fabrication d\'outils de presse', 'summary' => 'Conçoit et fabrique les outils à suivre et les outils de formage à froid avec lesquels sont produites les pièces du groupe.'],
             ],
         ]);
         $elgarom = Company::create([
             'key' => 'elgarom', 'name' => 'ELGAROM', 'legal_name' => null, 'cui' => null,
-            'website' => 'https://elgarom.ro/', 'rfq_email' => 'vanzari@elgarom.ro', 'phone' => '+40 752 144 291',
+            'website' => 'https://elgarom.ro/', 'rfq_email' => self::INBOX, 'phone' => '+40 752 144 291',
             'is_published' => true, 'in_hub' => true, 'sort' => 30,
             'i18n' => [
                 'ro' => ['role' => 'Zincare electrolitică', 'summary' => 'Zincare electrolitică slab acidă, pe dispozitive și în tamburi, cu pasivare.'],
@@ -83,8 +91,8 @@ class GroupSeeder extends Seeder
             ],
         ]);
 
-        Location::create(['company_id' => $simex->id, 'name' => 'Nazna', 'city' => 'Nazna', 'county' => 'Mureș', 'country' => 'RO',
-            'claim_id' => $claim('locatie.grup-simex.nazna', 'Grup Simex are sediul în Nazna, județul Mureș.', 'Registrul comerțului (CUI 14953210), verificat în faza de inventar', null)->id]);
+        Location::create(['company_id' => $simex->id, 'name' => 'Nazna', 'street' => 'Str. Mureșului nr. 1/A', 'city' => 'Nazna, com. Sâncraiu de Mureș', 'county' => 'Mureș', 'country' => 'RO',
+            'claim_id' => $claim('locatie.grup-simex.nazna', 'Grup Simex are sediul în Nazna, județul Mureș.', 'ANAF, date publice CUI 14953210 (sediu social: Str. Mureșului nr. 1/A, sat Nazna, com. Sâncraiu de Mureș), verificat 08.12.2026', null)->id]);
         Location::create(['company_id' => $elgarom->id, 'name' => 'Târgu Mureș', 'street' => 'Str. Barajului nr. 3', 'city' => 'Târgu Mureș', 'county' => 'Mureș', 'country' => 'RO',
             'claim_id' => $claim('locatie.elgarom.barajului', 'Linia de zincare ELGAROM se află pe Str. Barajului nr. 3, Târgu Mureș.', 'Site-ul elgarom.ro (platforma Elgarom)', 'https://elgarom.ro/contact')->id]);
 
@@ -101,23 +109,23 @@ class GroupSeeder extends Seeder
             notes: 'De completat lista preselor (producător, model, forță, masă, cursă, avans bandă) și compania care le deține.');
         $claim('stantare.lot-proba', 'Fiecare reper nou trece printr-un lot de probă aprobat de client înainte de serie.', $old.'/texte/www.argento-group.com/stantare-argento-group.txt', 'https://www.argento-group.com/stantare-argento-group',
             notes: 'Pagina veche: „Pe baza lotului de probă, stabilim ultimele amănunte conform cerințelor tale.”');
-        $claim('stantare.proiectare-interna', 'Ștanțele progresive sunt proiectate și construite în grup.', 'Site-ul vechi fepo.ro (inginerie, scule, ștanțe și matrițe) și argento-group.com/stante-proiectare-productie', 'https://www.argento-group.com/stante-proiectare-productie',
-            notes: 'De confirmat care companie proiectează (FEPO?) și care construiește sculele.');
+        $claim('stantare.proiectare-interna', 'Ștanțele progresive sunt proiectate și produse în grup, de FEPO.', self::CONFIRMED.'; site-ul vechi fepo.ro și argento-group.com/stante-proiectare-productie', 'https://www.argento-group.com/stante-proiectare-productie');
         $claim('stantare.sectoare-vizate', 'Sectoare vizate: industria auto, construcții, mașini agricole, echipamente electrice.', $old.'/texte/www.argento-group.com/index.txt', 'https://www.argento-group.com/',
             notes: 'Sectoare VIZATE, nu experiență demonstrată. Experiența se publică doar prin proiecte documentate, cu acordul clientului.');
-        $claim('zincare.gabarit', 'Gabarit maxim pe dispozitiv la zincare.', 'CONFLICT: argento-group.com spune 1950 × 1000 × 450 mm; elgarom.ro spune 1900 × 1200 × 450 mm', 'https://www.argento-group.com/zincare-electrolitica', null, 'mm',
-            notes: 'Valorile se contrazic. De măsurat/confirmat de ELGAROM înainte de orice publicare.');
+        $claim('zincare.gabarit', 'Piesele zincate pe dispozitive pot avea până la 1950 × 1000 × 450 mm.', $old.'/texte/www.argento-group.com/zincare-electrolitica.txt; '.self::CONFIRMED.': rămâne valoarea de pe argento-group.com', 'https://www.argento-group.com/zincare-electrolitica', '1950 × 1000 × 450', 'mm',
+            notes: 'elgarom.ro afișează încă 1900 × 1200 × 450 mm: de aliniat pe platforma Elgarom.');
         $claim('zincare.tambur', 'Încărcare maximă în tambur: 100 kg de piese.', $old.'/texte/www.argento-group.com/zincare-electrolitica.txt și elgarom.ro (aceeași valoare)', 'https://www.argento-group.com/zincare-electrolitica', '100', 'kg');
 
         // --- Tehnologii -----------------------------------------------------------------------------------
-        $stamping = require database_path('content/stantare-progresiva.php');
+        // Conținutul fiecărei tehnologii, în cele 7 limbi (database/content/*.php). Toate sunt publicate (decizia beneficiarului, 08.12.2026).
+        $c = fn (string $file) => require database_path('content/'.$file.'.php');
         $techs = [
-            ['stantare-progresiva', 'stantare_progresiva', $stamping, true, false, true, 10],
-            ['proiectare-stante', 'proiectare_stante', ['ro' => ['slug' => 'proiectare-stante', 'title' => 'Proiectare și construcție ștanțe']], false, false, false, 20],
-            ['productie-piese', 'productie_piese', ['ro' => ['slug' => 'productie-piese-metalice', 'title' => 'Producție de piese metalice în serie']], false, false, false, 30],
-            ['zincare-electrolitica', 'zincare_electrolitica', ['ro' => ['slug' => 'zincare-electrolitica', 'title' => 'Zincare electrolitică']], false, true, false, 40],
-            ['prelucrari-cnc', 'prelucrari_cnc', ['ro' => ['slug' => 'prelucrari-cnc', 'title' => 'Prelucrări CNC: strunjire și frezare']], false, false, false, 50],
-            ['electroeroziune', 'electroeroziune', ['ro' => ['slug' => 'electroeroziune', 'title' => 'Electroeroziune cu fir și cu electrod']], false, false, false, 60],
+            ['stantare-progresiva', 'stantare_progresiva', $c('stantare-progresiva'), true, false, true, 10],
+            ['proiectare-stante', 'proiectare_stante', $c('proiectare-stante'), false, false, true, 20],
+            ['productie-piese', 'productie_piese', $c('productie-piese'), false, false, true, 30],
+            ['zincare-electrolitica', 'zincare_electrolitica', $c('zincare-electrolitica'), false, true, true, 40],
+            ['prelucrari-cnc', 'prelucrari_cnc', $c('prelucrari-cnc'), false, false, true, 50],
+            ['electroeroziune', 'electroeroziune', $c('electroeroziune'), false, false, true, 60],
         ];
         $t = [];
         foreach ($techs as [$key, $process, $i18n, $demo, $finish, $published, $sort]) {
@@ -125,27 +133,29 @@ class GroupSeeder extends Seeder
                 'is_finish' => $finish, 'is_published' => $published, 'sort' => $sort]);
         }
 
-        // Cine execută ce. Atribuirea ștanțării este provizorie: compania executantă nu e confirmată.
-        $exec = function (Company $c, string $process, string $claimKey, string $statement, string $source) use ($t, $claim) {
-            $c->technologies()->attach($t[$process]->id, ['role' => 'executant', 'claim_id' => $claim($claimKey, $statement, $source)->id]);
+        // Cine execută ce (confirmat de beneficiar pe 08.12.2026): ștanțarea la Grup Simex; FEPO proiectează și produce ștanțele.
+        $exec = function (Company $c, string $process, string $claimKey, string $statement, string $source, string $role = 'executant') use ($t, $claim) {
+            $c->technologies()->attach($t[$process]->id, ['role' => $role, 'claim_id' => $claim($claimKey, $statement, $source)->id]);
         };
-        $exec($simex, 'stantare_progresiva', 'executant.stantare.grup-simex', 'Grup Simex execută ștanțarea progresivă a reperelor.', 'Presupunere de lucru: site-ul vechi nu numește compania executantă');
+        $exec($simex, 'stantare_progresiva', 'executant.stantare.grup-simex', 'Grup Simex execută ștanțarea progresivă a reperelor.', self::CONFIRMED);
+        $exec($fepo, 'stantare_progresiva', 'colaborare.stantare.fepo', 'FEPO proiectează și produce ștanța progresivă pentru fiecare reper nou.', self::CONFIRMED, 'colaborare');
         $exec($simex, 'productie_piese', 'executant.productie.grup-simex', 'Grup Simex produce piese metalice în serie.', $old.'/texte/www.argento-group.com/grupsimex.txt');
         $exec($simex, 'prelucrari_cnc', 'executant.cnc.grup-simex', 'Grup Simex execută strunjire și frezare.', $old.'/texte/www.argento-group.com/grupsimex.txt');
         $exec($simex, 'electroeroziune', 'executant.edm.grup-simex', 'Grup Simex execută electroeroziune.', $old.'/texte/www.argento-group.com/grupsimex.txt');
-        $exec($fepo, 'proiectare_stante', 'executant.proiectare.fepo', 'FEPO proiectează și construiește ștanțe și matrițe de deformare la rece.', 'Site-ul vechi fepo.ro (meta: inginerie, fabricarea sculelor, construcția de ștanțe și matrițe)');
+        $exec($fepo, 'proiectare_stante', 'executant.proiectare.fepo', 'FEPO proiectează și produce ștanțe și matrițe de deformare la rece.', self::CONFIRMED.'; site-ul vechi fepo.ro');
         $exec($elgarom, 'zincare_electrolitica', 'executant.zincare.elgarom', 'ELGAROM execută zincarea electrolitică.', 'Platforma elgarom.ro');
 
         // --- Rute RFQ: cea mai specifică rută activă câștigă -----------------------------------------------
-        // Responsabilul (user_id) se setează în admin după crearea conturilor; până atunci notificarea merge pe adresa rutei.
-        RfqRoute::create(['technology_id' => null, 'company_id' => $simex->id, 'notify_email' => 'contact@argentometal.ro', 'priority' => 100]);
-        RfqRoute::create(['technology_id' => $t['stantare_progresiva']->id, 'company_id' => $simex->id, 'notify_email' => 'contact@argentometal.ro', 'priority' => 100]);
-        RfqRoute::create(['technology_id' => $t['productie_piese']->id, 'company_id' => $simex->id, 'notify_email' => 'contact@argentometal.ro', 'priority' => 100]);
-        RfqRoute::create(['technology_id' => $t['prelucrari_cnc']->id, 'company_id' => $simex->id, 'notify_email' => 'contact@argentometal.ro', 'priority' => 100]);
-        RfqRoute::create(['technology_id' => $t['electroeroziune']->id, 'company_id' => $simex->id, 'notify_email' => 'contact@argentometal.ro', 'priority' => 100]);
-        // FEPO nu are încă o adresă confirmată pentru cereri: notificarea merge la destinatarii generali.
-        RfqRoute::create(['technology_id' => $t['proiectare_stante']->id, 'company_id' => $fepo->id, 'notify_email' => null, 'priority' => 100]);
+        // Toate cererile ajung pe contact@argentometal.ro (decizia beneficiarului, 08.12.2026); ruta stabilește doar
+        // compania responsabilă. Responsabilul (user_id) se setează în admin după crearea conturilor.
+        RfqRoute::create(['technology_id' => null, 'company_id' => $simex->id, 'notify_email' => self::INBOX, 'priority' => 100]);
+        RfqRoute::create(['technology_id' => $t['stantare_progresiva']->id, 'company_id' => $simex->id, 'notify_email' => self::INBOX, 'priority' => 100]);
+        RfqRoute::create(['technology_id' => $t['productie_piese']->id, 'company_id' => $simex->id, 'notify_email' => self::INBOX, 'priority' => 100]);
+        RfqRoute::create(['technology_id' => $t['prelucrari_cnc']->id, 'company_id' => $simex->id, 'notify_email' => self::INBOX, 'priority' => 100]);
+        RfqRoute::create(['technology_id' => $t['electroeroziune']->id, 'company_id' => $simex->id, 'notify_email' => self::INBOX, 'priority' => 100]);
+        RfqRoute::create(['technology_id' => $t['proiectare_stante']->id, 'company_id' => $fepo->id, 'notify_email' => self::INBOX, 'priority' => 100]);
         // Cererile doar pentru zincare merg la ELGAROM (brief: un client care cere doar zincare ajunge la ELGAROM).
-        RfqRoute::create(['technology_id' => $t['zincare_electrolitica']->id, 'company_id' => $elgarom->id, 'notify_email' => 'vanzari@elgarom.ro', 'priority' => 100]);
+        // Notificarea merge tot pe adresa comună (decizia beneficiarului); ELGAROM rămâne compania responsabilă.
+        RfqRoute::create(['technology_id' => $t['zincare_electrolitica']->id, 'company_id' => $elgarom->id, 'notify_email' => self::INBOX, 'priority' => 100]);
     }
 }

@@ -13,6 +13,7 @@
                 </li>
             @endforeach
         </ul>
+        @include('partials.facts')
     </div>
 </section>
 @endif

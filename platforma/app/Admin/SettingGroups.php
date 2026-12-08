@@ -62,6 +62,7 @@ class SettingGroups
                 ['name' => 'company.legal_name', 'label' => 'Denumire juridică', 'type' => 'text', 'hint' => 'Apare în subsol, politici și date structurate. De completat.'],
                 ['name' => 'company.cui', 'label' => 'CUI', 'type' => 'text', 'rules' => 'nullable|string|max:20|regex:/^(RO)?\d{2,10}$/i'],
                 ['name' => 'company.reg_com', 'label' => 'Nr. Registrul Comerțului', 'type' => 'text', 'rules' => 'nullable|string|max:40'],
+                ['name' => 'company.legal_address', 'label' => 'Sediul social', 'type' => 'text', 'hint' => 'Apare în politicile legale ca sediu al operatorului de date.', 'rules' => 'nullable|string|max:255'],
                 ['name' => 'company.tagline', 'i18n' => true, 'label' => 'Descriere scurtă', 'type' => 'text', 'max' => 200],
                 ['name' => 'company.street', 'label' => 'Stradă și număr', 'type' => 'text', 'rules' => 'required|string|max:160'],
                 ['name' => 'company.city', 'label' => 'Localitate', 'type' => 'text', 'rules' => 'required|string|max:80'],

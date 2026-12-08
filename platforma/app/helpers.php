@@ -43,7 +43,9 @@ if (! function_exists('legal_md')) {
         $map = [
             '{{company}}' => $company,
             '{{address}}' => company_address(),
+            '{{legal_address}}' => setting('company.legal_address') ?: company_address(),
             '{{email}}' => company_email(),
+            '{{dpo}}' => collect(setting('company.emails', []))->first(fn ($e) => str_starts_with((string) ($e['email'] ?? ''), 'dpo@'))['email'] ?? company_email(),
         ];
         $text = strtr((string) $text, array_map(fn ($v) => str_replace(['*', '_', '[', ']', '<', '>'], '', (string) $v), $map));
 

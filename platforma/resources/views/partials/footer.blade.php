@@ -1,6 +1,7 @@
 @php
     $footer = \App\Models\MenuItem::where('menu', 'footer')->where('locale', app()->getLocale())->where('is_visible', true)->orderBy('sort')->get();
     $main = \App\Models\MenuItem::where('menu', 'header')->where('locale', app()->getLocale())->where('is_visible', true)->where('is_button', false)->orderBy('sort')->get();
+    $techs = \App\Models\Technology::where('is_published', true)->orderBy('sort')->get()->filter(fn ($t) => $t->availableIn(app()->getLocale(), ['slug', 'title']));
     $phones = setting('company.phones', []);
     $emails = setting('company.emails', []);
 @endphp
@@ -17,8 +18,11 @@
                 @endif
             </div>
             <div>
-                <h2>{{ __('Site') }}</h2>
-                <ul>@foreach ($main as $i)<li><a href="{{ safe_url($i->url) }}">{{ $i->label }}</a></li>@endforeach</ul>
+                <h2>{{ __('Tehnologii') }}</h2>
+                <ul>
+                    @foreach ($techs as $t)<li><a href="{{ $t->url() }}">{{ $t->tr('nav') ?: $t->tr('title') }}</a></li>@endforeach
+                    @foreach ($main as $i)@if (! $techs->contains(fn ($t) => $t->url() === $i->url))<li><a href="{{ safe_url($i->url) }}">{{ $i->label }}</a></li>@endif @endforeach
+                </ul>
             </div>
             <div>
                 <h2>{{ __('Informații') }}</h2>

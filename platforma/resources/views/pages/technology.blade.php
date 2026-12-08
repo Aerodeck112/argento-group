@@ -3,13 +3,19 @@
     use App\Support\Claims;
     $quote = page_url('solicita-oferta');
     $q = fn ($entry) => $quote.'?proces='.$tech->process.'&intrare='.$entry.'#formular';
-    $photoParts = media_named('piese-perforate.jpg');
-    $photoTool = media_named('stanta-progresiva.jpg');
-    $photoCoil = media_named('rulou-tabla.jpg');
-    // Rândurile tabelului de capabilități: valoarea apare doar dacă afirmația este aprobată (sau în previzualizarea de staging).
-    $capRows = array_filter([
-        ['label' => __('Forța preselor'), 'c' => Claims::show($tech->key === 'stantare-progresiva' ? 'stantare.prese' : '')],
-    ], fn ($r) => $r['c']);
+    // Fotografiile fiecărei tehnologii (doar imagini reale din biblioteca media; lipsa unei imagini ascunde cadrul).
+    $photos = [
+        'stantare-progresiva' => ['stanta-progresiva.jpg', 'piese-perforate.jpg', 'rulou-tabla.jpg'],
+        'proiectare-stante' => ['stanta-proiect-3d.jpg', 'stanta-progresiva.jpg', null],
+        'productie-piese' => ['hala-prese.jpg', 'piese-perforate.jpg', 'rulou-tabla.jpg'],
+        'zincare-electrolitica' => ['linia-zincare-bai.jpg', 'centrifuge-top-coating.jpg', 'laborator-chimic.jpg'],
+    ][$tech->key] ?? [null, null, null];
+    [$photoTool, $photoParts, $photoCoil] = array_map(fn ($f) => $f ? media_named($f) : null, $photos);
+    // Rândurile tabelului de limite: valoarea apare doar dacă afirmația din registru este aprobată (sau în previzualizarea de staging).
+    $capRows = array_filter(array_map(fn ($r) => ['label' => $r[0], 'c' => Claims::show($r[1])], [
+        'stantare-progresiva' => [[__('Forța preselor'), 'stantare.prese']],
+        'zincare-electrolitica' => [[__('Gabarit maxim pe dispozitiv'), 'zincare.gabarit'], [__('Încărcare maximă în tambur'), 'zincare.tambur']],
+    ][$tech->key] ?? []), fn ($r) => $r['c']);
     $pivotClaims = $companies->mapWithKeys(fn ($c) => [$c->id => $c->pivot->claim_id ? Claims::show(\App\Models\Claim::find($c->pivot->claim_id)?->key ?? '') : null]);
     $executants = $companies->filter(fn ($c) => $pivotClaims[$c->id] ?? null);
     $a = $answers;
@@ -62,7 +68,7 @@
         <div class="wrap">
             <h2><span class="qnum">2</span> {{ $a['applications']['h'] }}</h2>
             <div class="prose"><p>{{ $a['applications']['body'] ?? '' }}</p></div>
-            @php $sectors = $tech->trData('sectors') ?? []; $sectorClaim = Claims::show('stantare.sectoare-vizate'); @endphp
+            @php $sectors = $tech->trData('sectors') ?? []; $sectorClaim = $sectors ? Claims::show('stantare.sectoare-vizate') : null; @endphp
             @if ($sectors && $sectorClaim)
                 <h3 class="h-sm">{{ __('Sectoare vizate') }} @if ($sectorClaim['pending'])<span class="badge badge--warn">{{ __('de validat') }}</span>@endif</h3>
                 <ul class="tags">@foreach ($sectors as $s)<li>{{ $s }}</li>@endforeach</ul>

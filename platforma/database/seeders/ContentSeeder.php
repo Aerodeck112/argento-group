@@ -78,9 +78,11 @@ class ContentSeeder extends Seeder
     {
         $s = [
             'company.name' => 'ARGENTO GROUP',
-            'company.legal_name' => null, // operatorul de date: de confirmat (vezi registrul de afirmații)
-            'company.cui' => null,
-            'company.reg_com' => null,
+            // Operatorul de date (decizia beneficiarului, 08.12.2026); date din registrul public ANAF, interogat pe 08.12.2026.
+            'company.legal_name' => 'GRUP SIMEX SRL',
+            'company.cui' => 'RO14953210',
+            'company.reg_com' => 'J26/846/2002',
+            'company.legal_address' => 'Str. Mureșului nr. 1/A, sat Nazna, com. Sâncraiu de Mureș, jud. Mureș, 547526',
             'company.tagline' => 'Componente metalice: proiectare ștanțe, ștanțare progresivă, prelucrări și zincare electrolitică',
             'company.street' => 'Str. Barajului nr. 3',
             'company.city' => 'Târgu Mureș',
@@ -162,10 +164,14 @@ class ContentSeeder extends Seeder
             ['quote_short', ['heading' => $k['form_h'], 'intro' => $k['form_intro']]],
         ], 100);
 
+        $legal = (require database_path('content/legal.php'))[$loc] ?? null;
         foreach (['privacy' => ['politica-de-confidentialitate', 200], 'cookies' => ['politica-cookies', 210]] as $part => [$key, $sort]) {
             $l = $c[$part];
+            if (! isset($legal[$part])) {
+                continue; // fără traducere: pagina lipsește în limba respectivă, nu se afișează alt text în locul ei
+            }
             $this->page($loc, $key, $l['slug'], 'legal', $l['title'], null, null, $l['title'].' | ARGENTO GROUP', $l['meta_description'], [
-                ['text', ['heading' => '', 'body' => $l['body']]],
+                ['text', ['heading' => '', 'body' => $legal[$part]]],
             ], $sort);
         }
     }
@@ -183,6 +189,9 @@ class ContentSeeder extends Seeder
         }
         MenuItem::create(['locale' => $loc, 'menu' => 'header', 'label' => $c['menu']['quote'], 'url' => $this->pageUrl('solicita-oferta', $loc), 'sort' => 99, 'is_button' => true]);
         foreach ([['quote', 'solicita-oferta'], ['privacy', 'politica-de-confidentialitate'], ['cookies', 'politica-cookies']] as $i => [$label, $key]) {
+            if (! Page::where('translation_key', $key)->where('locale', $loc)->exists()) {
+                continue; // pagina nu există în această limbă: fără link spre altă limbă
+            }
             MenuItem::create(['locale' => $loc, 'menu' => 'footer', 'label' => $c['menu'][$label], 'url' => $this->pageUrl($key, $loc), 'sort' => $i]);
         }
     }
@@ -214,6 +223,29 @@ class ContentSeeder extends Seeder
             }
             foreach (['en', 'hu'] as $loc) {
                 $r[] = ['/'.$loc.'/stantare-argento-group', $stamping->url($loc)];
+            }
+        }
+        // Paginile tehnologice ale site-ului vechi (captura din 08.12.2026) duc la noile pagini, în limba lor.
+        $old = [
+            'proiectare_stante' => ['stante-proiectare-productie', 'matrite-personalizate'],
+            'productie_piese' => ['productie-piese-metalice-cnc', 'produse-stantate', 'ambutisare-metal'],
+            'zincare_electrolitica' => ['zincare-electrolitica'],
+            'prelucrari_cnc' => ['prelucrari-mecanice-prin-aschiere'],
+            'electroeroziune' => ['prelucrari-metal-prin-eroziune-electrica'],
+        ];
+        foreach ($old as $process => $paths) {
+            $t = Technology::byProcess($process);
+            if (! $t || ! $t->is_published) {
+                continue;
+            }
+            foreach ($paths as $path) {
+                foreach (['ro', 'en', 'hu'] as $loc) {
+                    $from = ($loc === 'ro' ? '' : '/'.$loc).'/'.$path;
+                    $to = $t->url($loc);
+                    if ($to && $from !== $to && ! collect($r)->contains(fn ($x) => $x[0] === $from)) {
+                        $r[] = [$from, $to];
+                    }
+                }
             }
         }
         foreach ($r as [$from, $to]) {

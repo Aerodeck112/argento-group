@@ -42,6 +42,8 @@ class PlatformTest extends TestCase
         $this->get('/contactus')->assertRedirect('/contact');
         $this->get('/en/contactus')->assertRedirect('/en/contact');
         $this->get('/nu-exista-pagina')->assertNotFound();
+        $this->get('/tehnologii/zincare-electrolitica')->assertOk();
+        \App\Models\Technology::byProcess('zincare_electrolitica')->update(['is_published' => false]);
         $this->get('/tehnologii/zincare-electrolitica')->assertNotFound(); // tehnologie nepublicată
         $this->assertStringContainsString('/de/technologien/folgeverbundstanzen', $this->get('/sitemap.xml')->getContent());
     }

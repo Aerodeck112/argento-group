@@ -9,7 +9,7 @@
 const CONFIG = (() => {
   try { return JSON.parse(document.getElementById('arg-config')?.textContent || '{}'); } catch (_) { return {}; }
 })();
-const COOKIE = 'elg_consent';
+const COOKIE = 'arg_consent';
 const ALLOWED_PARAMS = ['form_type', 'link_label', 'step', 'file_count', 'source'];
 let loaded = false;
 
@@ -17,7 +17,7 @@ window.dataLayer = window.dataLayer || [];
 function gtag() { window.dataLayer.push(arguments); }
 
 function readConsent() {
-  const m = document.cookie.match(/(?:^|; )elg_consent=([^;]+)/);
+  const m = document.cookie.match(/(?:^|; )arg_consent=([^;]+)/);
   if (!m) return null;
   try {
     const v = JSON.parse(decodeURIComponent(m[1]));

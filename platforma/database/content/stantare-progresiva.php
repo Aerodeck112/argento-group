@@ -28,11 +28,11 @@ return [
             'applications' => [
                 'h' => 'Pentru ce aplicații',
                 'body' => 'Piese de fixare și montaj, componente pentru structuri și echipamente, repere pentru ansambluri sudate sau asamblate ulterior.',
-                'note' => 'Sectoarele de mai jos sunt sectoarele vizate. Experiența demonstrată, cu proiecte și clienți, apare separat, în pagina Proiecte, doar cu acordul clienților.',
+                'note' => 'Sectoarele de mai jos sunt sectoarele vizate. Proiectele și clienții se prezintă doar cu acordul acestora.',
             ],
             'limits' => [
                 'h' => 'În ce limite',
-                'body' => 'Limitele (forța presei, grosimea și lățimea benzii, gabaritul piesei, toleranțele realizabile) se publică aici doar după confirmarea lor de către tehnolog. Până atunci, fiecare cerere primește un răspuns tehnic individual.',
+                'body' => 'Forța preselor confirmată apare în tabelul de mai jos. Grosimea și lățimea benzii, gabaritul piesei și toleranțele realizabile depind de reper, așa că fiecare cerere primește un răspuns tehnic individual.',
                 'pending' => 'Valorile tehnice sunt în curs de validare.',
             ],
             'verification' => [
@@ -89,11 +89,11 @@ return [
             'applications' => [
                 'h' => 'For which applications',
                 'body' => 'Fastening and mounting parts, components for structures and equipment, parts for welded or assembled sub-assemblies.',
-                'note' => 'The sectors below are the sectors we target. Demonstrated experience, with projects and customers, is shown separately on the Projects page and only with customer consent.',
+                'note' => 'The sectors below are the sectors we target. Projects and customers are presented only with their consent.',
             ],
             'limits' => [
                 'h' => 'Within which limits',
-                'body' => 'Limits (press force, strip thickness and width, part envelope, achievable tolerances) are published here only once confirmed by the process engineer. Until then, every request receives an individual technical answer.',
+                'body' => 'The confirmed press force is shown in the table below. Strip thickness and width, part envelope and achievable tolerances depend on the part, so every request receives an individual technical answer.',
                 'pending' => 'Technical values are being validated.',
             ],
             'verification' => [
@@ -148,11 +148,11 @@ return [
             'applications' => [
                 'h' => 'Für welche Anwendungen',
                 'body' => 'Befestigungs- und Montageteile, Komponenten für Konstruktionen und Anlagen, Teile für geschweißte oder montierte Baugruppen.',
-                'note' => 'Die folgenden Branchen sind unsere Zielbranchen. Nachgewiesene Erfahrung mit Projekten und Kunden zeigen wir getrennt auf der Seite Projekte, nur mit Zustimmung der Kunden.',
+                'note' => 'Die folgenden Branchen sind unsere Zielbranchen. Projekte und Kunden nennen wir nur mit deren Zustimmung.',
             ],
             'limits' => [
                 'h' => 'In welchen Grenzen',
-                'body' => 'Grenzwerte (Presskraft, Banddicke und -breite, Teileabmessungen, erreichbare Toleranzen) veröffentlichen wir hier erst nach Bestätigung durch den Verfahrenstechniker. Bis dahin erhält jede Anfrage eine individuelle technische Antwort.',
+                'body' => 'Die bestätigte Presskraft finden Sie in der Tabelle unten. Banddicke und -breite, Teileabmessungen und erreichbare Toleranzen hängen vom Teil ab; deshalb erhält jede Anfrage eine individuelle technische Antwort.',
                 'pending' => 'Die technischen Werte werden derzeit validiert.',
             ],
             'verification' => [
@@ -207,11 +207,11 @@ return [
             'applications' => [
                 'h' => 'Milyen alkalmazásokhoz',
                 'body' => 'Rögzítő- és szerelési elemek, szerkezetek és berendezések alkatrészei, hegesztett vagy szerelt részegységek elemei.',
-                'note' => 'Az alábbi ágazatok a célágazataink. A bizonyított tapasztalatot, projektekkel és ügyfelekkel, külön mutatjuk be a Projektek oldalon, kizárólag az ügyfelek hozzájárulásával.',
+                'note' => 'Az alábbi ágazatok a célágazataink. Projekteket és ügyfeleket csak az ő hozzájárulásukkal mutatunk be.',
             ],
             'limits' => [
                 'h' => 'Milyen határok között',
-                'body' => 'A határértékeket (préserő, szalagvastagság és -szélesség, alkatrészméret, elérhető tűrések) csak a technológus jóváhagyása után tesszük közzé itt. Addig minden megkeresés egyedi műszaki választ kap.',
+                'body' => 'A megerősített préserő az alábbi táblázatban látható. A szalagvastagság és -szélesség, az alkatrészméret és az elérhető tűrések az alkatrésztől függenek, ezért minden megkeresés egyedi műszaki választ kap.',
                 'pending' => 'A műszaki értékek validálása folyamatban van.',
             ],
             'verification' => [
@@ -266,11 +266,11 @@ return [
             'applications' => [
                 'h' => 'За какви приложения',
                 'body' => 'Детайли за закрепване и монтаж, компоненти за конструкции и оборудване, детайли за заварени или сглобени възли.',
-                'note' => 'Секторите по-долу са целевите ни сектори. Доказаният опит, с проекти и клиенти, е представен отделно на страницата Проекти и само със съгласието на клиентите.',
+                'note' => 'Секторите по-долу са целевите ни сектори. Проекти и клиенти представяме само с тяхното съгласие.',
             ],
             'limits' => [
                 'h' => 'В какви граници',
-                'body' => 'Границите (сила на пресата, дебелина и ширина на лентата, габарит на детайла, постижими допуски) се публикуват тук само след потвърждение от технолога. Дотогава всяко запитване получава индивидуален технически отговор.',
+                'body' => 'Потвърдената сила на пресите е показана в таблицата по-долу. Дебелината и ширината на лентата, габаритът на детайла и постижимите допуски зависят от детайла, затова всяко запитване получава индивидуален технически отговор.',
                 'pending' => 'Техническите стойности са в процес на валидиране.',
             ],
             'verification' => [
@@ -325,11 +325,11 @@ return [
             'applications' => [
                 'h' => 'Per quali applicazioni',
                 'body' => 'Elementi di fissaggio e montaggio, componenti per strutture e impianti, pezzi per sottogruppi saldati o assemblati.',
-                'note' => 'I settori qui sotto sono i settori a cui ci rivolgiamo. L’esperienza dimostrata, con progetti e clienti, è presentata separatamente nella pagina Progetti e solo con il consenso dei clienti.',
+                'note' => 'I settori qui sotto sono i settori a cui ci rivolgiamo. Progetti e clienti vengono presentati solo con il loro consenso.',
             ],
             'limits' => [
                 'h' => 'Entro quali limiti',
-                'body' => 'I limiti (forza della pressa, spessore e larghezza del nastro, ingombro del pezzo, tolleranze ottenibili) vengono pubblicati qui solo dopo la conferma del tecnologo. Fino ad allora ogni richiesta riceve una risposta tecnica individuale.',
+                'body' => 'La forza delle presse confermata è riportata nella tabella qui sotto. Spessore e larghezza del nastro, ingombro del pezzo e tolleranze ottenibili dipendono dal pezzo: per questo ogni richiesta riceve una risposta tecnica individuale.',
                 'pending' => 'I valori tecnici sono in fase di validazione.',
             ],
             'verification' => [
@@ -384,11 +384,11 @@ return [
             'applications' => [
                 'h' => 'Pour quelles applications',
                 'body' => 'Pièces de fixation et de montage, composants pour structures et équipements, pièces pour sous-ensembles soudés ou assemblés.',
-                'note' => 'Les secteurs ci-dessous sont nos secteurs cibles. L’expérience démontrée, avec projets et clients, est présentée séparément sur la page Projets, uniquement avec l’accord des clients.',
+                'note' => 'Les secteurs ci-dessous sont nos secteurs cibles. Les projets et les clients ne sont présentés qu’avec leur accord.',
             ],
             'limits' => [
                 'h' => 'Dans quelles limites',
-                'body' => 'Les limites (force de presse, épaisseur et largeur de bande, encombrement de la pièce, tolérances réalisables) ne sont publiées ici qu’après confirmation par le technologue. D’ici là, chaque demande reçoit une réponse technique individuelle.',
+                'body' => 'La force de presse confirmée figure dans le tableau ci-dessous. L’épaisseur et la largeur de bande, l’encombrement de la pièce et les tolérances réalisables dépendent de la pièce : chaque demande reçoit donc une réponse technique individuelle.',
                 'pending' => 'Les valeurs techniques sont en cours de validation.',
             ],
             'verification' => [

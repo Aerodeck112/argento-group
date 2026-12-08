@@ -25,7 +25,7 @@ if (is_file($ROOT.'/install.lock')) {
     exit;
 }
 
-session_name('elg_install');
+session_name('argento_install');
 session_set_cookie_params(['httponly' => true, 'samesite' => 'Strict', 'secure' => is_https()]);
 session_start();
 if (empty($_SESSION['csrf'])) {
@@ -35,7 +35,7 @@ if (empty($_SESSION['csrf'])) {
 
 $keyFile = $ROOT.'/storage/app/private/install-key.txt';
 if (! is_file($keyFile) && is_writable(dirname($keyFile))) {
-    file_put_contents($keyFile, 'ELG-'.strtoupper(bin2hex(random_bytes(10)))."\n");
+    file_put_contents($keyFile, 'ARG-'.strtoupper(bin2hex(random_bytes(10)))."\n");
     @chmod($keyFile, 0600);
 }
 $installKey = is_file($keyFile) ? trim((string) file_get_contents($keyFile)) : '';
@@ -72,16 +72,16 @@ function bytes(string $v): int
 function page(string $title, string $body): void
 {
     echo '<!DOCTYPE html><html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>'.e($title).' – Instalare ARGENTO GROUP</title><style>
-    body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#20262b;color:#20262b}
-    main{max-width:760px;margin:2rem auto;background:#fff;padding:2rem 2.25rem;border-top:4px solid #14ad95}
-    h1{font-size:1.6rem;margin:0 0 1rem;color:#28387b}h2{font-size:1.1rem;margin:1.75rem 0 .5rem}
-    table{width:100%;border-collapse:collapse;font-size:.92rem}td,th{padding:.45rem .5rem;border-bottom:1px solid #eef0f1;text-align:left;vertical-align:top}
+    body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0F1011;color:#0F1011}
+    main{max-width:760px;margin:2rem auto;background:#fff;padding:2rem 2.25rem;border-top:4px solid #FFC40E}
+    h1{font-size:1.6rem;margin:0 0 1rem;color:#0F1011}h2{font-size:1.1rem;margin:1.75rem 0 .5rem}
+    table{width:100%;border-collapse:collapse;font-size:.92rem}td,th{padding:.45rem .5rem;border-bottom:1px solid #E9ECEF;text-align:left;vertical-align:top}
     .ok{color:#0b7a69;font-weight:600}.bad{color:#b3261e;font-weight:600}.warn{color:#8a5a00;font-weight:600}
     label{display:block;font-weight:600;font-size:.9rem;margin:.9rem 0 .25rem}input{width:100%;box-sizing:border-box;padding:.6rem .7rem;border:1.5px solid #b9c1c7;font:inherit}
-    input:focus{outline:3px solid #14ad95;outline-offset:1px}.hint{font-size:.82rem;color:#5c666e;margin:.25rem 0 0}
-    button{margin-top:1.5rem;background:#14ad95;color:#20262b;border:0;padding:.8rem 1.4rem;font:inherit;font-weight:700;cursor:pointer}
-    .err{background:#fbeeed;border-left:4px solid #b3261e;padding:.8rem 1rem;margin:0 0 1rem}.note{background:#eef0f1;padding:.8rem 1rem;margin:1rem 0;font-size:.9rem}
-    .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}@media(max-width:640px){.grid{grid-template-columns:1fr}}code{background:#eef0f1;padding:0 .25rem}
+    input:focus{outline:3px solid #0F1011;outline-offset:1px}.hint{font-size:.82rem;color:#5c666e;margin:.25rem 0 0}
+    button{margin-top:1.5rem;background:#FFC40E;color:#0F1011;border:0;padding:.8rem 1.4rem;font:inherit;font-weight:700;cursor:pointer}
+    .err{background:#fbeeed;border-left:4px solid #b3261e;padding:.8rem 1rem;margin:0 0 1rem}.note{background:#E9ECEF;padding:.8rem 1rem;margin:1rem 0;font-size:.9rem}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}@media(max-width:640px){.grid{grid-template-columns:1fr}}code{background:#E9ECEF;padding:0 .25rem}
     </style></head><body><main><h1>'.e($title).'</h1>'.$body.'</main></body></html>';
 }
 
@@ -312,7 +312,7 @@ if ($blocking) {
     <h2>5. Administrator</h2><div class="grid"><div><label for="admin_name">Nume</label><input id="admin_name" name="admin_name" value="'.$v('admin_name').'" required></div><div><label for="admin_email">Email</label><input id="admin_email" name="admin_email" type="email" value="'.$v('admin_email').'" required></div>
     <div><label for="admin_pass">Parolă</label><input id="admin_pass" name="admin_pass" type="password" minlength="12" required></div><div><label for="admin_pass2">Confirmare parolă</label><input id="admin_pass2" name="admin_pass2" type="password" minlength="12" required></div></div>
     <p class="hint">Minimum 12 caractere, cu litere mari, mici și cifre. La prima autentificare se configurează obligatoriu 2FA.</p>
-    <label for="notify">Email pentru notificări cereri noi <span class="hint">(opțional)</span></label><input id="notify" name="notify" type="email" value="'.$v('notify', 'vanzari@argento-group.com').'">
+    <label for="notify">Email pentru notificări cereri noi <span class="hint">(opțional)</span></label><input id="notify" name="notify" type="email" value="'.$v('notify', 'contact@argentometal.ro').'">
     <button type="submit">Instalează</button></form>';
 }
 page('Instalare ARGENTO GROUP', $body);

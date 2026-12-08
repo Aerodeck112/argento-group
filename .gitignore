@@ -1,0 +1,5 @@
+# Artefacte de release (se construiesc local, nu intră în git)
+/build/
+/dist/
+# Chei de semnare: cheia privată nu intră niciodată în repo
+*.secret

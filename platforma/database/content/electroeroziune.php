@@ -65,10 +65,10 @@ return [
 
     'en' => [
         'slug' => 'edm-machining',
-        'nav' => 'EDM machining',
+        'nav' => 'Wire and sinker EDM',
         'title' => 'Wire EDM and sinker EDM',
         'lead' => 'Machining by controlled electrical discharges, with no mechanical contact between tool and workpiece: for hard materials, complex contours and components for stamping dies and forming tools. The work is carried out at Grup Simex.',
-        'meta_title' => 'Wire EDM and sinker EDM machining | ARGENTO GROUP',
+        'meta_title' => 'Wire EDM and sinker EDM | ARGENTO GROUP',
         'meta_description' => 'Wire EDM and sinker EDM at Grup Simex: which parts suit the process, what decides feasibility and what to send for a quotation. Send your drawing for review.',
         'answers' => [
             'parts' => [
@@ -92,13 +92,13 @@ return [
                     'Review of the drawing and requirements (material, heat treatment, critical dimensions and surfaces).',
                     'Process proposal: wire EDM, sinker EDM or a combination with turning and milling.',
                     'Quotation with the proposed operations and, where applicable, the electrode cost shown separately.',
-                    'First part, measured on the agreed critical dimensions and approved by the customer.',
+                    'First-off part, measured on the agreed critical dimensions and approved by the customer.',
                     'Production of the order, inspected according to the agreed control plan.',
                 ],
             ],
             'intake' => [
                 'h' => 'How your part enters review',
-                'body' => 'Send the drawing and a few basic data. If you do not know the right process yet, choose “I need a recommendation”: an engineer reviews the request and comes back with questions or a proposal.',
+                'body' => 'Send the drawing and a few basic details. If you do not know the right process yet, choose “I need a recommendation”: an engineer reviews the request and comes back with questions or a proposal.',
                 'files' => 'Accepted files: PDF (dimensioned drawing), STEP/STP (3D model), DXF/DWG (outline). A confidential drawing can be sent later, after a non-disclosure agreement is signed.',
                 'checklist' => ['Material and condition (for example hardened)', 'Quantity and batch size', 'Critical dimensions and tolerances', 'Surface requirement', 'Required delivery date'],
             ],
@@ -199,7 +199,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Какви детайли можем да произвеждаме',
-                'body' => "Електроерозията отнема материал чрез контролирани електрически разряди между електрод и детайла, без пряк механичен контакт. Затова се използва за твърди материали, като закалена стомана или твърда сплав, и за геометрии, които трудно се получават чрез струговане или фрезоване.\n\nЕлектроерозията с тел изрязва контур по цялата височина на детайла: матрици, поансони, изхвъргачи, профили и вътрешни изрязвания. Обемната електроерозия възпроизвежда формата на електрода в детайла: кухини, джобове, остри вътрешни ъгли, ребра и фини елементи на труднодостъпни места.\n\nGrup Simex извършва също струговане и фрезоване, така че детайлът може да бъде обработен конвенционално, а електроерозия се прилага само там, където геометрията или материалът го изискват.",
+                'body' => "Електроерозията отнема материал чрез контролирани електрически разряди между електрода и детайла, без пряк механичен контакт. Затова се използва за твърди материали, като закалена стомана или твърда сплав, и за геометрии, които трудно се получават чрез струговане или фрезоване.\n\nЕлектроерозията с тел изрязва контур по цялата височина на детайла: матрици, поансони, изхвъргачи, профили и вътрешни изрязвания. Обемната електроерозия възпроизвежда формата на електрода в детайла: кухини, джобове, остри вътрешни ъгли, ребра и фини елементи на труднодостъпни места.\n\nGrup Simex извършва също струговане и фрезоване, така че детайлът може да бъде обработен конвенционално, а електроерозията се прилага само там, където геометрията или материалът го изискват.",
             ],
             'applications' => [
                 'h' => 'За какви приложения',
@@ -217,14 +217,14 @@ return [
                 'steps' => [
                     'Анализ на чертежа и изискванията (материал, термична обработка, критични размери и повърхности).',
                     'Технологично предложение: електроерозия с тел, обемна електроерозия или комбинация със струговане и фрезоване.',
-                    'Оферта с предложените операции и, когато е приложимо, цената на електродите посочена отделно.',
+                    'Оферта с предложените операции и, когато е приложимо, с отделно посочена цена на електродите.',
                     'Първи детайл, измерен по договорените критични размери и одобрен от клиента.',
                     'Изпълнение на поръчката с контрол по договорения план.',
                 ],
             ],
             'intake' => [
-                'h' => 'Как детайлът влиза в анализ',
-                'body' => 'Изпратете чертежа и няколко основни данни. Ако все още не знаете подходящия процес, изберете „Нуждая се от препоръка“: инженер преглежда запитването и се връща с въпроси или предложение.',
+                'h' => 'Как детайлът постъпва за анализ',
+                'body' => 'Изпратете чертежа и няколко основни данни. Ако все още не знаете подходящия процес, изберете „Нуждая се от препоръка“: инженер анализира запитването и се свързва с Вас с въпроси или с предложение.',
                 'files' => 'Приемани файлове: PDF (оразмерен чертеж), STEP/STP (3D модел), DXF/DWG (контур). Поверителен чертеж може да бъде изпратен по-късно, след подписване на споразумение за поверителност.',
                 'checklist' => ['Материал и състояние (например закален)', 'Количество и размер на партидата', 'Критични размери и допуски', 'Изисквания към повърхността', 'Желан срок'],
             ],

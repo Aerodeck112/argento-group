@@ -141,7 +141,7 @@ This policy explains what personal data we process when you use the ARGENTO GROU
 
 ## Who the controller is
 
-The data controller is {{company}}, with its registered office at {{legal_address}}, Romania. ARGENTO GROUP is the brand under which GRUP SIMEX SRL, together with FEPO and ELGAROM, presents the group's services.
+The data controller is {{company}}, with its registered office at {{legal_address}}, Romania. ARGENTO GROUP is the brand under which GRUP SIMEX SRL, together with FEPO and ELGAROM, presents the group’s services.
 
 For any question about personal data, you can write to us at {{dpo}}. For commercial enquiries, please use {{email}}.
 
@@ -184,7 +184,7 @@ We do not sell personal data.
 
 ## Transfers outside the European Economic Area
 
-Google and Anthropic may process data in the United States. Transfers are based on the EU–US Data Privacy Framework, where the provider is certified, or on the standard contractual clauses approved by the European Commission. Without your consent to cookies and without use of the assistant, no data leaves the European Economic Area through this website.
+Google and Anthropic may process data in the United States. Transfers are based on the EU–US Data Privacy Framework, where the provider is certified, or on the standard contractual clauses approved by the European Commission. If you do not consent to cookies and do not use the assistant, no data leaves the European Economic Area through this website.
 
 ## How long we keep data
 
@@ -198,7 +198,7 @@ Google and Anthropic may process data in the United States. Transfers are based 
 
 ## Your rights
 
-You have the right of access, rectification, erasure, restriction of processing, data portability and the right to object to processing based on legitimate interest. You can withdraw your consent at any time, without affecting the processing carried out before the withdrawal.
+You have the right of access, rectification, erasure, restriction of processing and data portability, and the right to object to processing based on legitimate interests. You can withdraw your consent at any time, without affecting the processing carried out before the withdrawal.
 
 Write to us at {{dpo}}. We reply within one month at the latest. To protect your data, we may ask you to confirm that the request comes from you.
 
@@ -227,7 +227,7 @@ The website cannot work without them, which is why they do not require consent.
 | XSRF-TOKEN | Protection of forms against forged requests | 2 hours |
 | arg_consent | Your choice regarding cookies | 180 days |
 
-The website also uses the browser's temporary storage (sessionStorage) to keep the draft of the request form while the tab is open. It is cleared when the tab is closed and is not sent to the server.
+The website also uses the browser’s temporary storage (sessionStorage) to keep the draft of the request form while the tab is open. It is cleared when the tab is closed and is not sent to the server.
 
 ## Statistics cookies (optional)
 

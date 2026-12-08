@@ -71,17 +71,17 @@ return [
         'slug' => 'metal-parts-production',
         'nav' => 'Series metal parts',
         'title' => 'Series production of metal parts, from drawing or sample',
-        'lead' => 'Stamped, bent, drawn and machined parts delivered as finished components. We start from your technical drawing or from a physical part, and a trial batch is produced before series production.',
+        'lead' => 'Stamped, bent, deep-drawn and machined parts delivered as finished components. We start from your technical drawing or from a physical part, and a trial batch is produced before series production.',
         'meta_title' => 'Series metal parts production | ARGENTO GROUP',
-        'meta_description' => 'Stamped, bent, drawn and machined metal parts in series, from a drawing or a physical sample. Trial batch before series production. Send us your drawing.',
+        'meta_description' => 'Stamped, bent, deep-drawn and machined metal parts in series, from a drawing or a physical sample. Trial batch before series production. Send us your drawing.',
         'answers' => [
             'parts' => [
                 'h' => 'Which parts we can make',
-                'body' => "Metal parts in series, delivered as finished components: parts stamped and bent from sheet metal, drawn parts (with a cavity, obtained by cold forming of thin sheet) and machined parts. The starting point can be a technical drawing or a physical part: if no drawing exists, the technical drawings and the 3D model are prepared from the part.\n\nWithin the group, series production is carried out by Grup Simex. Stamping and cold-forming dies are designed and built by FEPO; these are press tools, not injection or casting moulds. Electrolytic zinc plating, where the finish requires it, is carried out by ELGAROM.",
+                'body' => "Metal parts in series, delivered as finished components: parts stamped and bent from sheet metal, deep-drawn parts (hollow parts obtained by cold forming of thin sheet) and machined parts. The starting point can be a technical drawing or a physical part: if no drawing exists, the technical drawings and the 3D model are prepared from the part.\n\nWithin the group, series production is carried out by Grup Simex. Stamping and cold-forming dies are designed and built by FEPO; these are press tools, not injection or casting moulds. Electrolytic zinc plating, where the finish requires it, is carried out by ELGAROM.",
             ],
             'applications' => [
                 'h' => 'For which applications',
-                'body' => 'Types of parts presented by the group: fixing elements for photovoltaic panels (fixed and adjustable roof-tile hooks, fixings for flat roofs and for sheet-metal roofs), support shoes for light and heavy loads, corner brackets and connectors for timber joints, drawn parts and machined parts for assemblies.',
+                'body' => 'Types of parts presented by the group: mounting components for photovoltaic panels (fixed and adjustable roof hooks for tiled roofs, fixings for flat roofs and sheet-metal roofs), timber support brackets for light and heavy loads, corner brackets and connectors for timber joints, deep-drawn parts and machined parts for assemblies.',
                 'note' => 'These examples are types of parts, not customer references. Projects carried out for customers are shown separately, only with their consent.',
             ],
             'limits' => [
@@ -102,7 +102,7 @@ return [
             ],
             'intake' => [
                 'h' => 'How your part enters review',
-                'body' => 'Send the drawing, or describe the physical part you have, together with a few basic data. If you do not know the right process yet, choose “I need a recommendation”: an engineer reviews the request and comes back with questions or a proposal.',
+                'body' => 'Send the drawing, or describe the physical part you have, together with a few basic details. If you do not know the right process yet, choose “I need a recommendation”: an engineer reviews the request and comes back with questions or a proposal.',
                 'files' => 'Accepted files: PDF (dimensioned drawing), STEP/STP (3D model), DXF/DWG. A confidential drawing can be sent later, after a non-disclosure agreement is signed. If you have no drawing, a physical sample can be the starting point.',
                 'checklist' => ['Drawing or physical sample', 'Material and thickness', 'Annual volume and batch size', 'Critical tolerances', 'Finish (for example electrolytic zinc plating)', 'Required delivery date'],
             ],
@@ -199,11 +199,11 @@ return [
         'title' => 'Серийно производство на метални детайли по чертеж или мостра',
         'lead' => 'Щанцовани, огънати, дълбоко изтеглени и механично обработени детайли, доставяни като готови компоненти. Започваме от Вашия технически чертеж или от физически детайл, а преди серията се изработва пробна партида.',
         'meta_title' => 'Серийно производство на метални детайли | ARGENTO GROUP',
-        'meta_description' => 'Щанцовани, огънати, изтеглени и механично обработени метални детайли в серия, по чертеж или мостра. Пробна партида преди серията. Изпратете чертежа си.',
+        'meta_description' => 'Щанцовани, огънати, дълбоко изтеглени и механично обработени метални детайли в серия, по чертеж или мостра. Пробна партида преди серията. Изпратете чертежа си.',
         'answers' => [
             'parts' => [
                 'h' => 'Какви детайли можем да произвеждаме',
-                'body' => "Серийни метални детайли, доставяни като готови компоненти: щанцовани и огънати детайли от ламарина, дълбоко изтеглени детайли (с кухина, получени чрез студено деформиране на тънка ламарина) и механично обработени детайли. Отправна точка може да бъде технически чертеж или физически детайл: ако няма чертеж, техническите чертежи и 3D моделът се изготвят по детайла.\n\nВ рамките на групата серийното производство се извършва от Grup Simex. Щанците и матриците за студено деформиране се проектират и изработват от FEPO; това са инструменти за преса, а не шприцформи или леярски форми. Електролитното поцинковане, когато покритието го изисква, се извършва от ELGAROM.",
+                'body' => "Серийни метални детайли, доставяни като готови компоненти: щанцовани и огънати детайли от ламарина, дълбоко изтеглени детайли (с кухина, получени чрез студено деформиране на тънка ламарина) и механично обработени детайли. Отправна точка може да бъде технически чертеж или физически детайл: ако няма чертеж, техническите чертежи и 3D моделът се изготвят по детайла.\n\nВ рамките на групата серийното производство се извършва от Grup Simex. Щанците и матриците за студено деформиране се проектират и изработват от FEPO; това са инструменти за преса, а не шприцформи или леярски форми. Електролитното поцинковане, когато повърхностната обработка го изисква, се извършва от ELGAROM.",
             ],
             'applications' => [
                 'h' => 'За какви приложения',
@@ -212,7 +212,7 @@ return [
             ],
             'limits' => [
                 'h' => 'В какви граници',
-                'body' => 'Изпълнимостта зависи от геометрията на детайла (форма, радиуси, дълбочина на изтегляне, разположение на отворите), от материала и неговата дебелина, от годишния обем и размера на партидата, както и от изискваното покритие. При щанцованите детайли цената на инструмента се разпределя върху обема на серията, затова годишният обем е важен за офертата. Граничните стойности (габарит, дебелини, допуски) се публикуват тук само след потвърждение от технолога. Дотогава всяко запитване получава индивидуален технически отговор.',
+                'body' => 'Изпълнимостта зависи от геометрията на детайла (форма, радиуси, дълбочина на изтегляне, разположение на отворите), от материала и неговата дебелина, от годишния обем и размера на партидата, както и от изискваната повърхностна обработка. При щанцованите детайли цената на инструмента се разпределя върху обема на серията, затова годишният обем е важен за офертата. Граничните стойности (габарит, дебелини, допуски) се публикуват тук само след потвърждение от технолога. Дотогава всяко запитване получава индивидуален технически отговор.',
                 'pending' => 'Техническите стойности са в процес на валидиране.',
             ],
             'verification' => [
@@ -221,16 +221,16 @@ return [
                 'steps' => [
                     'Технически чертеж: ако започваме от физически детайл, изготвяме техническите чертежи и 3D модела; ако вече разполагате с чертежи, преминаваме директно към офертата.',
                     'Оферта въз основа на анализ на нетното и брутното тегло на готовия детайл.',
-                    'Техническо задание: детайлите и техническите спецификации се определят и одобряват съвместно с Вас.',
+                    'Техническо задание: подробностите и техническите спецификации се определят и одобряват съвместно с Вас.',
                     'Пробна партида, въз основа на която се уточняват последните подробности според Вашите изисквания.',
                     'Серийно производство съгласно договорените спецификации.',
                 ],
             ],
             'intake' => [
-                'h' => 'Как детайлът влиза в анализ',
-                'body' => 'Изпратете чертежа или опишете физическия детайл, с който разполагате, заедно с няколко основни данни. Ако все още не знаете подходящия процес, изберете „Нуждая се от препоръка“: инженер преглежда запитването и се връща с въпроси или предложение.',
+                'h' => 'Как детайлът постъпва за анализ',
+                'body' => 'Изпратете чертежа или опишете физическия детайл, с който разполагате, заедно с няколко основни данни. Ако все още не знаете подходящия процес, изберете „Нуждая се от препоръка“: инженер анализира запитването и се свързва с Вас с въпроси или с предложение.',
                 'files' => 'Приемани файлове: PDF (оразмерен чертеж), STEP/STP (3D модел), DXF/DWG. Поверителен чертеж може да бъде изпратен по-късно, след подписване на споразумение за поверителност. Ако нямате чертеж, отправна точка може да бъде физическа мостра.',
-                'checklist' => ['Чертеж или физическа мостра', 'Материал и дебелина', 'Годишен обем и размер на партидата', 'Критични допуски', 'Покритие (например електролитно поцинковане)', 'Желан срок'],
+                'checklist' => ['Чертеж или физическа мостра', 'Материал и дебелина', 'Годишен обем и размер на партидата', 'Критични допуски', 'Повърхностна обработка (например електролитно поцинковане)', 'Желан срок'],
             ],
         ],
     ],

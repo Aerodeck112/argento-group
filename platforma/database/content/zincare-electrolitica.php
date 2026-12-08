@@ -82,7 +82,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Which parts can be plated, and how',
-                'body' => "Electrolytic zinc plating deposits a thin, even zinc layer on steel parts in a weak-acid bath by means of electric current. The layer protects the steel cathodically: the zinc corrodes before the base metal. The process differs from hot-dip galvanizing, in which parts are immersed in molten zinc.\n\nRack plating is used for larger parts and for parts with complex geometry or visible surfaces: each part passes through the baths individually and does not knock against others. Barrel plating treats small series parts in bulk (fasteners, stamped parts, clips) in rotating barrels: the rotation exposes every face and the cost per piece is lower. Parts that tangle or nest, thin flat parts that stick together face to face and parts with impact-sensitive surfaces usually go on racks.\n\nAfter plating, the parts are passivated: a chemical conversion layer formed on the zinc surface slows down the corrosion of the zinc itself. Small zinc-plated and passivated parts can additionally receive a top coat (sealer) on the centrifuge line: the parts are dipped in the solution, drained, spun and dried, which further increases their corrosion resistance.",
+                'body' => "Electrolytic zinc plating deposits a thin, even zinc layer on steel parts in a weak-acid bath by means of electric current. The layer protects the steel cathodically: the zinc corrodes before the base metal. The process differs from hot-dip galvanising, in which parts are immersed in molten zinc.\n\nRack plating is used for larger parts and for parts with complex geometry or visible surfaces: each part passes through the baths individually and does not knock against others. Barrel plating treats small series parts in bulk (fasteners, stamped parts, clips) in rotating barrels: the rotation exposes every face and the cost per piece is lower. Parts that tangle or nest, thin flat parts that stick together face to face and parts with impact-sensitive surfaces usually go on racks.\n\nAfter plating, the parts are passivated: a chemical conversion layer formed on the zinc surface slows down the corrosion of the zinc itself. Small zinc-plated and passivated parts can additionally receive a top coat (sealer) on the centrifuge line: the parts are dipped in the solution, drained, spun and dried, which further increases their corrosion resistance.",
             ],
             'applications' => [
                 'h' => 'For which applications',
@@ -234,7 +234,7 @@ return [
             'applications' => [
                 'h' => 'За какви приложения',
                 'body' => 'Антикорозионна защита на крепежни елементи, щанцовани детайли, стойки, възли и серийни компоненти от стомана, от единични детайли до малки и големи серии.',
-                'note' => 'Поцинковането може да бъде заявено и като покритие за детайли, произведени в групата.',
+                'note' => 'Поцинковането може да бъде заявено и като повърхностна обработка на детайлите, произведени в групата.',
             ],
             'limits' => [
                 'h' => 'В какви граници',
@@ -253,7 +253,7 @@ return [
                 ],
             ],
             'intake' => [
-                'h' => 'Как детайлът влиза в анализ',
+                'h' => 'Как детайлът постъпва за анализ',
                 'body' => 'Запитванията само за поцинковане се обработват директно от ELGAROM. Ако детайлът се произвежда в групата и след това трябва да бъде поцинкован, посочете поцинковането в същото запитване: то ще достигне и до ELGAROM.',
                 'files' => 'Приемани файлове: PDF (оразмерен чертеж), STEP/STP (3D модел) или снимка на детайла (JPG, PNG). Поверителен чертеж може да бъде изпратен по-късно, след подписване на споразумение за поверителност.',
                 'checklist' => [
@@ -262,7 +262,7 @@ return [
                     'Количество и размер на партидата',
                     'Изисквана дебелина на слоя или приложим стандарт',
                     'Изисквания за пасивиране и топ коут',
-                    'Произход на детайлите: от щанцоването в групата или доставени от вас',
+                    'Произход на детайлите: от щанцоването в групата или доставени от Вас',
                 ],
             ],
         ],

@@ -70,7 +70,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Which parts we can make',
-                'body' => "Turning suits rotational parts: shafts, bushings, pins, flanges, threaded parts. Milling suits prismatic parts: plates, brackets, housings, parts with pockets, slots and contours. Drilling complements both operations, for through holes and tapped holes.\n\nGrup Simex carries out these operations both for parts ordered by customers and for components of cold-forming stamping dies. Metallic materials and, on request, non-metallic materials are machined, in small and large batches.",
+                'body' => "Turning suits rotational parts: shafts, bushings, pins, flanges, threaded parts. Milling suits prismatic parts: plates, brackets, housings, parts with pockets, slots and contours. Drilling complements both operations, for through holes and tapped holes.\n\nGrup Simex carries out these operations both for parts ordered by customers and for components of cold-forming stamping dies. Both metals and, on request, non-metallic materials can be machined, in small and large batches.",
             ],
             'applications' => [
                 'h' => 'For which applications',
@@ -89,13 +89,13 @@ return [
                     'Review of the drawing and requirements; if only a physical part is available, a technical drawing and a 3D model are prepared from it.',
                     'Quotation based on the net and gross weight of the finished part and on the operations required.',
                     'Specification: the technical details are agreed and approved together with the customer.',
-                    'Sample batch, measured; the final details are settled on its basis.',
+                    'Trial batch, measured; the final details are settled on this basis.',
                     'Series production according to the approved specification and the agreed control plan.',
                 ],
             ],
             'intake' => [
                 'h' => 'How your part enters review',
-                'body' => 'Send the drawing and a few basic data. If you only have a physical part, the drawing and 3D model can be prepared from it. If you do not know the right process yet, choose “I need a recommendation”: an engineer reviews the request and comes back with questions or a proposal.',
+                'body' => 'Send the drawing and a few basic details. If you only have a physical part, the drawing and 3D model can be prepared from it. If you do not know the right process yet, choose “I need a recommendation”: an engineer reviews the request and comes back with questions or a proposal.',
                 'files' => 'Accepted files: PDF (dimensioned drawing), STEP/STP (3D model), DXF/DWG (2D drawing). A confidential drawing can be sent later, after a non-disclosure agreement is signed.',
                 'checklist' => ['Material (grade or standard)', 'Batch size and annual requirement', 'Critical tolerances and surface roughness', 'Finish or coating (for example electrolytic zinc plating)', 'Required delivery date'],
             ],
@@ -192,20 +192,20 @@ return [
         'title' => 'CNC обработка: струговане и фрезоване',
         'lead' => 'Струговани, фрезовани и пробити детайли по чертеж, изработвани от Grup Simex на CNC машини в малки и големи серии: по поръчка на клиенти и като компоненти за щанци и матрици.',
         'meta_title' => 'CNC обработка: струговане и фрезоване | ARGENTO GROUP',
-        'meta_description' => 'CNC струговане, фрезоване и пробиване по чертеж: какви детайли могат да се изработят, какви данни да изпратите за оферта и как се валидира детайлът.',
+        'meta_description' => 'CNC струговане, фрезоване и пробиване по чертеж: какви детайли могат да се изработят, какви данни да изпратите за оферта и как се валидира детайлът. Изпратете чертежа си.',
         'answers' => [
             'parts' => [
                 'h' => 'Какви детайли можем да произвеждаме',
-                'body' => "Струговането е подходящо за ротационни детайли: валове, втулки, щифтове, фланци, детайли с резба. Фрезоването е подходящо за призматични детайли: плочи, стойки, корпуси, детайли с джобове, канали и контури. Пробиването допълва двете операции при проходни и резбови отвори.\n\nGrup Simex изпълнява тези операции както за детайли, поръчани от клиенти, така и за компоненти на щанци и матрици за студена деформация. Обработват се метални и при заявка неметални материали, в малки и големи серии.",
+                'body' => "Струговането е подходящо за ротационни детайли: валове, втулки, щифтове, фланци, детайли с резба. Фрезоването е подходящо за призматични детайли: плочи, стойки, корпуси, детайли с джобове, канали и контури. Пробиването допълва двете операции при проходни и резбови отвори.\n\nGrup Simex изпълнява тези операции както за детайли, поръчани от клиенти, така и за компоненти на щанци и матрици за студено деформиране. Обработват се метални и при заявка неметални материали, в малки и големи серии.",
             ],
             'applications' => [
                 'h' => 'За какви приложения',
-                'body' => 'Детайли за промишлено оборудване и машини, механични компоненти за възли, резервни части, изработени по физическа мостра, компоненти за щанци и матрици за студена деформация.',
+                'body' => 'Детайли за промишлено оборудване и машини, механични компоненти за възли, резервни части, изработени по физическа мостра, компоненти за щанци и матрици за студено деформиране.',
                 'note' => 'Свързаните операции в групата – например електроерозийната обработка в Grup Simex и електролитното поцинковане в ELGAROM – могат да бъдат обсъдени в същото запитване.',
             ],
             'limits' => [
                 'h' => 'В какви граници',
-                'body' => 'Изпълнимостта зависи от габарита на детайла, материала, изискваните допуски и грапавост и количеството. Граничните стойности (максимални размери, постижими допуски) се публикуват тук само след потвърждение от технолога; дотогава всяко запитване получава индивидуален технически отговор. Ако чертежът изисква шлифовани повърхности, моля, посочете това в запитването: изискването се анализира заедно с останалите.',
+                'body' => 'Изпълнимостта зависи от габарита на детайла, от материала, от изискваните допуски и грапавост и от количеството. Граничните стойности (максимални размери, постижими допуски) се публикуват тук само след потвърждение от технолога; дотогава всяко запитване получава индивидуален технически отговор. Ако чертежът изисква шлифовани повърхности, моля, посочете това в запитването: изискването се анализира заедно с останалите.',
                 'pending' => 'Техническите стойности са в процес на валидиране.',
             ],
             'verification' => [
@@ -214,16 +214,16 @@ return [
                 'steps' => [
                     'Анализ на чертежа и изискванията; ако е наличен само физическият детайл, по него се изготвят технически чертеж и 3D модел.',
                     'Оферта въз основа на нетното и брутното тегло на готовия детайл и на необходимите операции.',
-                    'Техническа спецификация: подробностите се съгласуват и одобряват съвместно с клиента.',
-                    'Пробна партида, измерена; въз основа на нея се уточняват последните подробности.',
-                    'Серийно производство по одобрената спецификация и договорения план за контрол.',
+                    'Техническо задание: подробностите и техническите спецификации се одобряват съвместно с клиента.',
+                    'Пробна партида с измерване; въз основа на нея се уточняват последните подробности.',
+                    'Серийно производство по одобреното техническо задание и договорения план за контрол.',
                 ],
             ],
             'intake' => [
-                'h' => 'Как детайлът влиза в анализ',
-                'body' => 'Изпратете чертежа и няколко основни данни. Ако разполагате само с физическия детайл, чертежът и 3D моделът могат да бъдат изготвени по него. Ако все още не знаете подходящия процес, изберете „Нуждая се от препоръка“: инженер преглежда запитването и се връща с въпроси или предложение.',
+                'h' => 'Как детайлът постъпва за анализ',
+                'body' => 'Изпратете чертежа и няколко основни данни. Ако разполагате само с физическия детайл, чертежът и 3D моделът могат да бъдат изготвени по него. Ако все още не знаете подходящия процес, изберете „Нуждая се от препоръка“: инженер анализира запитването и се свързва с Вас с въпроси или с предложение.',
                 'files' => 'Приемани файлове: PDF (оразмерен чертеж), STEP/STP (3D модел), DXF/DWG (2D чертеж). Поверителен чертеж може да бъде изпратен по-късно, след подписване на споразумение за поверителност.',
-                'checklist' => ['Материал (марка или стандарт)', 'Размер на партидата и годишна потребност', 'Критични допуски и грапавост', 'Покритие или повърхностна обработка (например електролитно поцинковане)', 'Желан срок'],
+                'checklist' => ['Материал (марка или стандарт)', 'Размер на партидата и годишна потребност', 'Критични допуски и грапавост', 'Повърхностна обработка или покритие (например електролитно поцинковане)', 'Желан срок'],
             ],
         ],
     ],

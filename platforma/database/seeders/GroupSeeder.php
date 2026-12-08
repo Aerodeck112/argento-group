@@ -54,7 +54,7 @@ class GroupSeeder extends Seeder
             'is_published' => true, 'in_hub' => true, 'sort' => 10,
             'i18n' => [
                 'ro' => ['role' => 'Ștanțare, prelucrări mecanice și producție de piese', 'summary' => 'Ștanțare progresivă, strunjire, frezare și electroeroziune. Compania de bază a grupului.'],
-                'en' => ['role' => 'Stamping, machining and parts production', 'summary' => 'Progressive die stamping, turning, milling and EDM. The group\'s founding company.'],
+                'en' => ['role' => 'Stamping, machining and parts production', 'summary' => 'Progressive die stamping, turning, milling and EDM. The group\'s core company.'],
                 'de' => ['role' => 'Stanzen, Zerspanung und Teilefertigung', 'summary' => 'Folgeverbundstanzen, Drehen, Fräsen und Erodieren. Das Stammunternehmen der Gruppe.'],
                 'hu' => ['role' => 'Sajtolás, forgácsolás és alkatrészgyártás', 'summary' => 'Progresszív sajtolás, esztergálás, marás és szikraforgácsolás. A csoport alapító vállalata.'],
                 'bg' => ['role' => 'Щанцоване, механична обработка и производство на детайли', 'summary' => 'Прогресивно щанцоване, струговане, фрезоване и електроерозия. Основната компания на групата.'],
@@ -71,7 +71,7 @@ class GroupSeeder extends Seeder
                 'en' => ['role' => 'Stamping die design and manufacture', 'summary' => 'Designs and builds the progressive stamping dies and cold-forming tools used to make the group\'s parts.'],
                 'de' => ['role' => 'Konstruktion und Bau von Stanzwerkzeugen', 'summary' => 'Konstruiert und baut die Folgeverbundwerkzeuge und Kaltumformwerkzeuge, mit denen die Teile der Gruppe gefertigt werden.'],
                 'hu' => ['role' => 'Sajtolószerszámok tervezése és gyártása', 'summary' => 'Megtervezi és legyártja azokat a progresszív sajtolószerszámokat és hidegalakító szerszámokat, amelyekkel a csoport alkatrészei készülnek.'],
-                'bg' => ['role' => 'Проектиране и изработка на щанци', 'summary' => 'Проектира и изработва прогресивните щанци и инструментите за студено формоване, с които се произвеждат детайлите на групата.'],
+                'bg' => ['role' => 'Проектиране и изработка на щанци', 'summary' => 'Проектира и изработва прогресивните щанци и инструментите за студено деформиране, с които се произвеждат детайлите на групата.'],
                 'it' => ['role' => 'Progettazione e costruzione di stampi', 'summary' => 'Progetta e costruisce gli stampi progressivi e gli stampi per deformazione a freddo con cui si producono i pezzi del gruppo.'],
                 'fr' => ['role' => 'Conception et fabrication d\'outils de presse', 'summary' => 'Conçoit et fabrique les outils à suivre et les outils de formage à froid avec lesquels sont produites les pièces du groupe.'],
             ],

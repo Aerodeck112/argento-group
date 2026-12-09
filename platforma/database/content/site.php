@@ -13,7 +13,7 @@ $ro = [
         'title' => 'Componente metalice, de la desen la serie',
         'lead' => 'ARGENTO GROUP reunește trei companii din Mureș: proiectarea ștanțelor, producția de piese ștanțate și prelucrate și zincarea electrolitică. Trimiteți reperul o singură dată; cererea ajunge la inginerul potrivit.',
         'meta_title' => 'ARGENTO GROUP – ștanțe progresive, ștanțare și zincare electrolitică',
-        'meta_description' => 'Hub industrial pentru componente metalice: proiectare ștanțe, ștanțare progresivă din bandă, prelucrări mecanice și zincare electrolitică. Trimiteți desenul pentru analiză tehnică.',
+        'meta_description' => 'Hub industrial pentru componente metalice: proiectare ștanțe, ștanțare progresivă, prelucrări mecanice și zincare electrolitică. Trimiteți desenul.',
         'demo_intro' => 'Cum se naște o piesă ștanțată: patru etape, de la bandă la reperul zincat.',
         'companies_h' => 'Trei companii, o singură cerere',
         'companies_intro' => 'Fiecare companie își păstrează specializarea. Cererea dumneavoastră este direcționată către cea care execută procesul cerut, iar celelalte sunt implicate doar dacă reperul are nevoie de ele.',
@@ -31,18 +31,18 @@ $ro = [
         'meta_description' => 'Trimiteți desenul (PDF, STEP, DXF) sau descrieți piesa. Cererea ajunge la inginerul companiei care execută procesul.'],
     'contact' => ['slug' => 'contact', 'title' => 'Contact', 'nav' => 'Contact',
         'lead' => 'Pentru o piesă anume, formularul de cerere ajunge cel mai repede la inginerul potrivit. Pentru orice altceva, ne găsiți aici.',
-        'meta_title' => 'Contact | ARGENTO GROUP', 'meta_description' => 'Date de contact ARGENTO GROUP, Târgu Mureș.',
+        'meta_title' => 'Contact – Târgu Mureș, România | ARGENTO GROUP', 'meta_description' => 'Contactați ARGENTO GROUP la Târgu Mureș: telefon, e-mail și adresă. Pentru o ofertă, trimiteți desenul piesei prin formularul de cerere.',
         'form_h' => 'Trimiteți un mesaj', 'form_intro' => 'Răspundem în zilele lucrătoare.'],
     'menu' => ['quote' => 'Cerere de ofertă', 'contact' => 'Contact', 'privacy' => 'Politica de confidențialitate', 'cookies' => 'Politica de cookies'],
-    'privacy' => ['slug' => 'politica-de-confidentialitate', 'title' => 'Politica de confidențialitate', 'meta_description' => 'Cum prelucrăm datele transmise prin site-ul ARGENTO GROUP.'],
-    'cookies' => ['slug' => 'politica-cookies', 'title' => 'Politica de cookies', 'meta_description' => 'Ce cookie-uri folosește site-ul ARGENTO GROUP.'],
+    'privacy' => ['slug' => 'politica-de-confidentialitate', 'title' => 'Politica de confidențialitate', 'meta_description' => 'Cum prelucrează GRUP SIMEX SRL datele transmise prin site-ul ARGENTO GROUP: scopuri, temei legal, durata păstrării și drepturile dumneavoastră.'],
+    'cookies' => ['slug' => 'politica-cookies', 'title' => 'Politica de cookies', 'meta_description' => 'Ce cookie-uri folosește site-ul ARGENTO GROUP, la ce servesc, cât timp se păstrează și cum vă schimbați oricând alegerea.'],
 ];
 
 $en = [
     'home' => [
         'title' => 'Metal components, from drawing to series production',
         'lead' => 'ARGENTO GROUP brings together three companies in Mureș, Romania: die design, production of stamped and machined parts, and electrolytic zinc plating. Send us your part details once; your request reaches the right engineer.',
-        'meta_title' => 'ARGENTO GROUP – progressive stamping, tooling and electrolytic zinc plating',
+        'meta_title' => 'ARGENTO GROUP – progressive stamping, dies and zinc plating',
         'meta_description' => 'Industrial hub for metal components: die design, progressive stamping from coil, machining and electrolytic zinc plating. Send your drawing for technical review.',
         'demo_intro' => 'How a stamped part is made: four stages, from coil strip to the zinc-plated part.',
         'companies_h' => 'Three companies, one request',
@@ -61,19 +61,19 @@ $en = [
         'meta_description' => 'Send your drawing (PDF, STEP, DXF) or describe the part. The request reaches the engineer of the company that runs the process.'],
     'contact' => ['slug' => 'contact', 'title' => 'Contact', 'nav' => 'Contact',
         'lead' => 'For a specific part, the quote request form is the fastest way to reach the right engineer. For anything else, you will find us here.',
-        'meta_title' => 'Contact | ARGENTO GROUP', 'meta_description' => 'ARGENTO GROUP contact details, Târgu Mureș, Romania.',
+        'meta_title' => 'Contact – Târgu Mureș, Romania | ARGENTO GROUP', 'meta_description' => 'Contact ARGENTO GROUP in Târgu Mureș, Romania: phone, email and address. For a quotation, send the part drawing through the request form.',
         'form_h' => 'Send a message', 'form_intro' => 'We reply on working days.'],
     'menu' => ['quote' => 'Request a quote', 'contact' => 'Contact', 'privacy' => 'Privacy policy', 'cookies' => 'Cookie policy'],
-    'privacy' => ['slug' => 'privacy-policy', 'title' => 'Privacy policy', 'meta_description' => 'How we process the data sent through the ARGENTO GROUP website.'],
-    'cookies' => ['slug' => 'cookie-policy', 'title' => 'Cookie policy', 'meta_description' => 'Which cookies the ARGENTO GROUP website uses.'],
+    'privacy' => ['slug' => 'privacy-policy', 'title' => 'Privacy policy', 'meta_description' => 'How GRUP SIMEX SRL processes data sent through the ARGENTO GROUP website: purposes, legal basis, retention periods and your rights.'],
+    'cookies' => ['slug' => 'cookie-policy', 'title' => 'Cookie policy', 'meta_description' => 'Which cookies the ARGENTO GROUP website uses, what they are for, how long they are kept and how to change your choice at any time.'],
 ];
 
 $de = [
     'home' => [
         'title' => 'Metallkomponenten, von der Zeichnung bis zur Serie',
         'lead' => 'ARGENTO GROUP vereint drei Unternehmen in Mureș, Rumänien: Stanzwerkzeugkonstruktion, Fertigung gestanzter und spanend bearbeiteter Teile sowie galvanische Verzinkung. Senden Sie die Daten Ihres Teils nur einmal; die Anfrage erreicht den passenden Ingenieur.',
-        'meta_title' => 'ARGENTO GROUP – Folgeverbundstanzen, Werkzeugbau und galvanische Verzinkung',
-        'meta_description' => 'Industrie-Hub für Metallkomponenten: Stanzwerkzeugkonstruktion, Folgeverbundstanzen vom Band, Zerspanung und galvanische Verzinkung. Senden Sie Ihre Zeichnung zur technischen Prüfung.',
+        'meta_title' => 'ARGENTO GROUP – Folgeverbundstanzen, Werkzeugbau, Verzinkung',
+        'meta_description' => 'Industrie-Hub für Metallkomponenten: Stanzwerkzeugbau, Folgeverbundstanzen, Zerspanung und galvanische Verzinkung. Senden Sie uns Ihre Zeichnung.',
         'demo_intro' => 'Wie ein Stanzteil entsteht: vier Phasen, vom Blechband bis zum verzinkten Teil.',
         'companies_h' => 'Drei Unternehmen, eine Anfrage',
         'companies_intro' => 'Jedes Unternehmen behält seine Spezialisierung. Ihre Anfrage geht an das Unternehmen, welches das gewünschte Verfahren ausführt; die anderen werden nur einbezogen, wenn das Teil es erfordert.',
@@ -91,18 +91,18 @@ $de = [
         'meta_description' => 'Senden Sie Ihre Zeichnung (PDF, STEP, DXF) oder beschreiben Sie das Teil. Die Anfrage erreicht den Ingenieur des ausführenden Unternehmens.'],
     'contact' => ['slug' => 'kontakt', 'title' => 'Kontakt', 'nav' => 'Kontakt',
         'lead' => 'Für ein bestimmtes Teil erreicht das Anfrageformular den passenden Ingenieur am schnellsten. Für alles andere finden Sie uns hier.',
-        'meta_title' => 'Kontakt | ARGENTO GROUP', 'meta_description' => 'Kontaktdaten von ARGENTO GROUP, Târgu Mureș, Rumänien.',
+        'meta_title' => 'Kontakt – Târgu Mureș, Rumänien | ARGENTO GROUP', 'meta_description' => 'Kontakt zu ARGENTO GROUP in Târgu Mureș, Rumänien: Telefon, E-Mail und Adresse. Für ein Angebot senden Sie die Zeichnung über das Anfrageformular.',
         'form_h' => 'Nachricht senden', 'form_intro' => 'Wir antworten an Werktagen.'],
     'menu' => ['quote' => 'Angebot anfordern', 'contact' => 'Kontakt', 'privacy' => 'Datenschutzerklärung', 'cookies' => 'Cookie-Richtlinie'],
-    'privacy' => ['slug' => 'datenschutz', 'title' => 'Datenschutzerklärung', 'meta_description' => 'Wie wir die über die Website von ARGENTO GROUP gesendeten Daten verarbeiten.'],
-    'cookies' => ['slug' => 'cookie-richtlinie', 'title' => 'Cookie-Richtlinie', 'meta_description' => 'Welche Cookies die Website von ARGENTO GROUP verwendet.'],
+    'privacy' => ['slug' => 'datenschutz', 'title' => 'Datenschutzerklärung', 'meta_description' => 'Wie die GRUP SIMEX SRL die über die Website von ARGENTO GROUP gesendeten Daten verarbeitet: Zwecke, Rechtsgrundlage, Speicherdauer und Ihre Rechte.'],
+    'cookies' => ['slug' => 'cookie-richtlinie', 'title' => 'Cookie-Richtlinie', 'meta_description' => 'Welche Cookies die Website von ARGENTO GROUP verwendet, wozu sie dienen, wie lange sie gespeichert werden und wie Sie Ihre Auswahl jederzeit ändern.'],
 ];
 
 $hu = [
     'home' => [
         'title' => 'Fémalkatrészek, a rajztól a sorozatgyártásig',
         'lead' => 'Az ARGENTO GROUP három Maros megyei vállalatot fog össze: sajtolószerszám-tervezés, sajtolt és forgácsolt alkatrészek gyártása, valamint galvanikus horganyzás. Az alkatrész adatait elég egyszer elküldenie; kérése a megfelelő mérnökhöz jut.',
-        'meta_title' => 'ARGENTO GROUP – progresszív sajtolás, szerszámgyártás és galvanikus horganyzás',
+        'meta_title' => 'ARGENTO GROUP – progresszív sajtolás, szerszámok, horganyzás',
         'meta_description' => 'Ipari központ fémalkatrészekhez: sajtolószerszám-tervezés, progresszív sajtolás szalagból, forgácsolás és galvanikus horganyzás. Küldje el rajzát műszaki elemzésre.',
         'demo_intro' => 'Hogyan születik egy sajtolt alkatrész: négy szakasz, a lemezszalagtól a horganyzott alkatrészig.',
         'companies_h' => 'Három vállalat, egy ajánlatkérés',
@@ -121,19 +121,19 @@ $hu = [
         'meta_description' => 'Küldje el rajzát (PDF, STEP, DXF), vagy írja le az alkatrészt. A kérés az eljárást végző vállalat mérnökéhez jut.'],
     'contact' => ['slug' => 'kapcsolat', 'title' => 'Kapcsolat', 'nav' => 'Kapcsolat',
         'lead' => 'Egy konkrét alkatrésznél az ajánlatkérő űrlap jut el leggyorsabban a megfelelő mérnökhöz. Minden más ügyben itt érhet el minket.',
-        'meta_title' => 'Kapcsolat | ARGENTO GROUP', 'meta_description' => 'Az ARGENTO GROUP elérhetőségei, Marosvásárhely (Târgu Mureș).',
+        'meta_title' => 'Kapcsolat – Marosvásárhely, Románia | ARGENTO GROUP', 'meta_description' => 'Az ARGENTO GROUP elérhetőségei Marosvásárhelyen (Târgu Mureș): telefon, e-mail és cím. Ajánlatért küldje el a rajzot az ajánlatkérő űrlapon.',
         'form_h' => 'Üzenet küldése', 'form_intro' => 'Munkanapokon válaszolunk.'],
     'menu' => ['quote' => 'Ajánlatkérés', 'contact' => 'Kapcsolat', 'privacy' => 'Adatvédelmi tájékoztató', 'cookies' => 'Cookie-szabályzat'],
-    'privacy' => ['slug' => 'adatvedelem', 'title' => 'Adatvédelmi tájékoztató', 'meta_description' => 'Hogyan kezeljük az ARGENTO GROUP weboldalán keresztül küldött adatokat.'],
-    'cookies' => ['slug' => 'cookie-szabalyzat', 'title' => 'Cookie-szabályzat', 'meta_description' => 'Milyen cookie-kat használ az ARGENTO GROUP weboldala.'],
+    'privacy' => ['slug' => 'adatvedelem', 'title' => 'Adatvédelmi tájékoztató', 'meta_description' => 'Hogyan kezeli a GRUP SIMEX SRL az ARGENTO GROUP weboldalán küldött adatokat: célok, jogalap, megőrzési idő és az Ön jogai.'],
+    'cookies' => ['slug' => 'cookie-szabalyzat', 'title' => 'Cookie-szabályzat', 'meta_description' => 'Milyen cookie-kat használ az ARGENTO GROUP weboldala, mire szolgálnak, meddig tároljuk őket, és hogyan módosíthatja bármikor a választását.'],
 ];
 
 $bg = [
     'home' => [
         'title' => 'Метални компоненти, от чертежа до серията',
         'lead' => 'ARGENTO GROUP обединява три компании от Муреш, Румъния: проектиране на щанци, производство на щанцовани и обработени детайли и електролитно поцинковане. Изпратете детайла само веднъж; запитването ще достигне до подходящия инженер.',
-        'meta_title' => 'ARGENTO GROUP – прогресивно щанцоване, инструменти и електролитно поцинковане',
-        'meta_description' => 'Индустриален хъб за метални компоненти: проектиране на щанци, прогресивно щанцоване от лента, механична обработка и електролитно поцинковане. Изпратете чертежа си за технически анализ.',
+        'meta_title' => 'ARGENTO GROUP – прогресивно щанцоване, щанци и поцинковане',
+        'meta_description' => 'Индустриален хъб за метални компоненти: проектиране на щанци, прогресивно щанцоване, механична обработка и поцинковане. Изпратете чертежа си.',
         'demo_intro' => 'Как се ражда щанцован детайл: четири етапа, от лентата до поцинкования детайл.',
         'companies_h' => 'Три компании, едно запитване',
         'companies_intro' => 'Всяка компания запазва своята специализация. Вашето запитване се насочва към тази, която изпълнява заявения процес, а останалите се включват само ако детайлът ги изисква.',
@@ -151,19 +151,19 @@ $bg = [
         'meta_description' => 'Изпратете чертежа (PDF, STEP, DXF) или опишете детайла. Запитването стига до инженера на компанията, която изпълнява процеса.'],
     'contact' => ['slug' => 'kontakt', 'title' => 'Контакт', 'nav' => 'Контакт',
         'lead' => 'За конкретен детайл формулярът за запитване стига най-бързо до подходящия инженер. За всичко останало ще ни намерите тук.',
-        'meta_title' => 'Контакт | ARGENTO GROUP', 'meta_description' => 'Данни за контакт на ARGENTO GROUP, Търгу Муреш, Румъния.',
+        'meta_title' => 'Контакт – Търгу Муреш, Румъния | ARGENTO GROUP', 'meta_description' => 'Свържете се с ARGENTO GROUP в Търгу Муреш, Румъния: телефон, имейл и адрес. За оферта изпратете чертежа на детайла чрез формуляра за запитване.',
         'form_h' => 'Изпратете съобщение', 'form_intro' => 'Отговаряме в работни дни.'],
     'menu' => ['quote' => 'Запитване за оферта', 'contact' => 'Контакт', 'privacy' => 'Политика за поверителност', 'cookies' => 'Политика за бисквитките'],
-    'privacy' => ['slug' => 'poveritelnost', 'title' => 'Политика за поверителност', 'meta_description' => 'Как обработваме данните, изпратени чрез сайта на ARGENTO GROUP.'],
-    'cookies' => ['slug' => 'biskvitki', 'title' => 'Политика за бисквитките', 'meta_description' => 'Какви бисквитки използва сайтът на ARGENTO GROUP.'],
+    'privacy' => ['slug' => 'poveritelnost', 'title' => 'Политика за поверителност', 'meta_description' => 'Как GRUP SIMEX SRL обработва данните, изпратени чрез сайта на ARGENTO GROUP: цели, правно основание, срокове на съхранение и Вашите права.'],
+    'cookies' => ['slug' => 'biskvitki', 'title' => 'Политика за бисквитките', 'meta_description' => 'Какви бисквитки използва сайтът на ARGENTO GROUP, за какво служат, колко дълго се съхраняват и как да промените избора си по всяко време.'],
 ];
 
 $it = [
     'home' => [
         'title' => 'Componenti metallici, dal disegno alla serie',
         'lead' => 'ARGENTO GROUP riunisce tre aziende di Mureș, in Romania: progettazione di stampi, produzione di pezzi tranciati e lavorati, zincatura elettrolitica. Invii il pezzo una sola volta; la richiesta arriva all\'ingegnere giusto.',
-        'meta_title' => 'ARGENTO GROUP – tranciatura con stampo progressivo, stampi e zincatura elettrolitica',
-        'meta_description' => 'Hub industriale per componenti metallici: progettazione di stampi, tranciatura con stampo progressivo da nastro, lavorazioni meccaniche e zincatura elettrolitica. Ci invii il disegno per l\'analisi tecnica.',
+        'meta_title' => 'ARGENTO GROUP – tranciatura progressiva, stampi e zincatura',
+        'meta_description' => 'Hub industriale per componenti metallici: progettazione di stampi, tranciatura progressiva, lavorazioni meccaniche e zincatura. Ci invii il disegno.',
         'demo_intro' => 'Come nasce un pezzo tranciato: quattro fasi, dal nastro al pezzo zincato.',
         'companies_h' => 'Tre aziende, una sola richiesta',
         'companies_intro' => 'Ogni azienda mantiene la propria specializzazione. La Sua richiesta viene indirizzata a quella che esegue il processo richiesto; le altre sono coinvolte solo se il pezzo ne ha bisogno.',
@@ -181,19 +181,19 @@ $it = [
         'meta_description' => 'Invii il disegno (PDF, STEP, DXF) o descriva il pezzo. La richiesta arriva all\'ingegnere dell\'azienda che esegue il processo.'],
     'contact' => ['slug' => 'contatti', 'title' => 'Contatti', 'nav' => 'Contatti',
         'lead' => 'Per un pezzo specifico, il modulo di richiesta arriva più rapidamente all\'ingegnere giusto. Per tutto il resto, ci trova qui.',
-        'meta_title' => 'Contatti | ARGENTO GROUP', 'meta_description' => 'Contatti ARGENTO GROUP, Târgu Mureș, Romania.',
+        'meta_title' => 'Contatti – Târgu Mureș, Romania | ARGENTO GROUP', 'meta_description' => 'Contatti ARGENTO GROUP a Târgu Mureș, Romania: telefono, e-mail e indirizzo. Per un’offerta, ci invii il disegno del pezzo tramite il modulo di richiesta.',
         'form_h' => 'Invii un messaggio', 'form_intro' => 'Rispondiamo nei giorni lavorativi.'],
     'menu' => ['quote' => 'Richiesta di offerta', 'contact' => 'Contatti', 'privacy' => 'Informativa sulla privacy', 'cookies' => 'Informativa sui cookie'],
-    'privacy' => ['slug' => 'privacy', 'title' => 'Informativa sulla privacy', 'meta_description' => 'Come trattiamo i dati inviati tramite il sito ARGENTO GROUP.'],
-    'cookies' => ['slug' => 'cookie-policy', 'title' => 'Informativa sui cookie', 'meta_description' => 'Quali cookie utilizza il sito ARGENTO GROUP.'],
+    'privacy' => ['slug' => 'privacy', 'title' => 'Informativa sulla privacy', 'meta_description' => 'Come GRUP SIMEX SRL tratta i dati inviati tramite il sito ARGENTO GROUP: finalità, base giuridica, tempi di conservazione e diritti dell’interessato.'],
+    'cookies' => ['slug' => 'cookie-policy', 'title' => 'Informativa sui cookie', 'meta_description' => 'Quali cookie utilizza il sito ARGENTO GROUP, a cosa servono, per quanto tempo vengono conservati e come modificare la scelta in qualsiasi momento.'],
 ];
 
 $fr = [
     'home' => [
         'title' => 'Composants métalliques, du plan à la série',
         'lead' => 'ARGENTO GROUP réunit trois entreprises de Mureș, en Roumanie : conception d\'outils de presse, production de pièces découpées et usinées, zingage électrolytique. Soumettez votre pièce une seule fois ; la demande parvient au bon ingénieur.',
-        'meta_title' => 'ARGENTO GROUP – découpage en outil à suivre, outillage et zingage électrolytique',
-        'meta_description' => 'Hub industriel pour composants métalliques : conception d\'outils de presse, découpage en outil à suivre à partir de bande, usinage et zingage électrolytique. Envoyez votre plan pour analyse technique.',
+        'meta_title' => 'ARGENTO GROUP – découpage outil à suivre, outillage, zingage',
+        'meta_description' => 'Hub industriel pour composants métalliques : outils de presse, découpage en outil à suivre, usinage et zingage électrolytique. Envoyez votre plan.',
         'demo_intro' => 'Comment naît une pièce découpée : quatre étapes, de la bande à la pièce zinguée.',
         'companies_h' => 'Trois entreprises, une seule demande',
         'companies_intro' => 'Chaque entreprise garde sa spécialité. Votre demande est transmise à celle qui réalise le procédé requis ; les autres n\'interviennent que si la pièce le nécessite.',
@@ -211,11 +211,11 @@ $fr = [
         'meta_description' => 'Envoyez votre plan (PDF, STEP, DXF) ou décrivez la pièce. La demande parvient à l\'ingénieur de l\'entreprise qui réalise le procédé.'],
     'contact' => ['slug' => 'contact', 'title' => 'Contact', 'nav' => 'Contact',
         'lead' => 'Pour une pièce précise, le formulaire de demande de devis est le moyen le plus rapide de joindre le bon ingénieur. Pour tout le reste, vous nous trouverez ici.',
-        'meta_title' => 'Contact | ARGENTO GROUP', 'meta_description' => 'Coordonnées d\'ARGENTO GROUP, Târgu Mureș, Roumanie.',
+        'meta_title' => 'Contact – Târgu Mureș, Roumanie | ARGENTO GROUP', 'meta_description' => 'Contactez ARGENTO GROUP à Târgu Mureș, Roumanie : téléphone, e-mail et adresse. Pour un devis, envoyez le plan de la pièce via le formulaire de demande.',
         'form_h' => 'Envoyer un message', 'form_intro' => 'Nous répondons les jours ouvrés.'],
     'menu' => ['quote' => 'Demande de devis', 'contact' => 'Contact', 'privacy' => 'Politique de confidentialité', 'cookies' => 'Politique de cookies'],
-    'privacy' => ['slug' => 'confidentialite', 'title' => 'Politique de confidentialité', 'meta_description' => 'Comment nous traitons les données envoyées via le site ARGENTO GROUP.'],
-    'cookies' => ['slug' => 'politique-cookies', 'title' => 'Politique de cookies', 'meta_description' => 'Quels cookies utilise le site ARGENTO GROUP.'],
+    'privacy' => ['slug' => 'confidentialite', 'title' => 'Politique de confidentialité', 'meta_description' => 'Comment GRUP SIMEX SRL traite les données envoyées via le site ARGENTO GROUP : finalités, base légale, durées de conservation et vos droits.'],
+    'cookies' => ['slug' => 'politique-cookies', 'title' => 'Politique de cookies', 'meta_description' => 'Quels cookies utilise le site ARGENTO GROUP, à quoi ils servent, combien de temps ils sont conservés et comment modifier votre choix à tout moment.'],
 ];
 
 return ['ro' => $ro, 'en' => $en, 'de' => $de, 'hu' => $hu, 'bg' => $bg, 'it' => $it, 'fr' => $fr];

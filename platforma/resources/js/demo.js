@@ -11,6 +11,11 @@ function initDemo(root) {
   const tabs = [...tablist.querySelectorAll('[role=tab]')];
   const panels = [...root.querySelectorAll('[data-stage]')];
   tablist.hidden = false;
+  // fără JS etapele sunt secțiuni în ordine; cu JS devin panourile filelor
+  panels.forEach((panel, j) => {
+    panel.setAttribute('role', 'tabpanel');
+    panel.setAttribute('aria-labelledby', tabs[j].id);
+  });
   let current = 0;
   let stopPress = () => {};
 

@@ -32,9 +32,9 @@
             @endforeach
         </div>
 
-        <ol class="demo__stages">
+        <div class="demo__stages">
             {{-- 1. Desen și proiectare --}}
-            <li class="demo__stage" id="{{ $uid }}-p1" role="tabpanel" aria-labelledby="{{ $uid }}-tab1" data-stage="1">
+            <section class="demo__stage" id="{{ $uid }}-p1" aria-labelledby="{{ $uid }}-h1" data-stage="1">
                 <div class="demo__fig">
                     <svg viewBox="0 0 640 300" role="img" aria-labelledby="{{ $uid }}-d1">
                         <title id="{{ $uid }}-d1">{{ $stages[0]['title'] }}: {{ implode(', ', $f) }}</title>
@@ -64,14 +64,14 @@
                     <ul class="demo__legend" data-no-js-only>@foreach ($f as $label)<li>{{ $label }}</li>@endforeach</ul>
                 </div>
                 <div class="demo__text">
-                    <h3><span class="demo__num">01</span> {{ $stages[0]['title'] }}</h3>
+                    <h3 id="{{ $uid }}-h1"><span class="demo__num">01</span> {{ $stages[0]['title'] }}</h3>
                     <p><strong>{{ __('Ce vedeți') }}:</strong> {{ $stages[0]['sees'] }}</p>
                     <p><strong>{{ __('Ce aflați') }}:</strong> {{ $stages[0]['learns'] }}</p>
                 </div>
-            </li>
+            </section>
 
             {{-- 2. Construcția ștanței --}}
-            <li class="demo__stage" id="{{ $uid }}-p2" role="tabpanel" aria-labelledby="{{ $uid }}-tab2" data-stage="2">
+            <section class="demo__stage" id="{{ $uid }}-p2" aria-labelledby="{{ $uid }}-h2" data-stage="2">
                 <div class="demo__fig">
                     <svg viewBox="0 0 720 300" role="img" aria-labelledby="{{ $uid }}-d2" data-tool>
                         <title id="{{ $uid }}-d2">{{ $stages[1]['title'] }}: {{ implode(', ', $parts) }}</title>
@@ -96,14 +96,14 @@
                     </div>
                 </div>
                 <div class="demo__text">
-                    <h3><span class="demo__num">02</span> {{ $stages[1]['title'] }}</h3>
+                    <h3 id="{{ $uid }}-h2"><span class="demo__num">02</span> {{ $stages[1]['title'] }}</h3>
                     <p><strong>{{ __('Ce vedeți') }}:</strong> {{ $stages[1]['sees'] }}</p>
                     <p><strong>{{ __('Ce aflați') }}:</strong> {{ $stages[1]['learns'] }}</p>
                 </div>
-            </li>
+            </section>
 
             {{-- 3. Ștanțare progresivă --}}
-            <li class="demo__stage" id="{{ $uid }}-p3" role="tabpanel" aria-labelledby="{{ $uid }}-tab3" data-stage="3">
+            <section class="demo__stage" id="{{ $uid }}-p3" aria-labelledby="{{ $uid }}-h3" data-stage="3">
                 <div class="demo__fig">
                     <svg viewBox="0 0 640 300" role="img" aria-labelledby="{{ $uid }}-d3" data-press>
                         <title id="{{ $uid }}-d3">{{ $stages[2]['title'] }}: {{ implode(' → ', $ops) }}</title>
@@ -145,14 +145,14 @@
                     <ol class="demo__legend" data-no-js-only>@foreach ($ops as $op)<li>{{ $op }}</li>@endforeach</ol>
                 </div>
                 <div class="demo__text">
-                    <h3><span class="demo__num">03</span> {{ $stages[2]['title'] }}</h3>
+                    <h3 id="{{ $uid }}-h3"><span class="demo__num">03</span> {{ $stages[2]['title'] }}</h3>
                     <p><strong>{{ __('Ce vedeți') }}:</strong> {{ $stages[2]['sees'] }}</p>
                     <p><strong>{{ __('Ce aflați') }}:</strong> {{ $stages[2]['learns'] }}</p>
                 </div>
-            </li>
+            </section>
 
             {{-- 4. Finisare și control --}}
-            <li class="demo__stage" id="{{ $uid }}-p4" role="tabpanel" aria-labelledby="{{ $uid }}-tab4" data-stage="4">
+            <section class="demo__stage" id="{{ $uid }}-p4" aria-labelledby="{{ $uid }}-h4" data-stage="4">
                 <div class="demo__fig demo__fig--split">
                     <svg viewBox="300 110 320 170" role="img" aria-labelledby="{{ $uid }}-d4" data-compare>
                         <title id="{{ $uid }}-d4">{{ $fin['before'] ?? '' }} / {{ $fin['after'] ?? '' }}</title>
@@ -183,12 +183,12 @@
                     </table>
                 </div>
                 <div class="demo__text">
-                    <h3><span class="demo__num">04</span> {{ $stages[3]['title'] }}</h3>
+                    <h3 id="{{ $uid }}-h4"><span class="demo__num">04</span> {{ $stages[3]['title'] }}</h3>
                     <p><strong>{{ __('Ce vedeți') }}:</strong> {{ $stages[3]['sees'] }}</p>
                     <p><strong>{{ __('Ce aflați') }}:</strong> {{ $stages[3]['learns'] }}</p>
                 </div>
-            </li>
-        </ol>
+            </section>
+        </div>
 
         <div class="demo__nav" data-js-only>
             <button type="button" class="btn btn--sm btn--line" data-demo-prev>{{ __('Etapa anterioară') }}</button>

@@ -19,7 +19,7 @@ return [
         'title' => 'Ștanțare progresivă din bandă de tablă',
         'lead' => 'Piese metalice în serie, executate într-o singură ștanță cu mai multe stații: banda avansează cu un pas la fiecare cursă a presei, iar piesa iese finită la ultima stație.',
         'meta_title' => 'Ștanțare progresivă tablă – piese ștanțate în serie | ARGENTO GROUP',
-        'meta_description' => 'Ștanțare progresivă din bandă de tablă: ce repere se pot produce, ce date trimiteți pentru ofertă și cum se validează piesa înainte de serie. Trimiteți desenul pentru analiză.',
+        'meta_description' => 'Ștanțare progresivă din bandă de tablă: ce repere se pot produce, ce date trimiteți pentru ofertă și cum se validează piesa înainte de serie.',
         'answers' => [
             'parts' => [
                 'h' => 'Ce repere se pot produce',
@@ -79,8 +79,8 @@ return [
         'nav' => 'Progressive die stamping',
         'title' => 'Progressive die stamping from sheet metal strip',
         'lead' => 'Series metal parts made in a single multi-station tool: the strip advances one pitch with every press stroke and the finished part leaves the last station.',
-        'meta_title' => 'Progressive die stamping in Romania – series stamped parts | ARGENTO GROUP',
-        'meta_description' => 'Progressive die stamping from strip: which parts suit the process, what to send for a quotation and how the part is validated before series production. Send your drawing for review.',
+        'meta_title' => 'Progressive die stamping in Romania – stamped parts | ARGENTO GROUP',
+        'meta_description' => 'Progressive die stamping from strip: which parts suit the process, what to send for a quotation and how the part is validated before series production.',
         'answers' => [
             'parts' => [
                 'h' => 'Which parts we can make',
@@ -139,7 +139,7 @@ return [
         'title' => 'Folgeverbundstanzen aus Blechband',
         'lead' => 'Metallteile in Serie aus einem einzigen Werkzeug mit mehreren Stufen: Das Band rückt bei jedem Pressenhub um einen Vorschub weiter, das fertige Teil verlässt die letzte Stufe.',
         'meta_title' => 'Lohnstanzen in Rumänien – Stanzteile im Folgeverbund | ARGENTO GROUP',
-        'meta_description' => 'Folgeverbundstanzen aus Blechband: welche Teile sich eignen, welche Daten Sie für ein Angebot senden und wie das Teil vor der Serie freigegeben wird. Senden Sie uns Ihre Zeichnung zur Prüfung.',
+        'meta_description' => 'Folgeverbundstanzen aus Blechband: welche Teile sich eignen, welche Daten Sie für ein Angebot senden und wie das Teil vor der Serie freigegeben wird.',
         'answers' => [
             'parts' => [
                 'h' => 'Welche Teile wir fertigen können',
@@ -197,8 +197,8 @@ return [
         'nav' => 'Progresszív sajtolás',
         'title' => 'Progresszív sajtolás lemezszalagból',
         'lead' => 'Sorozatgyártású fémalkatrészek egyetlen, többállomásos szerszámban: a szalag minden préslöketnél egy lépéssel előrehalad, a kész alkatrész az utolsó állomáson válik le.',
-        'meta_title' => 'Progresszív sajtolás Romániában – sorozatgyártott sajtolt alkatrészek | ARGENTO GROUP',
-        'meta_description' => 'Progresszív sajtolás lemezszalagból: milyen alkatrészek gyárthatók, milyen adatokat küldjön ajánlatkéréshez, és hogyan validáljuk az alkatrészt a sorozatgyártás előtt. Küldje el rajzát elemzésre.',
+        'meta_title' => 'Progresszív sajtolás Romániában | ARGENTO GROUP',
+        'meta_description' => 'Progresszív sajtolás lemezszalagból: milyen alkatrészek gyárthatók, milyen adatokat küldjön ajánlatkéréshez, és hogyan validáljuk az alkatrészt a sorozatgyártás előtt.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen alkatrészeket gyárthatunk',
@@ -256,8 +256,8 @@ return [
         'nav' => 'Прогресивно щанцоване',
         'title' => 'Прогресивно щанцоване от ламаринена лента',
         'lead' => 'Серийни метални детайли, изработени в един инструмент с няколко позиции: лентата напредва с една стъпка при всеки ход на пресата, а готовият детайл излиза от последната позиция.',
-        'meta_title' => 'Прогресивно щанцоване в Румъния – серийни щанцовани детайли | ARGENTO GROUP',
-        'meta_description' => 'Прогресивно щанцоване от лента: кои детайли са подходящи, какви данни да изпратите за оферта и как детайлът се валидира преди серийното производство. Изпратете чертежа си.',
+        'meta_title' => 'Прогресивно щанцоване в Румъния | ARGENTO GROUP',
+        'meta_description' => 'Прогресивно щанцоване от лента: кои детайли са подходящи, какви данни да изпратите за оферта и как детайлът се валидира преди серийното производство.',
         'answers' => [
             'parts' => [
                 'h' => 'Какви детайли можем да произвеждаме',
@@ -315,8 +315,8 @@ return [
         'nav' => 'Tranciatura con stampo progressivo',
         'title' => 'Tranciatura con stampo progressivo da nastro di lamiera',
         'lead' => 'Componenti metallici in serie realizzati in un unico stampo a più stazioni: il nastro avanza di un passo a ogni corsa della pressa e il pezzo finito esce dall’ultima stazione.',
-        'meta_title' => 'Tranciatura con stampo progressivo – pezzi tranciati in serie | ARGENTO GROUP',
-        'meta_description' => 'Tranciatura con stampo progressivo da nastro: quali pezzi si possono produrre, quali dati inviare per un’offerta e come il pezzo viene validato prima della serie. Ci invii il disegno per l’analisi.',
+        'meta_title' => 'Tranciatura con stampo progressivo in Romania | ARGENTO GROUP',
+        'meta_description' => 'Tranciatura con stampo progressivo da nastro: quali pezzi si possono produrre, quali dati inviare per un’offerta e come il pezzo viene validato prima della serie.',
         'answers' => [
             'parts' => [
                 'h' => 'Quali pezzi si possono produrre',
@@ -374,8 +374,8 @@ return [
         'nav' => 'Découpage en outil à suivre',
         'title' => 'Découpage-emboutissage en outil à suivre, à partir de bande',
         'lead' => 'Des pièces métalliques de série réalisées dans un seul outil à plusieurs postes : la bande avance d’un pas à chaque course de la presse et la pièce finie sort du dernier poste.',
-        'meta_title' => 'Découpage en outil à suivre en Roumanie – pièces découpées en série | ARGENTO GROUP',
-        'meta_description' => 'Découpage-emboutissage en outil à suivre à partir de bande : quelles pièces s’y prêtent, quelles données envoyer pour un devis et comment la pièce est validée avant la série. Envoyez votre plan.',
+        'meta_title' => 'Découpage en outil à suivre en Roumanie | ARGENTO GROUP',
+        'meta_description' => 'Découpage en outil à suivre à partir de bande : quelles pièces s’y prêtent, quelles données envoyer pour un devis et comment la pièce est validée avant la série.',
         'answers' => [
             'parts' => [
                 'h' => 'Quelles pièces nous pouvons produire',

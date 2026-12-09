@@ -175,8 +175,8 @@ return [
         'nav' => 'Galvanikus horganyzás',
         'title' => 'Gyengén savas galvanikus horganyzás, függesztve és dobban',
         'lead' => 'Korrózióvédelem acélalkatrészeken, szabályozott cinkréteg-leválasztással. Az eljárást az ARGENTO GROUP végzi Marosvásárhelyen (Târgu Mureș), automatizált soron, passziválással, kis alkatrészeknél top coat bevonattal.',
-        'meta_title' => 'Gyengén savas galvanikus horganyzás, Marosvásárhely (Târgu Mureș) | ARGENTO GROUP',
-        'meta_description' => 'Gyengén savas galvanikus horganyzás az ARGENTO GROUP-nál, Marosvásárhelyen (Târgu Mureș): függesztve vagy dobban, passziválás és top coat. Milyen adatokat küldjön az ajánlatkéréshez.',
+        'meta_title' => 'Gyengén savas galvanikus horganyzás, Marosvásárhely | ARGENTO GROUP',
+        'meta_description' => 'Gyengén savas galvanikus horganyzás az ARGENTO GROUP-nál, Marosvásárhelyen (Târgu Mureș): függesztve vagy dobban, passziválás és top coat.',
         'answers' => [
             'parts' => [
                 'h' => 'Milyen alkatrészek horganyozhatók, és hogyan',

@@ -160,52 +160,6 @@ export const NouAcasa: React.FC = () => (
   />
 );
 
-/* 6 ─ Tehnologii */
-export const Tehnologii: React.FC = () => (
-  <Split
-    left={
-      <>
-        <Kicker>Tehnologii</Kicker>
-        <Title size={104}>FIECARE PROCES, EXPLICAT TEHNIC</Title>
-        <Bullets
-          start={34}
-          gap={32}
-          items={[
-            "6 pagini de tehnologie: ce piese, pentru ce aplicații, în ce limite, cum se verifică",
-            "Demonstrația ștanțării progresive, etapă cu etapă",
-            "Ilustrații animate acolo unde nu există fotografii",
-            "Fotografiile reale ale grupului, preluate de pe site-ul vechi",
-          ]}
-        />
-      </>
-    }
-    right={<BrowserIn src="nou/nou-stantare.jpg" url="argento-group.com/tehnologii/stantare-progresiva" width={1040} height={760} imgW={1440} imgH={5791} scrollTo={0.2} />}
-  />
-);
-
-/* 7 ─ Cererea de ofertă */
-export const Cerere: React.FC = () => (
-  <Split
-    left={
-      <>
-        <Kicker>Cerere de ofertă</Kicker>
-        <Title size={104}>DE LA DESEN LA OFERTĂ, ÎN CÂȚIVA PAȘI</Title>
-        <Bullets
-          start={34}
-          gap={32}
-          items={[
-            "Două intrări: „am un desen” sau „am nevoie de proiectare”",
-            "Fișiere STEP, DXF și PDF atașate direct la cerere",
-            "Cererea ajunge la compania responsabilă din grup",
-            "Confirmare automată, în limba clientului",
-          ]}
-        />
-      </>
-    }
-    right={<BrowserIn src="nou/nou-oferta.jpg" url="argento-group.com/solicita-oferta" width={1040} height={760} imgW={1440} imgH={2320} scrollTo={0.35} />}
-  />
-);
-
 /* 8 ─ Limbi */
 export const Limbi: React.FC = () => {
   const frame = useCurrentFrame();
@@ -284,53 +238,6 @@ export const Mobil: React.FC = () => {
         </div>
       }
     />
-  );
-};
-
-/* 10 ─ Administrare */
-export const Admin: React.FC = () => {
-  const frame = useCurrentFrame();
-  const tiles = [
-    ["admin/admin-cereri.jpg", "Cereri de ofertă, cu responsabil și export"],
-    ["admin/admin-oferte.jpg", "Oferte cu calculator, revizii și PDF"],
-    ["admin/admin-tarife.jpg", "Tarife versionate, cu aprobare"],
-    ["admin/admin-prospectare.jpg", "Prospectare cu dovezi și scor explicat"],
-    ["admin/admin-afirmatii.jpg", "Registrul afirmațiilor tehnice"],
-    ["admin/admin-actualizari.jpg", "Actualizări semnate digital"],
-  ];
-  return (
-    <AbsoluteFill>
-      <Backdrop />
-      <AbsoluteFill style={{ padding: "80px 110px", gap: 40 }}>
-        <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
-          <Kicker>În spatele site-ului</Kicker>
-          <Title size={104}>UN PANOU DE LUCRU, NU DOAR UN SITE</Title>
-        </div>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 30, flex: 1 }}>
-          {tiles.map(([src, label], i) => {
-            const d = 28 + i * 12;
-            return (
-              <div key={src} style={{ display: "flex", flexDirection: "column", gap: 12, ...fadeUp(frame, d) }}>
-                <div style={{ borderRadius: 10, overflow: "hidden", boxShadow: "0 24px 50px rgba(0,0,0,.5)", aspectRatio: "16 / 9" }}>
-                  <Img
-                    src={staticFile(src)}
-                    style={{
-                      width: "100%",
-                      scale: interpolate(frame, [d, d + 200], [1, 1.08], clamp),
-                      transformOrigin: "30% 20%",
-                    }}
-                  />
-                </div>
-                <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-                  <div style={{ width: 10, height: 10, background: C.yellow, rotate: "45deg" }} />
-                  <div style={{ fontFamily: TEXT, fontWeight: 600, fontSize: 27, color: C.white }}>{label}</div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      </AbsoluteFill>
-    </AbsoluteFill>
   );
 };
 

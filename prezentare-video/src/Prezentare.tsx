@@ -3,47 +3,54 @@ import { linearTiming, TransitionPresentation, TransitionSeries } from "@remotio
 import { fade } from "@remotion/transitions/fade";
 import { slide } from "@remotion/transitions/slide";
 import { wipe } from "@remotion/transitions/wipe";
-import { Acum, Admin, Cerere, Cifre, Intro, Limbi, Mobil, NouAcasa, Outro, Paritate, Tehnologii, VechiAcasa, VechiPagini } from "./scenes/Scenes";
+import { Audio } from "@remotion/media";
+import { interpolate, staticFile, useVideoConfig } from "remotion";
+import timeline from "./timeline.json";
+import { Acum, Cifre, Intro, Limbi, Mobil, NouAcasa, Outro, Paritate, VechiAcasa, VechiPagini } from "./scenes/Scenes";
+import {
+  Campanii, CapClienti, CapPanou, CapViitor, Cerere, Continut, Google, Harta, Oferta, Panou, Piese, Prospectare, Resurse, Siguranta, Tehnologii, Viitor,
+} from "./scenes/Parti";
 
-export const T = 15; // durata unei tranziții, în cadre
+export const COMPONENTS: Record<string, React.FC> = {
+  intro: Intro, "vechi-acasa": VechiAcasa, "vechi-pagini": VechiPagini, acum: Acum, "ce-este": NouAcasa, harta: Harta,
+  tehnologii: Tehnologii, piese: Piese, resurse: Resurse, cerere: Cerere, limbi: Limbi, mobil: Mobil,
+  "cap-panou": CapPanou, panou: Panou, oferta: Oferta, "cap-clienti": CapClienti, prospectare: Prospectare, campanii: Campanii,
+  continut: Continut, google: Google, siguranta: Siguranta, cifre: Cifre, paritate: Paritate, "cap-viitor": CapViitor, viitor: Viitor, outro: Outro,
+};
 
-export const SCENES: [string, React.FC, number][] = [
-  ["Deschidere", Intro, 150],
-  ["Ce a fost", VechiAcasa, 390],
-  ["Paginile vechi", VechiPagini, 300],
-  ["Acum", Acum, 75],
-  ["Ce este", NouAcasa, 390],
-  ["Tehnologii", Tehnologii, 360],
-  ["Cerere de ofertă", Cerere, 360],
-  ["Limbi", Limbi, 300],
-  ["Mobil", Mobil, 300],
-  ["Administrare", Admin, 420],
-  ["Cifre", Cifre, 300],
-  ["Paritate", Paritate, 360],
-  ["Încheiere", Outro, 180],
-];
-
-export const TOTAL = SCENES.reduce((s, [, , d]) => s + d, 0) - T * (SCENES.length - 1);
+export const T = timeline.transition;
+export const SCENES = timeline.scenes;
+export const TOTAL = SCENES.reduce((s, x) => s + x.frames, 0) - T * (SCENES.length - 1);
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
-const presentation = (i: number): TransitionPresentation<any> => {
-  if (i === 2 || i === 3) return fade(); // intrarea în „ACUM” are propriul efect
+const presentation = (id: string, i: number): TransitionPresentation<any> => {
+  if (id === "acum" || id.startsWith("cap-")) return fade(); // cartea de capitol are propriul efect
   if (i % 3 === 0) return wipe({ direction: "from-left" });
   if (i % 3 === 1) return slide({ direction: "from-right" });
   return fade();
 };
 
-export const Prezentare: React.FC = () => (
-  <TransitionSeries>
-    {SCENES.flatMap(([name, Scene, d], i) => {
-      const seq = (
-        <TransitionSeries.Sequence key={name} name={name} durationInFrames={d}>
-          <Scene />
-        </TransitionSeries.Sequence>
-      );
-      return i === 0
-        ? [seq]
-        : [<TransitionSeries.Transition key={name + "-t"} presentation={presentation(i)} timing={linearTiming({ durationInFrames: T })} />, seq];
-    })}
-  </TransitionSeries>
-);
+export const Prezentare: React.FC = () => {
+  const { durationInFrames, fps } = useVideoConfig();
+  return (
+    <>
+      <TransitionSeries>
+        {SCENES.flatMap((s, i) => {
+          const Scene = COMPONENTS[s.id];
+          const seq = (
+            <TransitionSeries.Sequence key={s.id} name={s.name} durationInFrames={s.frames}>
+              <Scene />
+            </TransitionSeries.Sequence>
+          );
+          return i === 0
+            ? [seq]
+            : [<TransitionSeries.Transition key={s.id + "-t"} presentation={presentation(s.id, i)} timing={linearTiming({ durationInFrames: T })} />, seq];
+        })}
+      </TransitionSeries>
+      <Audio
+        src={staticFile("audio/muzica.wav")}
+        volume={(f) => interpolate(f, [0, fps, durationInFrames - 2 * fps, durationInFrames], [0, 0.85, 0.85, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
+      />
+    </>
+  );
+};

@@ -1,0 +1,140 @@
+{
+  "fps": 30,
+  "transition": 15,
+  "scenes": [
+    {
+      "id": "intro",
+      "name": "Deschidere",
+      "frames": 150
+    },
+    {
+      "id": "vechi-acasa",
+      "name": "Ce a fost",
+      "frames": 390
+    },
+    {
+      "id": "vechi-pagini",
+      "name": "Paginile vechi",
+      "frames": 300
+    },
+    {
+      "id": "acum",
+      "name": "Acum",
+      "frames": 75,
+      "accent": true
+    },
+    {
+      "id": "ce-este",
+      "name": "Ce este",
+      "frames": 390
+    },
+    {
+      "id": "harta",
+      "name": "Harta site-ului",
+      "frames": 450
+    },
+    {
+      "id": "tehnologii",
+      "name": "Tehnologii",
+      "frames": 435
+    },
+    {
+      "id": "piese",
+      "name": "Piese și aplicații",
+      "frames": 435
+    },
+    {
+      "id": "resurse",
+      "name": "Resurse tehnice",
+      "frames": 435
+    },
+    {
+      "id": "cerere",
+      "name": "Cererea de ofertă",
+      "frames": 780
+    },
+    {
+      "id": "limbi",
+      "name": "Limbi",
+      "frames": 300
+    },
+    {
+      "id": "mobil",
+      "name": "Mobil",
+      "frames": 300
+    },
+    {
+      "id": "cap-panou",
+      "name": "Capitol: panoul",
+      "frames": 120,
+      "accent": true
+    },
+    {
+      "id": "panou",
+      "name": "Panoul principal",
+      "frames": 435
+    },
+    {
+      "id": "oferta",
+      "name": "De la cerere la ofertă",
+      "frames": 750
+    },
+    {
+      "id": "cap-clienti",
+      "name": "Capitol: clienți noi",
+      "frames": 120,
+      "accent": true
+    },
+    {
+      "id": "prospectare",
+      "name": "Cum găsim clienți",
+      "frames": 710
+    },
+    {
+      "id": "campanii",
+      "name": "Cum propunem colaborarea",
+      "frames": 790
+    },
+    {
+      "id": "continut",
+      "name": "Conținut",
+      "frames": 480
+    },
+    {
+      "id": "google",
+      "name": "Google și AI",
+      "frames": 380
+    },
+    {
+      "id": "siguranta",
+      "name": "Siguranță",
+      "frames": 480
+    },
+    {
+      "id": "cifre",
+      "name": "Cifre",
+      "frames": 300
+    },
+    {
+      "id": "paritate",
+      "name": "Paritate",
+      "frames": 360
+    },
+    {
+      "id": "cap-viitor",
+      "name": "Capitol: ce urmează",
+      "frames": 120,
+      "accent": true
+    },
+    {
+      "id": "viitor",
+      "name": "Ce mai putem face",
+      "frames": 720
+    },
+    {
+      "id": "outro",
+      "name": "Încheiere",
+      "frames": 210
+    }
+  ]
+}

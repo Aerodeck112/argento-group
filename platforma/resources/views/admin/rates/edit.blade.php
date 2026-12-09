@@ -21,7 +21,7 @@
         <div class="field"><label for="zk">Zincare ({{ $c->currency }}/kg)</label><input class="input" type="number" step="any" min="0" id="zk" name="zinc_per_kg" value="{{ old('zinc_per_kg', $r['zinc']['per_kg'] ?? 0) }}" @disabled(! $ed)></div>
         <div class="field"><label for="zm">Zincare, minim pe lot ({{ $c->currency }})</label><input class="input" type="number" step="any" min="0" id="zm" name="zinc_min_lot" value="{{ old('zinc_min_lot', $r['zinc']['min_lot'] ?? 0) }}" @disabled(! $ed)></div>
         <div class="field"><label for="mp">Marjă piese (%)</label><input class="input" type="number" step="any" min="0" id="mp" name="margin_percent" value="{{ old('margin_percent', $r['margin_percent'] ?? 0) }}" @disabled(! $ed)></div>
-        <div class="field"><label for="tm">Marjă sculă (%)</label><input class="input" type="number" step="any" min="0" id="tm" name="tool_margin_percent" value="{{ old('tool_margin_percent', $r['tool_margin_percent'] ?? 0) }}" @disabled(! $ed)></div>
+        <div class="field"><label for="tm">Marjă ștanță (%)</label><input class="input" type="number" step="any" min="0" id="tm" name="tool_margin_percent" value="{{ old('tool_margin_percent', $r['tool_margin_percent'] ?? 0) }}" @disabled(! $ed)></div>
     </div>
     <div class="field"><label for="materials">Materiale: <code>cheie | denumire standard | densitate kg/dm³ | preț {{ $c->currency }}/kg</code>, câte unul pe rând. Denumirea apare în PDF în orice limbă: folosiți marca standardizată (de ex. DC01 (EN 10130)), nu text în română.</label><textarea class="textarea" id="materials" name="materials" rows="7" style="font-family:monospace" @disabled(! $ed)>{{ old('materials', $mats) }}</textarea></div>
     <div class="grid" style="grid-template-columns:1fr 1fr">

@@ -1,6 +1,6 @@
 <svg viewBox="0 0 480 360" @if ($label) role="img" aria-label="{{ $label }}" @else aria-hidden="true" @endif>
     @include('illus._grid')
-    {{-- stânga: tăiere laser – capul parcurge conturul, fără sculă --}}
+    {{-- stânga: tăiere laser – capul parcurge conturul, fără ștanță --}}
     <rect class="il-part" x="24" y="226" width="196" height="84"/>
     <path class="il-fine" d="M54 248H190V292H54Z M100 270m-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"/>
     <path class="il-move il-toolpath" d="M54 248H190V292H54Z"/>

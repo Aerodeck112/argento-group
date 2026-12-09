@@ -25,7 +25,7 @@ return [
         'slug' => 'electroeroziune',
         'nav' => 'Electroeroziune',
         'title' => 'Electroeroziune cu fir și cu electrod',
-        'lead' => 'Prelucrare prin descărcări electrice controlate, fără contact mecanic între sculă și piesă: pentru materiale dure, contururi complexe și componente de ștanțe și matrițe. Lucrarea se execută în ARGENTO GROUP.',
+        'lead' => 'Prelucrare prin descărcări electrice controlate, fără contact mecanic între electrod și piesă: pentru materiale dure, contururi complexe și componente de ștanțe și matrițe. Lucrarea se execută în ARGENTO GROUP.',
         'meta_title' => 'Electroeroziune cu fir și cu electrod | ARGENTO GROUP',
         'meta_description' => 'Electroeroziune cu fir și cu electrod în ARGENTO GROUP: ce repere se pretează, ce decide fezabilitatea și ce date trimiteți pentru ofertă.',
         'answers' => [
@@ -35,7 +35,7 @@ return [
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
-                'body' => 'Componente pentru ștanțe și matrițe de deformare la rece (plăci active, poansoane, inserții), scule și dispozitive, repere din materiale dure sau tratate termic, piese unicat și serii mici cu contururi complexe.',
+                'body' => 'Componente pentru ștanțe și matrițe de deformare la rece (plăci active, poansoane, inserții), ștanțe, matrițe și dispozitive, repere din materiale dure sau tratate termic, piese unicat și serii mici cu contururi complexe.',
                 'note' => 'Experiența demonstrată, cu proiecte și clienți, apare separat, în pagina Proiecte, doar cu acordul clienților.',
             ],
             'limits' => [

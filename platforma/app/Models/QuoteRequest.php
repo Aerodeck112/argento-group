@@ -47,7 +47,7 @@ class QuoteRequest extends Model
         'piese_ambutisate' => 'Piese ambutisate',
         'subansamble_sudate' => 'Subansamble și construcții sudate',
         'piese_prelucrate' => 'Piese prelucrate mecanic',
-        'scula' => 'Ștanță / matriță (sculă)',
+        'scula' => 'Ștanță / matriță',
         'piese_de_zincat' => 'Piese existente, doar pentru zincare',
         'altele' => 'Altele / nu știu',
     ];

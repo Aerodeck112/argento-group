@@ -67,7 +67,7 @@ class GroupSeeder extends Seeder
             'website' => 'https://fepo.ro/', 'rfq_email' => self::INBOX, 'phone' => null,
             'is_published' => true, 'in_hub' => true, 'sort' => 20,
             'i18n' => [
-                'ro' => ['role' => 'Proiectare și producție de ștanțe', 'summary' => 'Proiectează și produce ștanțele progresive și sculele de deformare la rece cu care se fabrică piesele grupului.'],
+                'ro' => ['role' => 'Proiectare și producție de ștanțe', 'summary' => 'Proiectează și produce ștanțele progresive și matrițele de deformare la rece cu care se fabrică piesele grupului.'],
                 'en' => ['role' => 'Stamping die design and manufacture', 'summary' => 'Designs and builds the progressive stamping dies and cold-forming tools used to make the group\'s parts.'],
                 'de' => ['role' => 'Konstruktion und Bau von Stanzwerkzeugen', 'summary' => 'Konstruiert und baut die Folgeverbundwerkzeuge und Kaltumformwerkzeuge, mit denen die Teile der Gruppe gefertigt werden.'],
                 'hu' => ['role' => 'Sajtolószerszámok tervezése és gyártása', 'summary' => 'Megtervezi és legyártja azokat a progresszív sajtolószerszámokat és hidegalakító szerszámokat, amelyekkel a csoport alkatrészei készülnek.'],

@@ -498,7 +498,7 @@ return [
                 'items' => [
                     ['title' => 'Tranciatura o taglio laser?', 'text' => 'Volume, geometria e il momento giusto per uno stampo dedicato.', 'url' => '{page:ghid-stantare-laser}', 'label' => 'Legga la guida', 'illus' => 'laser-stamp'],
                     ['title' => 'Preparare il disegno per l’offerta', 'text' => 'Quali file e quali dati inviare per ricevere l’offerta rapidamente.', 'url' => '{page:ghid-desen}', 'label' => 'Legga la guida', 'illus' => 'drawing'],
-                    ['title' => 'Il costo dello stampo rispetto alla serie', 'text' => 'Come si ammortizza lo stampo e da quale volume diventa più conveniente.', 'url' => '{page:ghid-cost-scula}', 'label' => 'Legga la guida', 'illus' => 'cost-curve'],
+                    ['title' => 'Il costo dello stampo rispetto alla serie', 'text' => 'Come si ammortizza lo stampo e da quale volume diventa più conveniente.', 'url' => '{page:ghid-cost-stanta}', 'label' => 'Legga la guida', 'illus' => 'cost-curve'],
                     ['title' => 'Specificare la zincatura', 'text' => 'Spessore dello strato, passivazione e pezzi che richiedono attenzione.', 'url' => '{page:ghid-zincare}', 'label' => 'Legga la guida', 'illus' => 'zinc-layer'],
                 ],
             ]],
@@ -576,7 +576,7 @@ return [
             ]],
             ['text', [
                 'heading' => 'Il percorso misto',
-                'body' => "Un percorso frequente: la preserie si realizza con taglio laser e piegatura mentre il disegno viene validato; lo stampo progressivo si costruisce dopo il congelamento del disegno. È importante progettare il pezzo fin dall’inizio in modo che possa essere tranciato senza riprogettazione: raggi di piegatura realistici, distanze sufficienti tra fori e bordi, nessuno spigolo interno vivo.\n\nNell’offerta Le indichiamo il percorso che consigliamo e su che cosa si basa la raccomandazione. I costi si confrontano nella guida [Il costo dello stampo rispetto alla serie]({page:ghid-cost-scula}).",
+                'body' => "Un percorso frequente: la preserie si realizza con taglio laser e piegatura mentre il disegno viene validato; lo stampo progressivo si costruisce dopo il congelamento del disegno. È importante progettare il pezzo fin dall’inizio in modo che possa essere tranciato senza riprogettazione: raggi di piegatura realistici, distanze sufficienti tra fori e bordi, nessuno spigolo interno vivo.\n\nNell’offerta Le indichiamo il percorso che consigliamo e su che cosa si basa la raccomandazione. I costi si confrontano nella guida [Il costo dello stampo rispetto alla serie]({page:ghid-cost-stanta}).",
             ]],
             ['cta', [
                 'heading' => 'Non sa quale processo è adatto?',
@@ -640,7 +640,7 @@ return [
         ],
     ],
 
-    'ghid-cost-scula' => [
+    'ghid-cost-stanta' => [
         'template' => 'standard',
         'title' => 'Il costo dello stampo rispetto alla serie',
         'nav' => 'Costo dello stampo',

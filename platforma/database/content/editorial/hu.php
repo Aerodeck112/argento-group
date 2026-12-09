@@ -497,7 +497,7 @@ return [
                 'items' => [
                     ['title' => 'Sajtolás vagy lézervágás?', 'text' => 'A mennyiség, a geometria és az egyedi szerszám megfelelő időpontja.', 'url' => '{page:ghid-stantare-laser}', 'label' => 'Az útmutató megnyitása', 'illus' => 'laser-stamp'],
                     ['title' => 'A rajz előkészítése ajánlatkéréshez', 'text' => 'Milyen fájlokat és adatokat küldjön, hogy gyorsan megkapja az ajánlatot.', 'url' => '{page:ghid-desen}', 'label' => 'Az útmutató megnyitása', 'illus' => 'drawing'],
-                    ['title' => 'Szerszámköltség és darabszám', 'text' => 'Hogyan térül meg a sajtolószerszám, és milyen mennyiségtől olcsóbb.', 'url' => '{page:ghid-cost-scula}', 'label' => 'Az útmutató megnyitása', 'illus' => 'cost-curve'],
+                    ['title' => 'Szerszámköltség és darabszám', 'text' => 'Hogyan térül meg a sajtolószerszám, és milyen mennyiségtől olcsóbb.', 'url' => '{page:ghid-cost-stanta}', 'label' => 'Az útmutató megnyitása', 'illus' => 'cost-curve'],
                     ['title' => 'A horganyzás előírása', 'text' => 'Rétegvastagság, passziválás és a különös figyelmet igénylő alkatrészek.', 'url' => '{page:ghid-zincare}', 'label' => 'Az útmutató megnyitása', 'illus' => 'zinc-layer'],
                 ],
             ]],
@@ -575,7 +575,7 @@ return [
             ]],
             ['text', [
                 'heading' => 'Vegyes útvonal',
-                'body' => "Gyakori útvonal: a nullszéria lézervágással és hajlítással készül, amíg a rajzot validálják; a progresszív sajtolószerszám a rajz véglegesítése után épül meg. Fontos, hogy az alkatrészt már az elején úgy tervezze, hogy újratervezés nélkül sajtolható legyen: reális hajlítási sugarak, elegendő távolság a furatok és a szélek között, éles belső sarkok nélkül.\n\nAz ajánlatban megírjuk, melyik útvonalat javasoljuk, és mire alapozzuk a javaslatot. A költségeket a [Szerszámköltség és darabszám]({page:ghid-cost-scula}) útmutató hasonlítja össze.",
+                'body' => "Gyakori útvonal: a nullszéria lézervágással és hajlítással készül, amíg a rajzot validálják; a progresszív sajtolószerszám a rajz véglegesítése után épül meg. Fontos, hogy az alkatrészt már az elején úgy tervezze, hogy újratervezés nélkül sajtolható legyen: reális hajlítási sugarak, elegendő távolság a furatok és a szélek között, éles belső sarkok nélkül.\n\nAz ajánlatban megírjuk, melyik útvonalat javasoljuk, és mire alapozzuk a javaslatot. A költségeket a [Szerszámköltség és darabszám]({page:ghid-cost-stanta}) útmutató hasonlítja össze.",
             ]],
             ['cta', [
                 'heading' => 'Nem tudja, melyik eljárás a megfelelő?',
@@ -639,7 +639,7 @@ return [
         ],
     ],
 
-    'ghid-cost-scula' => [
+    'ghid-cost-stanta' => [
         'template' => 'standard',
         'title' => 'Szerszámköltség és darabszám',
         'nav' => 'Szerszámköltség',

@@ -500,7 +500,7 @@ return [
                 'items' => [
                     ['title' => 'Stamping or laser cutting?', 'text' => 'Volume, geometry and the right moment for a dedicated tool.', 'url' => '{page:ghid-stantare-laser}', 'label' => 'Read the guide', 'illus' => 'laser-stamp'],
                     ['title' => 'Preparing your drawing for a quotation', 'text' => 'Which files and data to send so that the quotation arrives quickly.', 'url' => '{page:ghid-desen}', 'label' => 'Read the guide', 'illus' => 'drawing'],
-                    ['title' => 'Tooling cost versus volume', 'text' => 'How the die is amortised and from what volume it becomes cheaper.', 'url' => '{page:ghid-cost-scula}', 'label' => 'Read the guide', 'illus' => 'cost-curve'],
+                    ['title' => 'Tooling cost versus volume', 'text' => 'How the die is amortised and from what volume it becomes cheaper.', 'url' => '{page:ghid-cost-stanta}', 'label' => 'Read the guide', 'illus' => 'cost-curve'],
                     ['title' => 'Specifying zinc plating', 'text' => 'Layer thickness, passivation and the parts that need attention.', 'url' => '{page:ghid-zincare}', 'label' => 'Read the guide', 'illus' => 'zinc-layer'],
                 ],
             ]],
@@ -578,7 +578,7 @@ return [
             ]],
             ['text', [
                 'heading' => 'The mixed route',
-                'body' => "A common route: the pre-series is made by laser cutting and bending while the drawing is being validated; the progressive die is built once the drawing is frozen. It pays to design the part from the start so that it can be stamped without redesign: realistic bend radii, sufficient distances between holes and edges, no sharp internal corners.\n\nIn the quotation we tell you which route we recommend and what the recommendation is based on. Costs are compared in the guide [Tooling cost versus volume]({page:ghid-cost-scula}).",
+                'body' => "A common route: the pre-series is made by laser cutting and bending while the drawing is being validated; the progressive die is built once the drawing is frozen. It pays to design the part from the start so that it can be stamped without redesign: realistic bend radii, sufficient distances between holes and edges, no sharp internal corners.\n\nIn the quotation we tell you which route we recommend and what the recommendation is based on. Costs are compared in the guide [Tooling cost versus volume]({page:ghid-cost-stanta}).",
             ]],
             ['cta', [
                 'heading' => 'Not sure which process fits?',
@@ -642,7 +642,7 @@ return [
         ],
     ],
 
-    'ghid-cost-scula' => [
+    'ghid-cost-stanta' => [
         'template' => 'standard',
         'title' => 'Tooling cost versus volume',
         'nav' => 'Tooling cost',

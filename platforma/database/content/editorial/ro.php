@@ -24,7 +24,7 @@ return [
                 'heading' => 'Cum alegem procesul',
                 'intro' => 'Nu pornim de la utilaj, ci de la piesă. Trei întrebări decid traseul:',
                 'items' => [
-                    ['title' => 'Cât de mare este seria?', 'text' => 'Volumul anual și durata proiectului arată dacă merită o sculă dedicată sau dacă piesa se face mai ieftin fără sculă.'],
+                    ['title' => 'Cât de mare este seria?', 'text' => 'Volumul anual și durata proiectului arată dacă merită o ștanță dedicată sau dacă piesa se face mai ieftin fără ștanță.'],
                     ['title' => 'Ce formă are piesa?', 'text' => 'Îndoirile, ambutisările, nervurile și găurile dese se fac eficient în aceeași ștanță progresivă. Formele de revoluție și cavitățile precise merg la prelucrări prin așchiere sau electroeroziune.'],
                     ['title' => 'Unde lucrează piesa?', 'text' => 'Mediul de utilizare decide finisajul. Zincarea se planifică de la început: gabaritul, modul de agățare și scurgerea soluției depind de geometrie.'],
                 ],
@@ -44,7 +44,7 @@ return [
         'template' => 'standard',
         'title' => 'Un singur partener pentru tot traseul piesei',
         'nav' => 'Grup',
-        'lead' => 'ARGENTO GROUP reunește trei companii din județul Mureș: Grup Simex, FEPO și ELGAROM. Proiectarea sculei, producția piesei și zincarea se fac în același grup, cu un singur punct de contact.',
+        'lead' => 'ARGENTO GROUP reunește trei companii din județul Mureș: Grup Simex, FEPO și ELGAROM. Proiectarea ștanței, producția piesei și zincarea se fac în același grup, cu un singur punct de contact.',
         'meta_title' => 'Grupul: Grup Simex, FEPO și ELGAROM | ARGENTO GROUP',
         'meta_description' => 'ARGENTO GROUP reunește Grup Simex, FEPO și ELGAROM: proiectarea ștanțelor, ștanțare și prelucrări, zincare electrolitică. O singură cerere, un singur contact.',
         'sections' => [
@@ -52,7 +52,7 @@ return [
                 'heading' => 'Cine face ce',
                 'intro' => 'Fiecare reper trece prin companiile grupului în ordinea procesului. Pentru dumneavoastră rămân o singură cerere și un singur interlocutor.',
                 'items' => [
-                    ['company' => 'fepo', 'title' => 'Proiectează și produce ștanța', 'text' => 'Dispunerea piesei în bandă, construcția sculei, proba și corecțiile, pentru fiecare reper nou.'],
+                    ['company' => 'fepo', 'title' => 'Proiectează și produce ștanța', 'text' => 'Dispunerea piesei în bandă, construcția ștanței, proba și corecțiile, pentru fiecare reper nou.'],
                     ['company' => 'grup-simex', 'title' => 'Ștanțează și prelucrează', 'text' => 'Ștanțare progresivă în serie, strunjire, frezare și electroeroziune.'],
                     ['company' => 'elgarom', 'title' => 'Zincuiește', 'text' => 'Zincare electrolitică slab acidă, pe dispozitive sau în tamburi, cu pasivare.'],
                 ],
@@ -63,7 +63,7 @@ return [
                 'intro' => '',
                 'items' => [
                     ['title' => 'Grup Simex', 'text' => 'Compania de bază a grupului: ștanțare progresivă, producție de piese, strunjire, frezare și electroeroziune.', 'url' => '{page:grup-simex}', 'label' => 'Profilul companiei', 'illus' => 'icon-press'],
-                    ['title' => 'FEPO', 'text' => 'Proiectează și produce ștanțele progresive și sculele de deformare la rece ale grupului.', 'url' => '{page:fepo}', 'label' => 'Profilul companiei', 'illus' => 'icon-die'],
+                    ['title' => 'FEPO', 'text' => 'Proiectează și produce ștanțele progresive și matrițele de deformare la rece ale grupului.', 'url' => '{page:fepo}', 'label' => 'Profilul companiei', 'illus' => 'icon-die'],
                     ['title' => 'ELGAROM', 'text' => 'Linia de zincare electrolitică a grupului, în Târgu Mureș, cu laborator chimic propriu.', 'url' => '{page:elgarom}', 'label' => 'Profilul companiei', 'illus' => 'icon-bath'],
                 ],
             ]],
@@ -72,7 +72,7 @@ return [
                 'intro' => '',
                 'items' => [
                     ['title' => 'O singură cerere', 'text' => 'Trimiteți desenul o dată. Cererea ajunge la compania responsabilă de procesul principal, iar celelalte se implică intern.'],
-                    ['title' => 'Un răspuns tehnic complet', 'text' => 'Scula, producția și finisajul se analizează împreună, nu pe rând, iar oferta le cuprinde pe toate.'],
+                    ['title' => 'Un răspuns tehnic complet', 'text' => 'Ștanța, producția și finisajul se analizează împreună, nu pe rând, iar oferta le cuprinde pe toate.'],
                     ['title' => 'Valori verificate', 'text' => 'Capacitățile publicate provin dintr-un registru intern, cu sursă, responsabil și dată de revizie.'],
                     ['title' => 'Desene protejate', 'text' => 'Fișierele se folosesc doar pentru analiză și ofertă. La cerere, semnăm întâi un acord de confidențialitate.'],
                 ],
@@ -120,14 +120,14 @@ return [
         'template' => 'standard',
         'title' => 'FEPO',
         'nav' => 'FEPO',
-        'lead' => 'Proiectarea și producția ștanțelor progresive și a sculelor de deformare la rece din ARGENTO GROUP.',
+        'lead' => 'Proiectarea și producția ștanțelor progresive și a matrițelor de deformare la rece din ARGENTO GROUP.',
         'meta_title' => 'FEPO: proiectare și producție de ștanțe | ARGENTO GROUP',
-        'meta_description' => 'FEPO proiectează și produce ștanțele progresive și sculele de deformare la rece ale ARGENTO GROUP: dispunere în bandă, proiectare 3D, execuție și probă.',
+        'meta_description' => 'FEPO proiectează și produce ștanțele progresive și matrițele de deformare la rece ale ARGENTO GROUP: dispunere în bandă, proiectare 3D, execuție și probă.',
         'sections' => [
             ['company', [
                 'heading' => '',
                 'company' => 'fepo',
-                'body' => "FEPO proiectează și produce ștanțele progresive și celelalte scule de deformare la rece cu care se fabrică piesele grupului. Pentru fiecare reper nou, traseul este același: analiza piesei, dispunerea în bandă, proiectarea 3D a sculei, execuția, proba și corecțiile, până la lotul de probă aprobat de client.\n\nSculele FEPO lucrează prin tăiere, perforare, îndoire și ambutisare la rece. Nu sunt matrițe pentru injecția maselor plastice sau pentru turnare.",
+                'body' => "FEPO proiectează și produce ștanțele progresive și celelalte matrițe de deformare la rece cu care se fabrică piesele grupului. Pentru fiecare reper nou, traseul este același: analiza piesei, dispunerea în bandă, proiectarea 3D a ștanței, execuția, proba și corecțiile, până la lotul de probă aprobat de client.\n\nȘtanțele FEPO lucrează prin tăiere, perforare, îndoire și ambutisare la rece. Nu sunt matrițe pentru injecția maselor plastice sau pentru turnare.",
             ]],
             ['cta', [
                 'heading' => 'Aveți nevoie de o ștanță nouă?',
@@ -223,10 +223,10 @@ return [
                 'items' => [
                     ['title' => 'Piese ștanțate din bandă', 'text' => 'Repere din tablă cu tăieri, perforări și îndoiri, finalizate în aceeași ștanță progresivă.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Ștanțare progresivă', 'illus' => 'strip-layout'],
                     ['title' => 'Piese îndoite și ambutisate', 'text' => 'Piese din tablă cu flanșe, cavități și nervuri, livrate ca repere finite.', 'url' => '{tech:productie_piese}', 'label' => 'Producție de piese', 'illus' => 'icon-press'],
-                    ['title' => 'Piese strunjite și frezate', 'text' => 'Bucșe, axe, flanșe și piese prismatice, inclusiv componente pentru scule.', 'url' => '{tech:prelucrari_cnc}', 'label' => 'Prelucrări CNC', 'illus' => 'cnc-lathe'],
-                    ['title' => 'Contururi prin electroeroziune', 'text' => 'Contururi și cavități în materiale dure, unde scula așchietoare nu ajunge.', 'url' => '{tech:electroeroziune}', 'label' => 'Electroeroziune', 'illus' => 'edm-wire'],
+                    ['title' => 'Piese strunjite și frezate', 'text' => 'Bucșe, axe, flanșe și piese prismatice, inclusiv componente pentru ștanțe și matrițe.', 'url' => '{tech:prelucrari_cnc}', 'label' => 'Prelucrări CNC', 'illus' => 'cnc-lathe'],
+                    ['title' => 'Contururi prin electroeroziune', 'text' => 'Contururi și cavități în materiale dure, unde freza nu ajunge.', 'url' => '{tech:electroeroziune}', 'label' => 'Electroeroziune', 'illus' => 'edm-wire'],
                     ['title' => 'Zincare pentru piese existente', 'text' => 'Zincare electrolitică pentru piese fabricate în grup sau livrate de dumneavoastră.', 'url' => '{tech:zincare_electrolitica}', 'label' => 'Zincare electrolitică', 'illus' => 'icon-bath'],
-                    ['title' => 'Ștanțe pentru reperul dumneavoastră', 'text' => 'Proiectarea și execuția sculei, de la dispunerea în bandă la lotul de probă.', 'url' => '{tech:proiectare_stante}', 'label' => 'Proiectare ștanțe', 'illus' => 'icon-die'],
+                    ['title' => 'Ștanțe pentru reperul dumneavoastră', 'text' => 'Proiectarea și execuția ștanței, de la dispunerea în bandă la lotul de probă.', 'url' => '{tech:proiectare_stante}', 'label' => 'Proiectare ștanțe', 'illus' => 'icon-die'],
                 ],
             ]],
             ['cta', [
@@ -410,7 +410,7 @@ return [
                     ['title' => 'Cerința', 'text' => 'Ce trebuia să facă piesa și ce constrângeri avea proiectul.'],
                     ['title' => 'Materialul', 'text' => 'Marca și grosimea materialului și motivul alegerii.'],
                     ['title' => 'Geometria', 'text' => 'Formele care au decis procesul: îndoiri, ambutisări, găuri, cote critice.'],
-                    ['title' => 'Soluția', 'text' => 'Procesul și scula alese și de ce.'],
+                    ['title' => 'Soluția', 'text' => 'Procesul și ștanța alese și de ce.'],
                     ['title' => 'Finisajul', 'text' => 'Acoperirea aplicată și cerința de coroziune.'],
                     ['title' => 'Controlul', 'text' => 'Cum s-a verificat piesa: lotul de probă, cotele măsurate, grosimea stratului.'],
                     ['title' => 'Rezultatul', 'text' => 'Ce s-a livrat și ce a câștigat clientul.'],
@@ -459,7 +459,7 @@ return [
                 'intro' => '',
                 'items' => [
                     ['title' => 'Analiza desenului', 'text' => 'Cotele critice, toleranțele și finisajul se stabilesc cu dumneavoastră înainte de ofertă.'],
-                    ['title' => 'Proba sculei', 'text' => 'Primele piese din ștanță se măsoară, iar scula se corectează până când cotele se încadrează.'],
+                    ['title' => 'Proba ștanței', 'text' => 'Primele piese din ștanță se măsoară, iar ștanța se corectează până când cotele se încadrează.'],
                     ['title' => 'Lotul de probă', 'text' => 'Fiecare reper nou trece printr-un lot de probă trimis spre aprobare. Seria pornește după aprobarea dumneavoastră.'],
                     ['title' => 'Controlul în serie', 'text' => 'Cotele critice se verifică pe parcursul seriei, după frecvența stabilită împreună cu dumneavoastră.'],
                     ['title' => 'Controlul zincării', 'text' => 'Băile se analizează în laboratorul chimic, iar grosimea stratului de zinc depus se determină în laborator.'],
@@ -494,15 +494,15 @@ return [
         'nav' => 'Resurse',
         'lead' => 'Ghiduri pentru cumpărători și ingineri și glosarul operațiilor de prelucrare la rece.',
         'meta_title' => 'Resurse tehnice: ghiduri și glosar | ARGENTO GROUP',
-        'meta_description' => 'Ghiduri despre alegerea între ștanțare și laser, pregătirea desenului, costul sculei și specificarea zincării, plus glosarul operațiilor de presare la rece.',
+        'meta_description' => 'Ghiduri despre alegerea între ștanțare și laser, pregătirea desenului, costul ștanței și specificarea zincării, plus glosarul operațiilor de presare la rece.',
         'sections' => [
             ['cards', [
                 'heading' => 'Ghiduri',
                 'intro' => 'Răspunsuri la întrebările pe care le primim cel mai des înainte de o ofertă.',
                 'items' => [
-                    ['title' => 'Ștanțare sau tăiere laser?', 'text' => 'Volumul, geometria și momentul potrivit pentru o sculă dedicată.', 'url' => '{page:ghid-stantare-laser}', 'label' => 'Citește ghidul', 'illus' => 'laser-stamp'],
+                    ['title' => 'Ștanțare sau tăiere laser?', 'text' => 'Volumul, geometria și momentul potrivit pentru o ștanță dedicată.', 'url' => '{page:ghid-stantare-laser}', 'label' => 'Citește ghidul', 'illus' => 'laser-stamp'],
                     ['title' => 'Pregătirea desenului pentru ofertă', 'text' => 'Ce fișiere și ce date să trimiteți ca oferta să vină repede.', 'url' => '{page:ghid-desen}', 'label' => 'Citește ghidul', 'illus' => 'drawing'],
-                    ['title' => 'Costul sculei raportat la serie', 'text' => 'Cum se amortizează ștanța și de la ce volum devine mai ieftină.', 'url' => '{page:ghid-cost-scula}', 'label' => 'Citește ghidul', 'illus' => 'cost-curve'],
+                    ['title' => 'Costul ștanței raportat la serie', 'text' => 'Cum se amortizează ștanța și de la ce volum devine mai ieftină.', 'url' => '{page:ghid-cost-stanta}', 'label' => 'Citește ghidul', 'illus' => 'cost-curve'],
                     ['title' => 'Specificarea zincării', 'text' => 'Grosimea stratului, pasivarea și piesele care cer atenție.', 'url' => '{page:ghid-zincare}', 'label' => 'Citește ghidul', 'illus' => 'zinc-layer'],
                 ],
             ]],
@@ -510,14 +510,14 @@ return [
                 'heading' => 'Glosar',
                 'intro' => 'Operațiile de presare la rece și termenii folosiți în ofertele noastre.',
                 'items' => [
-                    ['term' => 'Ștanță progresivă', 'text' => 'Sculă de deformare la rece cu mai multe stații. Banda avansează cu un pas la fiecare cursă a presei, iar piesa se finalizează în ultima stație.'],
+                    ['term' => 'Ștanță progresivă', 'text' => 'Ștanță de deformare la rece cu mai multe stații. Banda avansează cu un pas la fiecare cursă a presei, iar piesa se finalizează în ultima stație.'],
                     ['term' => 'Pas (avans)', 'text' => 'Distanța cu care avansează banda între două curse ale presei.'],
                     ['term' => 'Bandă', 'text' => 'Tabla debitată la lățimea necesară, din care se ștanțează piesele.'],
-                    ['term' => 'Pilot', 'text' => 'Element care centrează banda în fiecare stație, înainte ca scula să lucreze.'],
-                    ['term' => 'Poanson', 'text' => 'Partea activă a sculei care pătrunde în material și îl taie sau îl deformează.'],
+                    ['term' => 'Pilot', 'text' => 'Element care centrează banda în fiecare stație, înainte ca ștanța să lucreze.'],
+                    ['term' => 'Poanson', 'text' => 'Partea activă a ștanței care pătrunde în material și îl taie sau îl deformează.'],
                     ['term' => 'Placă activă', 'text' => 'Placa cu orificiile de tăiere în care intră poansoanele.'],
                     ['term' => 'Dezbrăcător', 'text' => 'Placa ce desprinde banda de pe poansoane după fiecare cursă.'],
-                    ['term' => 'Joc de tăiere', 'text' => 'Distanța dintre poanson și placa activă. Influențează bavura și durata de viață a sculei.'],
+                    ['term' => 'Joc de tăiere', 'text' => 'Distanța dintre poanson și placa activă. Influențează bavura și durata de viață a ștanței.'],
                     ['term' => 'Bavură', 'text' => 'Muchia de material rămasă pe conturul tăiat.'],
                     ['term' => 'Tăiere', 'text' => 'Separarea materialului după un contur deschis, cu două tăișuri asociate.'],
                     ['term' => 'Retezare', 'text' => 'Tăiere după un contur deschis, transversal pe lungimea benzii.'],
@@ -533,7 +533,7 @@ return [
                     ['term' => 'Reliefare', 'text' => 'Deformare de mică adâncime pentru nervuri de rigidizare, inscripții sau marcaje.'],
                     ['term' => 'Fălțuire', 'text' => 'Îmbinarea a două table prin îndoiri paralele cu muchia.'],
                     ['term' => 'Capsare', 'text' => 'Îmbinarea pieselor prin deformarea unor capse sau a gulerului uneia dintre piese.'],
-                    ['term' => 'Lot de probă', 'text' => 'Primele piese obținute cu scula nouă, trimise clientului spre aprobare înainte de serie.'],
+                    ['term' => 'Lot de probă', 'text' => 'Primele piese obținute cu ștanța nouă, trimise clientului spre aprobare înainte de serie.'],
                     ['term' => 'Zincare electrolitică', 'text' => 'Depunerea unui strat de zinc pe piesă prin electroliză, într-o baie cu săruri de zinc.'],
                     ['term' => 'Pasivare', 'text' => 'Tratament de conversie după zincare, care încetinește coroziunea zincului și dă culoarea finală.'],
                     ['term' => 'Tambur', 'text' => 'Recipient rotativ în care piesele mici se zincă în vrac.'],
@@ -556,19 +556,19 @@ return [
         'template' => 'standard',
         'title' => 'Ștanțare sau tăiere laser?',
         'nav' => 'Ștanțare sau laser',
-        'lead' => 'Cum alegeți între tăierea laser cu îndoire pe abkant și ștanțarea progresivă: volumul, geometria, toleranțele și momentul potrivit pentru o sculă dedicată.',
+        'lead' => 'Cum alegeți între tăierea laser cu îndoire pe abkant și ștanțarea progresivă: volumul, geometria, toleranțele și momentul potrivit pentru o ștanță dedicată.',
         'meta_title' => 'Ștanțare progresivă sau tăiere laser? Ghid | ARGENTO GROUP',
-        'meta_description' => 'Când merită o ștanță progresivă și când rămâneți la tăiere laser și îndoire: cost de sculă, preț pe piesă, forme, toleranțe și timp până la prima piesă.',
+        'meta_description' => 'Când merită o ștanță progresivă și când rămâneți la tăiere laser și îndoire: cost de ștanță, preț pe piesă, forme, toleranțe și timp până la prima piesă.',
         'sections' => [
             ['intro', [
                 'heading' => 'Pe scurt',
-                'body' => "Tăierea laser nu are nevoie de sculă: piesa se poate face direct din fișierul DXF, iar o modificare de desen înseamnă doar un program nou. Ștanțarea progresivă cere o sculă dedicată, dar apoi produce o piesă finită la fiecare cursă a presei, cu o repetabilitate foarte bună.\n\nRegula practică: **laserul câștigă la prototipuri, serii mici și desene care se mai schimbă; ștanța câștigă când volumul anual e mare și desenul e stabil.** Punctul de trecere depinde de piesă și se calculează, nu se ghicește.",
+                'body' => "Tăierea laser nu are nevoie de ștanță: piesa se poate face direct din fișierul DXF, iar o modificare de desen înseamnă doar un program nou. Ștanțarea progresivă cere o ștanță dedicată, dar apoi produce o piesă finită la fiecare cursă a presei, cu o repetabilitate foarte bună.\n\nRegula practică: **laserul câștigă la prototipuri, serii mici și desene care se mai schimbă; ștanța câștigă când volumul anual e mare și desenul e stabil.** Punctul de trecere depinde de piesă și se calculează, nu se ghicește.",
                 'illus' => 'laser-stamp',
                 'image_side' => 'right',
             ]],
             ['text', [
                 'heading' => 'Criteriile care decid',
-                'body' => "| Criteriu | Tăiere laser și îndoire | Ștanțare progresivă |\n|---|---|---|\n| Cost de sculă | Fără sculă dedicată | Sculă dedicată, amortizată pe serie |\n| Preț pe piesă | Mai mare; crește cu lungimea conturului și cu numărul de îndoiri | Mic; o piesă la fiecare cursă |\n| Timp până la prima piesă | Zile | Săptămâni, pentru proiectarea și execuția sculei |\n| Modificări de desen | Simple: se schimbă programul | Cer modificarea sculei |\n| Forme | Contururi complexe; îndoiri pe abkant | Îndoiri, ambutisări, nervuri, reliefuri și găuri dese, în aceeași sculă |\n| Margine | Fără bavură mecanică; zonă influențată termic | Zonă tăiată și zonă rupt; bavura se controlează prin jocul de tăiere |\n| Repetabilitate | Bună; depinde de fiecare îndoire | Foarte bună; geometria e dată de sculă |",
+                'body' => "| Criteriu | Tăiere laser și îndoire | Ștanțare progresivă |\n|---|---|---|\n| Cost de ștanță | Fără ștanță dedicată | Ștanță dedicată, amortizată pe serie |\n| Preț pe piesă | Mai mare; crește cu lungimea conturului și cu numărul de îndoiri | Mic; o piesă la fiecare cursă |\n| Timp până la prima piesă | Zile | Săptămâni, pentru proiectarea și execuția ștanței |\n| Modificări de desen | Simple: se schimbă programul | Cer modificarea ștanței |\n| Forme | Contururi complexe; îndoiri pe abkant | Îndoiri, ambutisări, nervuri, reliefuri și găuri dese, în aceeași ștanță |\n| Margine | Fără bavură mecanică; zonă influențată termic | Zonă tăiată și zonă rupt; bavura se controlează prin jocul de tăiere |\n| Repetabilitate | Bună; depinde de fiecare îndoire | Foarte bună; geometria e dată de ștanță |",
             ]],
             ['text', [
                 'heading' => 'Când merită ștanța',
@@ -580,7 +580,7 @@ return [
             ]],
             ['text', [
                 'heading' => 'Traseul mixt',
-                'body' => "Un traseu frecvent: pre-seria se face prin tăiere laser și îndoire, cât timp desenul se validează; ștanța progresivă se construiește după înghețarea desenului. Contează să gândiți de la început piesa astfel încât să poată fi ștanțată fără reproiectare: raze de îndoire realiste, distanțe suficiente între găuri și margini, fără colțuri interioare ascuțite.\n\nLa ofertă vă spunem ce traseu recomandăm și pe ce se bazează recomandarea. Costurile se compară în ghidul [Costul sculei raportat la serie]({page:ghid-cost-scula}).",
+                'body' => "Un traseu frecvent: pre-seria se face prin tăiere laser și îndoire, cât timp desenul se validează; ștanța progresivă se construiește după înghețarea desenului. Contează să gândiți de la început piesa astfel încât să poată fi ștanțată fără reproiectare: raze de îndoire realiste, distanțe suficiente între găuri și margini, fără colțuri interioare ascuțite.\n\nLa ofertă vă spunem ce traseu recomandăm și pe ce se bazează recomandarea. Costurile se compară în ghidul [Costul ștanței raportat la serie]({page:ghid-cost-stanta}).",
             ]],
             ['cta', [
                 'heading' => 'Nu știți ce proces se potrivește?',
@@ -615,7 +615,7 @@ return [
                     ['title' => 'Desenul 2D', 'text' => 'PDF: cotele, toleranțele și notele care nu se văd în model. Când modelul și desenul diferă, desenul are prioritate.'],
                     ['title' => 'Desfășurata', 'text' => 'DXF, opțional, pentru piesele din tablă. O verificăm oricum față de model.'],
                     ['title' => 'Materialul', 'text' => 'Marca și standardul, de exemplu DC01 după EN 10130 sau S355MC după EN 10149-2, grosimea nominală și eventuala acoperire existentă a tablei.'],
-                    ['title' => 'Volumele', 'text' => 'Cantitatea anuală estimată, mărimea lotului și durata proiectului în ani. Din ele rezultă dacă merită o sculă dedicată.'],
+                    ['title' => 'Volumele', 'text' => 'Cantitatea anuală estimată, mărimea lotului și durata proiectului în ani. Din ele rezultă dacă merită o ștanță dedicată.'],
                     ['title' => 'Finisajul', 'text' => 'Zincare, pasivare sau alt tratament și mediul în care lucrează piesa.'],
                     ['title' => 'Livrarea', 'text' => 'Țara de livrare, condițiile de livrare și ambalajul cerut.'],
                 ],
@@ -623,7 +623,7 @@ return [
             ]],
             ['text', [
                 'heading' => 'Toleranțe: ce contează',
-                'body' => "- Marcați **cotele critice**, cele care contează la montaj. Restul pot urma o toleranță generală, de exemplu ISO 2768-m.\n- Toleranțele foarte strânse pe toată piesa cresc costul sculei și al controlului, fără câștig real.\n- La piesele ștanțate, precizați **partea bavurii**, dacă vă interesează.\n- La piesele zincate, spuneți dacă cotele sunt înainte sau după acoperire: stratul de zinc adaugă grosime pe fiecare față.",
+                'body' => "- Marcați **cotele critice**, cele care contează la montaj. Restul pot urma o toleranță generală, de exemplu ISO 2768-m.\n- Toleranțele foarte strânse pe toată piesa cresc costul ștanței și al controlului, fără câștig real.\n- La piesele ștanțate, precizați **partea bavurii**, dacă vă interesează.\n- La piesele zincate, spuneți dacă cotele sunt înainte sau după acoperire: stratul de zinc adaugă grosime pe fiecare față.",
             ]],
             ['text', [
                 'heading' => 'Formate și confidențialitate',
@@ -644,42 +644,42 @@ return [
         ],
     ],
 
-    'ghid-cost-scula' => [
+    'ghid-cost-stanta' => [
         'template' => 'standard',
-        'title' => 'Costul sculei raportat la serie',
-        'nav' => 'Costul sculei',
-        'lead' => 'Cum se compară o sculă dedicată cu prețul pe piesă și de la ce volum devine ștanțarea progresivă varianta mai ieftină.',
+        'title' => 'Costul ștanței raportat la serie',
+        'nav' => 'Costul ștanței',
+        'lead' => 'Cum se compară o ștanță dedicată cu prețul pe piesă și de la ce volum devine ștanțarea progresivă varianta mai ieftină.',
         'meta_title' => 'Costul ștanței raportat la serie: ghid | ARGENTO GROUP',
-        'meta_description' => 'Cum calculați costul pe piesă cu scula amortizată și volumul de echilibru dintre ștanțare progresivă și tăiere laser. Formulă, exemplu și factori de cost.',
+        'meta_description' => 'Cum calculați costul pe piesă cu ștanța amortizată și volumul de echilibru dintre ștanțare progresivă și tăiere laser. Formulă, exemplu și factori de cost.',
         'sections' => [
             ['intro', [
                 'heading' => 'Pe scurt',
-                'body' => 'Costul unei piese ștanțate are două părți: scula, plătită o singură dată, și prețul pe piesă, plătit la fiecare bucată. Cu cât seria e mai mare, cu atât partea sculei pe fiecare piesă scade. De aceea, comparația corectă cu un proces fără sculă (tăiere laser, prelucrare) se face pe toată durata proiectului, nu pe primul lot.',
+                'body' => 'Costul unei piese ștanțate are două părți: ștanța, plătită o singură dată, și prețul pe piesă, plătit la fiecare bucată. Cu cât seria e mai mare, cu atât partea ștanței pe fiecare piesă scade. De aceea, comparația corectă cu un proces fără ștanță (tăiere laser, prelucrare) se face pe toată durata proiectului, nu pe primul lot.',
                 'illus' => 'cost-curve',
                 'image_side' => 'right',
             ]],
             ['text', [
                 'heading' => 'Formula',
-                'body' => "**Cost pe piesă = preț pe piesă + cost sculă ÷ numărul total de piese**\n\nNumărul total de piese este volumul anual înmulțit cu durata proiectului în ani. Două procese costă la fel la volumul de echilibru:\n\n**Volum de echilibru = cost sculă ÷ (preț pe piesă fără sculă − preț pe piesă ștanțată)**\n\nPeste acest volum, ștanța este mai ieftină; sub el, procesul fără sculă.",
+                'body' => "**Cost pe piesă = preț pe piesă + cost ștanță ÷ numărul total de piese**\n\nNumărul total de piese este volumul anual înmulțit cu durata proiectului în ani. Două procese costă la fel la volumul de echilibru:\n\n**Volum de echilibru = cost ștanță ÷ (preț pe piesă fără ștanță − preț pe piesă ștanțată)**\n\nPeste acest volum, ștanța este mai ieftină; sub el, procesul fără ștanță.",
             ]],
             ['text', [
                 'heading' => 'Un exemplu',
-                'body' => "Valorile sunt ilustrative; nu sunt prețuri ARGENTO GROUP.\n\n| | Tăiere laser și îndoire | Ștanțare progresivă |\n|---|---|---|\n| Cost sculă | – | 12.000 € |\n| Preț pe piesă | 1,10 € | 0,20 € |\n| Volum: 20.000 piese/an × 3 ani | 60.000 piese | 60.000 piese |\n| Cost pe piesă, cu scula inclusă | 1,10 € | 0,20 € + 12.000 € ÷ 60.000 = 0,40 € |\n| Cost total al proiectului | 66.000 € | 24.000 € |\n\nVolumul de echilibru este 12.000 € ÷ (1,10 € − 0,20 €) ≈ 13.300 de piese. La 60.000 de piese, ștanța economisește 42.000 €. La 5.000 de piese, laserul ar fi fost mai ieftin.",
+                'body' => "Valorile sunt ilustrative; nu sunt prețuri ARGENTO GROUP.\n\n| | Tăiere laser și îndoire | Ștanțare progresivă |\n|---|---|---|\n| Cost ștanță | – | 12.000 € |\n| Preț pe piesă | 1,10 € | 0,20 € |\n| Volum: 20.000 piese/an × 3 ani | 60.000 piese | 60.000 piese |\n| Cost pe piesă, cu ștanța inclusă | 1,10 € | 0,20 € + 12.000 € ÷ 60.000 = 0,40 € |\n| Cost total al proiectului | 66.000 € | 24.000 € |\n\nVolumul de echilibru este 12.000 € ÷ (1,10 € − 0,20 €) ≈ 13.300 de piese. La 60.000 de piese, ștanța economisește 42.000 €. La 5.000 de piese, laserul ar fi fost mai ieftin.",
             ]],
             ['features', [
-                'heading' => 'Ce influențează costul sculei',
+                'heading' => 'Ce influențează costul ștanței',
                 'intro' => '',
                 'items' => [
                     ['title' => 'Numărul de stații', 'text' => 'Fiecare operație – perforare, îndoire, ambutisare – adaugă o stație în ștanță.'],
                     ['title' => 'Mărimea piesei', 'text' => 'O bandă mai lată cere plăci mai mari și o presă mai mare.'],
                     ['title' => 'Materialul', 'text' => 'Tablele dure sau groase uzează mai repede poansoanele și cer materiale mai bune pentru elementele active.'],
-                    ['title' => 'Toleranțele', 'text' => 'Cotele strânse cer ghidare și control suplimentar în sculă.'],
-                    ['title' => 'Volumul total', 'text' => 'Numărul de piese pe toată durata proiectului decide construcția și materialele sculei.'],
+                    ['title' => 'Toleranțele', 'text' => 'Cotele strânse cer ghidare și control suplimentar în ștanță.'],
+                    ['title' => 'Volumul total', 'text' => 'Numărul de piese pe toată durata proiectului decide construcția și materialele ștanței.'],
                 ],
             ]],
             ['text', [
-                'heading' => 'Cum apare scula în oferta noastră',
-                'body' => 'În ofertele ARGENTO GROUP, costul sculei este o poziție separată de prețul pe piesă, ca să puteți face singur calculul de mai sus. Dacă nu știți încă volumul, ofertăm pe mai multe trepte de cantitate.',
+                'heading' => 'Cum apare ștanța în oferta noastră',
+                'body' => 'În ofertele ARGENTO GROUP, costul ștanței este o poziție separată de prețul pe piesă, ca să puteți face singur calculul de mai sus. Dacă nu știți încă volumul, ofertăm pe mai multe trepte de cantitate.',
             ]],
             ['cta', [
                 'heading' => 'Vreți calculul pentru piesa dumneavoastră?',

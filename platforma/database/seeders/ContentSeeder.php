@@ -105,7 +105,7 @@ class ContentSeeder extends Seeder
             'company.logo_dark_id' => $this->mid('logo-argento-alb'),
             'group.name' => 'ARGENTO GROUP',
             'group.url' => null,
-            'footer.text' => 'ARGENTO GROUP reunește Grup Simex, FEPO și ELGAROM: proiectarea sculelor, producția de piese metalice și zincarea electrolitică, în județul Mureș.',
+            'footer.text' => 'ARGENTO GROUP reunește Grup Simex, FEPO și ELGAROM: proiectarea ștanțelor, producția de piese metalice și zincarea electrolitică, în județul Mureș.',
             'footer.text.en' => 'ARGENTO GROUP brings together Grup Simex, FEPO and ELGAROM: tool design, metal parts production and electrolytic zinc plating, in Mureș County, Romania.',
             'footer.text.de' => 'ARGENTO GROUP vereint Grup Simex, FEPO und ELGAROM: Werkzeugkonstruktion, Metallteilefertigung und galvanische Verzinkung im Kreis Mureș, Rumänien.',
             'footer.text.hu' => 'Az ARGENTO GROUP a Grup Simexet, a FEPO-t és az ELGAROM-ot fogja össze: szerszámtervezés, fémalkatrészek gyártása és galvanikus horganyzás Maros megyében.',

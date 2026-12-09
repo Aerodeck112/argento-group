@@ -11,7 +11,7 @@
         'drawing' => __('Ilustrație: desen tehnic cotat al unei piese'),
         'corner-bracket' => __('Ilustrație: colțar metalic fixat cu șuruburi în îmbinarea dintre un stâlp și o grindă din lemn'),
         'laser-stamp' => __('Ilustrație: în stânga, capul laser parcurge conturul piesei; în dreapta, presa ștanțează banda la fiecare cursă'),
-        'cost-curve' => __('Ilustrație: costul pe piesă scade cu volumul la ștanțare și rămâne constant fără sculă; curbele se intersectează la volumul de echilibru'),
+        'cost-curve' => __('Ilustrație: costul pe piesă scade cu volumul la ștanțare și rămâne constant fără ștanță; curbele se intersectează la volumul de echilibru'),
         'zinc-layer' => __('Ilustrație: secțiune prin piesa zincată – oțel, strat de zinc, pasivare și etanșare'),
     ];
     $uid = 'il'.substr(md5($name.microtime()), 0, 6);

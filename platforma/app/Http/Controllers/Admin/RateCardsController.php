@@ -17,7 +17,7 @@ class RateCardsController extends Controller
 {
     public const HOURLY = [
         'presa' => 'Presă (ștanțare)', 'cnc' => 'Prelucrare CNC', 'edm' => 'Electroeroziune',
-        'proiectare' => 'Proiectare sculă', 'sculerie' => 'Execuție sculă (sculerie)', 'control' => 'Control calitate',
+        'proiectare' => 'Proiectare ștanță', 'sculerie' => 'Execuție ștanță (matrițerie)', 'control' => 'Control calitate',
     ];
 
     public function index()

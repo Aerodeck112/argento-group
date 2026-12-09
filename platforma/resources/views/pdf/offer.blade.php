@@ -89,12 +89,12 @@
 </table>
 
 @if ($tool)
-<h2>{{ __('Scula') }}</h2>
+<h2>{{ __('Ștanța') }}</h2>
 @if ($tool['mode'] === 'separat')
-<div class="tool">{{ __('Proiectarea și execuția sculei, cost unic') }}: <b>{{ $money($tool['total']) }}</b></div>
-<p class="note">{{ __('Costul sculei se facturează o singură dată și nu este inclus în prețul pe piesă.') }}</p>
+<div class="tool">{{ __('Proiectarea și execuția ștanței, cost unic') }}: <b>{{ $money($tool['total']) }}</b></div>
+<p class="note">{{ __('Costul ștanței se facturează o singură dată și nu este inclus în prețul pe piesă.') }}</p>
 @else
-<p>{{ __('Costul sculei este inclus în prețul piesei, amortizat pe :qty bucăți.', ['qty' => $num($tool['amortization_qty'], 0)]) }}</p>
+<p>{{ __('Costul ștanței este inclus în prețul piesei, amortizat pe :qty bucăți.', ['qty' => $num($tool['amortization_qty'], 0)]) }}</p>
 @endif
 @endif
 

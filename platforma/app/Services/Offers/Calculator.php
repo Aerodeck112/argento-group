@@ -6,7 +6,7 @@ use App\Models\RateCard;
 
 /**
  * Calculatorul determinist al ofertei (brief §7). Nu ghicește nimic: lucrează doar cu ipotezele
- * introduse și validate de inginer (pasul benzii, timpul de ciclu, orele de sculă etc.) și cu
+ * introduse și validate de inginer (pasul benzii, timpul de ciclu, orele de matrițerie etc.) și cu
  * tarifele unei versiuni aprobate. Dacă lipsește o valoare critică, nu produce prețuri, ci lista
  * lipsurilor, din care se face cererea de clarificare.
  *
@@ -15,7 +15,7 @@ use App\Models\RateCard;
 class Calculator
 {
     public const PROCESSES = [
-        'stantare' => 'Ștanțare (presă, sculă progresivă)',
+        'stantare' => 'Ștanțare (presă, ștanță progresivă)',
         'cnc' => 'Prelucrare CNC',
         'edm' => 'Electroeroziune',
         'zincare' => 'Doar zincare electrolitică (piese ale clientului)',
@@ -39,12 +39,12 @@ class Calculator
         'packaging_per_piece' => ['Ambalare pe piesă', 'EUR'],
         'zinc' => ['Zincare electrolitică', ''],
         'transport_country' => ['Țara de livrare (gol = franco fabrică)', ''],
-        'tool_design_hours' => ['Proiectare sculă', 'h'],
-        'tool_making_hours' => ['Execuție sculă (sculerie)', 'h'],
-        'tool_edm_hours' => ['Electroeroziune pentru sculă', 'h'],
-        'tool_material_cost' => ['Materiale și componente sculă', 'EUR'],
-        'tool_mode' => ['Costul sculei', ''],
-        'tool_amortization_qty' => ['Amortizare sculă pe', 'buc'],
+        'tool_design_hours' => ['Proiectare ștanță', 'h'],
+        'tool_making_hours' => ['Execuție ștanță (matrițerie)', 'h'],
+        'tool_edm_hours' => ['Electroeroziune pentru ștanță', 'h'],
+        'tool_material_cost' => ['Materiale și componente ștanță', 'EUR'],
+        'tool_mode' => ['Costul ștanței', ''],
+        'tool_amortization_qty' => ['Amortizare ștanță pe', 'buc'],
         'tiers' => ['Trepte de cantitate', 'buc'],
         'margin_percent' => ['Marjă (gol = din tarife)', '%'],
     ];
@@ -160,7 +160,7 @@ class Calculator
         $perStroke = $proc === 'stantare' ? max(1, (int) $in['parts_per_stroke']) : 1;
         $machine = $rateKey ? self::n($in, 'cycle_time_s') / 3600 * $rate / $perStroke * (1 + $scrap) : 0.0;
 
-        // Scula: cost unic, cu marja sculei.
+        // Ștanța: cost unic, cu marja ștanței.
         $toolParts = [
             'design' => self::n($in, 'tool_design_hours') * (float) ($h['proiectare'] ?? 0),
             'making' => self::n($in, 'tool_making_hours') * (float) ($h['sculerie'] ?? 0),

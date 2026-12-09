@@ -744,7 +744,7 @@ circle.il-chip { fill: var(--galben); stroke: none; }
 .il-flutes path { stroke: var(--negru); stroke-width: 2; opacity: 0.55; }
 .il-rot path { opacity: 0.35; }
 .il-wire-dot { transform: translate(300px, 112px); }
-/* poster static: sculele în poziția de lucru */
+/* poster static: ștanța în poziția de lucru */
 .il-chip, .il-spark { opacity: 0.9; }
 
 /* --- ce mișcă fiecare ilustrație (numai când e vizibilă) --- */

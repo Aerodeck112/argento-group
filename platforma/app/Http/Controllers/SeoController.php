@@ -2,6 +2,8 @@
 
 namespace App\Http\Controllers;
 
+use App\Support\Locales;
+
 use App\Models\Document;
 use App\Models\Page;
 use App\Models\Project;
@@ -54,7 +56,9 @@ class SeoController extends Controller
 
     public function robots()
     {
-        $lines = ['User-agent: *', 'Disallow: /admin', 'Disallow: /asistent/', 'Disallow: /solicita-oferta/trimisa', '', 'Sitemap: '.url('/sitemap.xml')];
+        // paginile de confirmare ale formularului (în toate limbile) nu au ce căuta în rezultate
+        $sent = collect(Locales::all())->map(fn ($l, $code) => 'Disallow: '.Locales::prefix($code).'/'.$l['segments']['sent'])->values()->all();
+        $lines = array_merge(['User-agent: *', 'Disallow: /admin', 'Disallow: /asistent/', 'Disallow: /dezabonare/'], $sent, ['', 'Sitemap: '.url('/sitemap.xml')]);
         if (app()->environment('staging')) {
             $lines = ['User-agent: *', 'Disallow: /'];
         }

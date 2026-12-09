@@ -498,7 +498,7 @@ return [
                 'items' => [
                     ['title' => 'Découpage sur presse ou découpe laser ?', 'text' => 'Volume, géométrie et bon moment pour un outil dédié.', 'url' => '{page:ghid-stantare-laser}', 'label' => 'Lire le guide', 'illus' => 'laser-stamp'],
                     ['title' => 'Préparer le plan pour un devis', 'text' => 'Quels fichiers et quelles données envoyer pour recevoir rapidement le devis.', 'url' => '{page:ghid-desen}', 'label' => 'Lire le guide', 'illus' => 'drawing'],
-                    ['title' => 'Coût de l’outil rapporté à la série', 'text' => 'Comment l’outil s’amortit et à partir de quel volume il devient plus économique.', 'url' => '{page:ghid-cost-scula}', 'label' => 'Lire le guide', 'illus' => 'cost-curve'],
+                    ['title' => 'Coût de l’outil rapporté à la série', 'text' => 'Comment l’outil s’amortit et à partir de quel volume il devient plus économique.', 'url' => '{page:ghid-cost-stanta}', 'label' => 'Lire le guide', 'illus' => 'cost-curve'],
                     ['title' => 'Spécifier le zingage', 'text' => 'Épaisseur de couche, passivation et pièces qui demandent de l’attention.', 'url' => '{page:ghid-zincare}', 'label' => 'Lire le guide', 'illus' => 'zinc-layer'],
                 ],
             ]],
@@ -576,7 +576,7 @@ return [
             ]],
             ['text', [
                 'heading' => 'Le parcours mixte',
-                'body' => "Un parcours fréquent : la présérie est réalisée par découpe laser et pliage pendant la validation du plan ; l’outil à suivre est construit une fois le plan figé. L’important est de concevoir dès le départ une pièce qui pourra être découpée sans être reconçue : rayons de pliage réalistes, distances suffisantes entre trous et bords, pas d’angles intérieurs vifs.\n\nDans le devis, nous indiquons le parcours recommandé et ce sur quoi repose cette recommandation. Les coûts sont comparés dans le guide [Coût de l’outil rapporté à la série]({page:ghid-cost-scula}).",
+                'body' => "Un parcours fréquent : la présérie est réalisée par découpe laser et pliage pendant la validation du plan ; l’outil à suivre est construit une fois le plan figé. L’important est de concevoir dès le départ une pièce qui pourra être découpée sans être reconçue : rayons de pliage réalistes, distances suffisantes entre trous et bords, pas d’angles intérieurs vifs.\n\nDans le devis, nous indiquons le parcours recommandé et ce sur quoi repose cette recommandation. Les coûts sont comparés dans le guide [Coût de l’outil rapporté à la série]({page:ghid-cost-stanta}).",
             ]],
             ['cta', [
                 'heading' => 'Vous ne savez pas quel procédé convient ?',
@@ -640,7 +640,7 @@ return [
         ],
     ],
 
-    'ghid-cost-scula' => [
+    'ghid-cost-stanta' => [
         'template' => 'standard',
         'title' => 'Coût de l’outil rapporté à la série',
         'nav' => 'Coût de l’outil',

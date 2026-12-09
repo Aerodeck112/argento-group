@@ -1,4 +1,4 @@
-// Demonstrația „ștanțare progresivă”: file (tabs), evidențierea caracteristicilor, asamblarea sculei,
+// Demonstrația „ștanțare progresivă”: file (tabs), evidențierea caracteristicilor, asamblarea ștanței,
 // presa pas cu pas și comparația înainte/după finisare.
 // Nicio animație nu pornește singură; derularea paginii nu este interceptată.
 import { t } from './i18n.js';
@@ -46,7 +46,7 @@ function initDemo(root) {
     root.querySelectorAll('[data-f]').forEach((el) => el.classList.toggle('is-hl', on && el.dataset.f === chip.dataset.feature));
   }));
 
-  /* 2. scula: din vedere explodată în ansamblu */
+  /* 2. ștanța: din vedere explodată în ansamblu */
   const assemble = root.querySelector('[data-assemble]');
   if (assemble) {
     const moving = [...root.querySelectorAll('[data-tool] [data-gap]')];

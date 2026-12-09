@@ -1,7 +1,7 @@
 <svg viewBox="0 0 480 360" @if ($label) role="img" aria-label="{{ $label }}" @else aria-hidden="true" @endif>
     @include('illus._grid')
     <clipPath id="{{ $uid }}-tool"><rect x="232" y="122" width="16" height="104"/></clipPath>
-    {{-- vedere de sus: traiectoria sculei în buzunar --}}
+    {{-- vedere de sus: traiectoria frezei în buzunar --}}
     <rect class="il-fine" x="24" y="24" width="150" height="112"/>
     <rect class="il-ink" x="44" y="46" width="110" height="70"/>
     <path class="il-move il-toolpath" d="M54 56H144V66H54V76H144V86H54V96H144V106H54"/>

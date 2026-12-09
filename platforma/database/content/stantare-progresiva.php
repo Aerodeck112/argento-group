@@ -17,13 +17,13 @@ return [
         'slug' => 'stantare-progresiva',
         'nav' => 'Ștanțare progresivă',
         'title' => 'Ștanțare progresivă din bandă de tablă',
-        'lead' => 'Piese metalice în serie, executate într-o singură sculă cu mai multe stații: banda avansează cu un pas la fiecare cursă a presei, iar piesa iese finită la ultima stație.',
+        'lead' => 'Piese metalice în serie, executate într-o singură ștanță cu mai multe stații: banda avansează cu un pas la fiecare cursă a presei, iar piesa iese finită la ultima stație.',
         'meta_title' => 'Ștanțare progresivă tablă – piese ștanțate în serie | ARGENTO GROUP',
         'meta_description' => 'Ștanțare progresivă din bandă de tablă: ce repere se pot produce, ce date trimiteți pentru ofertă și cum se validează piesa înainte de serie. Trimiteți desenul pentru analiză.',
         'answers' => [
             'parts' => [
                 'h' => 'Ce repere se pot produce',
-                'body' => "Ștanțarea progresivă potrivește reperelor plane sau îndoite obținute din bandă: suporturi și console, cleme, colțare, cârlige, plăcuțe cu găuri și decupări, piese cu ambutisări mici sau nervuri de rigidizare.\n\nProcesul devine avantajos când geometria se repetă în serie: costul sculei se împarte la volum, iar fiecare cursă a presei livrează o piesă.",
+                'body' => "Ștanțarea progresivă potrivește reperelor plane sau îndoite obținute din bandă: suporturi și console, cleme, colțare, cârlige, plăcuțe cu găuri și decupări, piese cu ambutisări mici sau nervuri de rigidizare.\n\nProcesul devine avantajos când geometria se repetă în serie: costul ștanței se împarte la volum, iar fiecare cursă a presei livrează o piesă.",
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
@@ -41,7 +41,7 @@ return [
                 'steps' => [
                     'Analiza desenului și a cerințelor (material, toleranțe critice, volum anual).',
                     'Propunerea tehnologică: dispunerea piesei în bandă și succesiunea operațiilor.',
-                    'Ofertă cu costul sculei separat de prețul pe reper.',
+                    'Ofertă cu costul ștanței separat de prețul pe reper.',
                     'Lot de probă, măsurat și aprobat de client.',
                     'Producție de serie, cu control conform planului convenit.',
                 ],
@@ -60,7 +60,7 @@ return [
             'label_note' => 'Consola din demonstrație este un exemplu generic, nu o piesă produsă pentru un client. Reperul real va fi înlocuit după aprobarea fabricii.',
             'stages' => [
                 ['title' => 'Desen și proiectare', 'sees' => 'Conturul 2D se suprapune peste piesa 3D. Selectați o caracteristică pentru a o vedea pe piesă.', 'learns' => 'Ce trimiteți pentru evaluare: desen cotat (PDF), model 3D (STEP), material, grosime și volum.'],
-                ['title' => 'Construcția sculei', 'sees' => 'Vedere explodată: poansoane, placă activă, coloane de ghidare și placă de dezbrăcare. Apropiați ansamblul în ordinea corectă.', 'learns' => 'Proiectarea și execuția ștanței progresive fac parte din ofertă, ca investiție unică separată de prețul pe piesă.'],
+                ['title' => 'Construcția ștanței', 'sees' => 'Vedere explodată: poansoane, placă activă, coloane de ghidare și placă de dezbrăcare. Apropiați ansamblul în ordinea corectă.', 'learns' => 'Proiectarea și execuția ștanței progresive fac parte din ofertă, ca investiție unică separată de prețul pe piesă.'],
                 ['title' => 'Ștanțare progresivă', 'sees' => 'Banda avansează cu un pas după fiecare deschidere a presei. Stațiile lucrează simultan; reperul evidențiat trece prin perforare, decupare și îndoire până la separare.', 'learns' => 'Geometria, volumul anual și mărimea lotului decid dacă ștanțarea progresivă este procesul potrivit.'],
                 ['title' => 'Finisare și control', 'sees' => 'Dacă finisajul o cere, piesa merge la zincare electrolitică, tot în ARGENTO GROUP. Comparați suprafața înainte și după, apoi exemplul de control documentat.', 'learns' => 'Cine execută finisajul și ce specificați în cerere: tipul acoperirii și cerințele de protecție anticorozivă.'],
             ],

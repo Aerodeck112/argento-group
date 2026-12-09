@@ -35,7 +35,7 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Ce repere se pot produce',
-                'body' => "Piese metalice în serie, livrate ca repere finite: piese ștanțate și îndoite din tablă, piese ambutisate (cu cavitate, obținute prin deformarea la rece a tablei subțiri) și piese prelucrate prin așchiere. Punctul de plecare poate fi desenul tehnic sau o piesă fizică: dacă nu există desen, desenele tehnice și modelul 3D se întocmesc după piesă.\n\nProducția de serie se execută în ARGENTO GROUP. Tot aici se proiectează și se execută ștanțele și matrițele de deformare la rece; sunt scule pentru presă, nu matrițe de injecție sau de turnare. Zincarea electrolitică, dacă finisajul o cere, se face tot în cadrul ARGENTO GROUP.",
+                'body' => "Piese metalice în serie, livrate ca repere finite: piese ștanțate și îndoite din tablă, piese ambutisate (cu cavitate, obținute prin deformarea la rece a tablei subțiri) și piese prelucrate prin așchiere. Punctul de plecare poate fi desenul tehnic sau o piesă fizică: dacă nu există desen, desenele tehnice și modelul 3D se întocmesc după piesă.\n\nProducția de serie se execută în ARGENTO GROUP. Tot aici se proiectează și se execută ștanțele și matrițele de deformare la rece; lucrează pe presă și nu sunt matrițe de injecție sau de turnare. Zincarea electrolitică, dacă finisajul o cere, se face tot în cadrul ARGENTO GROUP.",
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
@@ -44,7 +44,7 @@ return [
             ],
             'limits' => [
                 'h' => 'În ce limite',
-                'body' => 'Fezabilitatea depinde de geometria piesei (formă, raze, adâncimea ambutisării, poziția găurilor), de material și grosime, de volumul anual și mărimea lotului și de finisajul cerut. La piesele ștanțate, costul sculei se împarte la volumul seriei, de aceea volumul anual contează în ofertă. Valorile-limită (gabarit, grosimi, toleranțe) se publică aici doar după confirmarea lor de către tehnolog. Până atunci, fiecare cerere primește un răspuns tehnic individual.',
+                'body' => 'Fezabilitatea depinde de geometria piesei (formă, raze, adâncimea ambutisării, poziția găurilor), de material și grosime, de volumul anual și mărimea lotului și de finisajul cerut. La piesele ștanțate, costul ștanței se împarte la volumul seriei, de aceea volumul anual contează în ofertă. Valorile-limită (gabarit, grosimi, toleranțe) se publică aici doar după confirmarea lor de către tehnolog. Până atunci, fiecare cerere primește un răspuns tehnic individual.',
                 'pending' => 'Valorile tehnice sunt în curs de validare.',
             ],
             'verification' => [

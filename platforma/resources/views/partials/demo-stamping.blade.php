@@ -70,7 +70,7 @@
                 </div>
             </li>
 
-            {{-- 2. Construcția sculei --}}
+            {{-- 2. Construcția ștanței --}}
             <li class="demo__stage" id="{{ $uid }}-p2" role="tabpanel" aria-labelledby="{{ $uid }}-tab2" data-stage="2">
                 <div class="demo__fig">
                     <svg viewBox="0 0 720 300" role="img" aria-labelledby="{{ $uid }}-d2" data-tool>
@@ -92,7 +92,7 @@
                     <div class="demo__ctrl" data-js-only>
                         <label class="range"><span>{{ __('Vedere explodată') }}</span>
                             <input type="range" min="0" max="100" value="0" step="1" data-assemble aria-valuetext="0%">
-                            <span>{{ __('Sculă asamblată') }}</span></label>
+                            <span>{{ __('Ștanță asamblată') }}</span></label>
                     </div>
                 </div>
                 <div class="demo__text">

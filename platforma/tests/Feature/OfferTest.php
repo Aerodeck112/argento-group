@@ -99,20 +99,20 @@ class OfferTest extends TestCase
         // 40 × 60 × 2 mm × 7,85 kg/dm³ = 0,03768 kg; × 1 EUR/kg × 1,03 pierderi
         $this->assertSame(0.0388, $a['tiers'][0]['parts']['material']);
         $this->assertSame([5000, 20000, 50000], array_column($a['tiers'], 'qty'));
-        // scula e separată: (40×40 + 160×40 + 12×50 + 1500) × 1,10
+        // ștanța e separată: (40×40 + 160×40 + 12×50 + 1500) × 1,10
         $this->assertSame(11110.0, $a['tool']['total']);
         $this->assertSame(0.0, $a['tiers'][0]['parts']['tool']);
         // aceeași piesă, monedă diferită: exact cursul versiunii
         $ron = $calc->calculate($in, $card, 'RON');
         $this->assertSame(round($a['tool']['total'] * 5, 2), $ron['tool']['total']);
-        // amortizată: costul sculei intră în preț și cere cantitatea de amortizare
+        // amortizată: costul ștanței intră în preț și cere cantitatea de amortizare
         $am = $calc->calculate(['tool_mode' => 'amortizat'] + $in, $card, 'EUR');
         $this->assertContains('tool_amortization_qty', $am['missing']);
         $am = $calc->calculate(['tool_mode' => 'amortizat', 'tool_amortization_qty' => 100000] + $in, $card, 'EUR');
         $this->assertGreaterThan($a['tiers'][0]['price'], $am['tiers'][0]['price']);
     }
 
-    /** Scenariul 3: cerere incompletă → clarificare în limba clientului → tarife → revizia 2 cu sculă separată; R1 rămâne în istoric. */
+    /** Scenariul 3: cerere incompletă → clarificare în limba clientului → tarife → revizia 2 cu ștanță separată; R1 rămâne în istoric. */
     public function test_incomplete_request_clarification_and_revision_two_with_separate_tool_cost(): void
     {
         $simex = Company::where('key', 'grup-simex')->value('id');
@@ -177,7 +177,7 @@ class OfferTest extends TestCase
         $this->assertSame('Angebot '.$q->reference.'-R1', $offerMail->subject);
         $this->assertSame($r1->pdf_path, $offerMail->payload['attach']);
 
-        // R2: scula se recalculează, costul ei rămâne separat de prețul pe piesă
+        // R2: ștanța se recalculează, costul ei rămâne separat de prețul pe piesă
         $this->as($engineer)->post('/admin/cereri/'.$q->id.'/oferte')->assertRedirect();
         $r2 = Offer::where('revision', 2)->firstOrFail();
         $this->assertSame('ciorna', $r2->status);
@@ -195,7 +195,7 @@ class OfferTest extends TestCase
         $this->assertSame(2, MailOutbox::where('template', 'client_offer')->count());
         $this->assertStringContainsString('Diese Revision ersetzt', app(Outbox::class)->render(MailOutbox::where('template', 'client_offer')->latest('id')->first()));
 
-        // PDF-ul R2 în germană: sculă separată și prețuri pe trepte
+        // PDF-ul R2 în germană: ștanță separată și prețuri pe trepte
         $pdfHtml = $this->renderPdfHtml($r2);
         $this->assertStringContainsString('Revision 2', $pdfHtml);
         $this->assertStringContainsString('Konstruktion und Bau des Werkzeugs, einmalige Kosten', $pdfHtml);

@@ -10,7 +10,7 @@
     $F = Calculator::FIELDS;
     $mats = $o->rateCard?->rates['materials'] ?? [];
     $fmt = fn ($v, $d = 2) => number_format((float) $v, $d, ',', '.');
-    $partLabels = ['material' => 'Material', 'machine' => 'Timp mașină', 'setup' => 'Reglaj', 'control' => 'Control', 'zinc' => 'Zincare', 'packaging' => 'Ambalare', 'transport' => 'Transport', 'tool' => 'Amortizare sculă'];
+    $partLabels = ['material' => 'Material', 'machine' => 'Timp mașină', 'setup' => 'Reglaj', 'control' => 'Control', 'zinc' => 'Zincare', 'packaging' => 'Ambalare', 'transport' => 'Transport', 'tool' => 'Amortizare ștanță'];
     $field = function ($k, $type = 'number', $step = 'any') use ($in, $F, $edit, $r) {
         $v = e($in[$k] ?? '');
         $unit = $F[$k][1] ? ' <span class="muted">('.e($F[$k][1]).')</span>' : '';
@@ -46,7 +46,7 @@
     </div>
     <label class="check"><input type="checkbox" name="in[zinc]" value="1" @checked(! empty($in['zinc'])) @disabled(! $edit)> <span>Piesa se zincuiește electrolitic</span></label>
 
-    <h2 style="margin-top:1.5rem">Scula</h2>
+    <h2 style="margin-top:1.5rem">Ștanța</h2>
     <div class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr))">
         {!! $field('tool_design_hours') !!}
         {!! $field('tool_making_hours') !!}
@@ -81,7 +81,7 @@
     @foreach ($r['errors'] ?? [] as $e)<p class="small">{{ $e }}</p>@endforeach
 @else
     @if ($r['tool'])
-        <p><strong>Scula:</strong> {{ $fmt($r['tool']['total']) }} {{ $r['currency'] }} ({{ $r['tool']['mode'] === 'separat' ? 'cost unic, separat' : 'amortizată pe '.$fmt($r['tool']['amortization_qty'], 0).' buc.' }}) – proiectare {{ $fmt($r['tool']['parts']['design']) }}, execuție {{ $fmt($r['tool']['parts']['making']) }}, electroeroziune {{ $fmt($r['tool']['parts']['edm']) }}, materiale {{ $fmt($r['tool']['parts']['material']) }}</p>
+        <p><strong>Ștanța:</strong> {{ $fmt($r['tool']['total']) }} {{ $r['currency'] }} ({{ $r['tool']['mode'] === 'separat' ? 'cost unic, separat' : 'amortizată pe '.$fmt($r['tool']['amortization_qty'], 0).' buc.' }}) – proiectare {{ $fmt($r['tool']['parts']['design']) }}, execuție {{ $fmt($r['tool']['parts']['making']) }}, electroeroziune {{ $fmt($r['tool']['parts']['edm']) }}, materiale {{ $fmt($r['tool']['parts']['material']) }}</p>
     @endif
     <div class="table-wrap"><table class="t">
         <thead><tr><th>Cantitate</th>@foreach ($partLabels as $l)<th class="num">{{ $l }}</th>@endforeach<th class="num">Marjă</th><th class="num">Preț/buc.</th><th class="num">Valoare</th></tr></thead>

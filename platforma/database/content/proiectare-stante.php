@@ -11,13 +11,13 @@
  * - produse-stantate.txt: piese pentru industria auto (panouri de caroserie, suporturi) și pentru electrocasnice
  *   (balamale, panouri). Discurile de frână din sursă NU au fost preluate (nu sunt piese ștanțate tipice).
  * - ambutisare-metal.txt: ambutisarea la rece = deformarea tablei fără încălzire prealabilă.
- * Restul textului (dispunere în bandă, oțel de scule, probă pe presă) este explicație generală de proces,
+ * Restul textului (dispunere în bandă, oțel pentru ștanțe și matrițe, probă pe presă) este explicație generală de proces,
  * nu afirmație despre fabrică.
  *
  * Reguli:
- * - sunt scule de presă pentru deformare la rece, NU matrițe de injecție sau de turnare;
+ * - sunt ștanțe și matrițe pentru deformare la rece, NU matrițe de injecție sau de turnare;
  * - nicio valoare numerică (forță presă, grosimi, toleranțe, termene) nu apare aici: se publică din registru;
- * - proprietatea și întreținerea sculei apar doar ca întrebări lămurite în ofertă, nu ca termeni promiși;
+ * - proprietatea și întreținerea ștanței apar doar ca întrebări lămurite în ofertă, nu ca termeni promiși;
  * - traducerile EN/DE/HU/BG/IT/FR trebuie revizuite de vorbitori nativi.
  */
 
@@ -26,41 +26,41 @@ return [
         'slug' => 'proiectare-stante',
         'nav' => 'Proiectare ștanțe',
         'title' => 'Proiectare și construcție ștanțe pentru deformare la rece',
-        'lead' => 'Ștanțe progresive și matrițe de deformare la rece, proiectate și executate de ARGENTO GROUP pentru reperul dvs. din tablă: de la dispunerea în bandă și simulare până la proba sculei pe presă.',
+        'lead' => 'Ștanțe progresive și matrițe de deformare la rece, proiectate și executate de ARGENTO GROUP pentru reperul dvs. din tablă: de la dispunerea în bandă și simulare până la proba ștanței pe presă.',
         'meta_title' => 'Proiectare și construcție ștanțe progresive | ARGENTO GROUP',
-        'meta_description' => 'Ștanțe progresive și matrițe de deformare la rece: cum se proiectează și se probează scula, ce determină limitele și ce trimiteți pentru ofertă.',
+        'meta_description' => 'Ștanțe progresive și matrițe de deformare la rece: cum se proiectează și se probează ștanța, ce determină limitele și ce trimiteți pentru ofertă.',
         'answers' => [
             'parts' => [
-                'h' => 'Ce scule proiectăm și executăm',
-                'body' => "ARGENTO GROUP proiectează și execută scule de presă pentru deformarea la rece a tablei: ștanțe progresive, în care banda trece prin mai multe stații până la piesa finită, ștanțe pentru operații separate (decupare, perforare, îndoire) și matrițe de ambutisare la rece. Aceste scule taie și deformează tabla pe presă, fără încălzirea ei; nu sunt matrițe de injecție sau de turnare pentru mase plastice ori metale topite.\n\nProiectarea pornește de la reper: echipa de proiectare și simulare stabilește dispunerea piesei în bandă și succesiunea operațiilor și, acolo unde forma o cere, verifică deformarea prin simulare. Execuția începe cu alegerea oțelului de scule, continuă cu debitarea și prelucrarea automatizată a componentelor și se încheie cu tratamentele termice sau chimice necesare.\n\nScula este o investiție unică, ofertată separat de prețul pe piesă. Oferta clarifică și cui aparține scula, pe ce presă lucrează și cine răspunde de întreținerea ei.",
+                'h' => 'Ce ștanțe și matrițe proiectăm și executăm',
+                'body' => "ARGENTO GROUP proiectează și execută ștanțe și matrițe pentru deformarea la rece a tablei: ștanțe progresive, în care banda trece prin mai multe stații până la piesa finită, ștanțe pentru operații separate (decupare, perforare, îndoire) și matrițe de ambutisare la rece. Aceste ștanțe și matrițe taie și deformează tabla pe presă, fără încălzirea ei; nu sunt matrițe de injecție sau de turnare pentru mase plastice ori metale topite.\n\nProiectarea pornește de la reper: echipa de proiectare și simulare stabilește dispunerea piesei în bandă și succesiunea operațiilor și, acolo unde forma o cere, verifică deformarea prin simulare. Execuția începe cu alegerea oțelului pentru ștanțe și matrițe, continuă cu debitarea și prelucrarea automatizată a componentelor și se încheie cu tratamentele termice sau chimice necesare.\n\nȘtanța este o investiție unică, ofertată separat de prețul pe piesă. Oferta clarifică și cui aparține ștanța, pe ce presă lucrează și cine răspunde de întreținerea ei.",
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
-                'body' => 'Scule pentru producția de serie a pieselor din tablă: suporturi și console, balamale, panouri, componente pentru industria auto și pentru electrocasnice. Piesele pot fi apoi ștanțate și finisate prin zincare electrolitică, tot în ARGENTO GROUP; condițiile se stabilesc în ofertă.',
+                'body' => 'Ștanțe și matrițe pentru producția de serie a pieselor din tablă: suporturi și console, balamale, panouri, componente pentru industria auto și pentru electrocasnice. Piesele pot fi apoi ștanțate și finisate prin zincare electrolitică, tot în ARGENTO GROUP; condițiile se stabilesc în ofertă.',
                 'note' => 'Exemplu din arhiva site-ului: o ștanță progresivă pentru o balama. Proiectele și clienții se prezintă separat, doar cu acordul clienților.',
             ],
             'limits' => [
                 'h' => 'În ce limite',
-                'body' => 'Ce se poate realiza depinde de mărimea piesei, de material și grosimea tablei, de numărul de operații necesare și de capacitatea presei pe care va lucra scula (forță, dimensiunea mesei, cursă). Valorile se publică aici doar după confirmarea lor de către tehnolog. Până atunci, fiecare cerere primește un răspuns tehnic individual.',
+                'body' => 'Ce se poate realiza depinde de mărimea piesei, de material și grosimea tablei, de numărul de operații necesare și de capacitatea presei pe care va lucra ștanța (forță, dimensiunea mesei, cursă). Valorile se publică aici doar după confirmarea lor de către tehnolog. Până atunci, fiecare cerere primește un răspuns tehnic individual.',
                 'pending' => 'Valorile tehnice sunt în curs de validare.',
             ],
             'verification' => [
-                'h' => 'Cum verificăm scula și piesa',
-                'body' => 'Fiecare sculă nouă trece prin etape documentate înainte de producția de serie:',
+                'h' => 'Cum verificăm ștanța și piesa',
+                'body' => 'Fiecare ștanță nouă trece prin etape documentate înainte de producția de serie:',
                 'steps' => [
                     'Analiza desenului și a cerințelor (material, grosime, toleranțe critice, volum anual).',
                     'Propunerea tehnologică: dispunerea piesei în bandă, succesiunea operațiilor și, unde e cazul, simularea deformării.',
-                    'Ofertă cu costul sculei separat de prețul pe reper.',
-                    'Proiectarea și execuția sculei: oțel de scule, prelucrare, tratament termic sau chimic.',
-                    'Proba sculei pe presă și lot de probă, măsurat și aprobat de client.',
+                    'Ofertă cu costul ștanței separat de prețul pe reper.',
+                    'Proiectarea și execuția ștanței: oțel pentru ștanțe și matrițe, prelucrare, tratament termic sau chimic.',
+                    'Proba ștanței pe presă și lot de probă, măsurat și aprobat de client.',
                     'Lansarea în serie, cu control conform planului convenit.',
                 ],
             ],
             'intake' => [
                 'h' => 'Cum intră reperul în analiză',
-                'body' => 'Trimiteți desenul piesei și câteva date de bază. Dacă nu știți încă dacă reperul cere o ștanță progresivă sau scule separate, alegeți „am nevoie de recomandare”: un inginer analizează cererea și revine cu întrebări sau cu o propunere.',
+                'body' => 'Trimiteți desenul piesei și câteva date de bază. Dacă nu știți încă dacă reperul cere o ștanță progresivă sau ștanțe separate, alegeți „am nevoie de recomandare”: un inginer analizează cererea și revine cu întrebări sau cu o propunere.',
                 'files' => 'Fișiere acceptate: PDF (desen cotat), STEP/STP (model 3D), DXF/DWG (contur). Un desen confidențial poate fi trimis ulterior, după semnarea unui acord de confidențialitate.',
-                'checklist' => ['Material și grosime', 'Volum anual și durata estimată a proiectului', 'Toleranțe critice', 'Presa pe care va lucra scula, dacă este a dvs.', 'Finisaj (de exemplu zincare electrolitică)', 'Termenul dorit'],
+                'checklist' => ['Material și grosime', 'Volum anual și durata estimată a proiectului', 'Toleranțe critice', 'Presa pe care va lucra ștanța, dacă este a dvs.', 'Finisaj (de exemplu zincare electrolitică)', 'Termenul dorit'],
             ],
         ],
     ],

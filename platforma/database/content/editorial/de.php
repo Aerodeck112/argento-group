@@ -500,7 +500,7 @@ return [
                 'items' => [
                     ['title' => 'Stanzen oder Laserschneiden?', 'text' => 'Stückzahl, Geometrie und der richtige Zeitpunkt für ein eigenes Werkzeug.', 'url' => '{page:ghid-stantare-laser}', 'label' => 'Leitfaden lesen', 'illus' => 'laser-stamp'],
                     ['title' => 'Zeichnung für die Anfrage vorbereiten', 'text' => 'Welche Dateien und Daten Sie senden, damit das Angebot schnell kommt.', 'url' => '{page:ghid-desen}', 'label' => 'Leitfaden lesen', 'illus' => 'drawing'],
-                    ['title' => 'Werkzeugkosten und Stückzahl', 'text' => 'Wie sich das Stanzwerkzeug amortisiert und ab welcher Stückzahl es günstiger wird.', 'url' => '{page:ghid-cost-scula}', 'label' => 'Leitfaden lesen', 'illus' => 'cost-curve'],
+                    ['title' => 'Werkzeugkosten und Stückzahl', 'text' => 'Wie sich das Stanzwerkzeug amortisiert und ab welcher Stückzahl es günstiger wird.', 'url' => '{page:ghid-cost-stanta}', 'label' => 'Leitfaden lesen', 'illus' => 'cost-curve'],
                     ['title' => 'Verzinkung spezifizieren', 'text' => 'Schichtdicke, Passivierung und Teile, die besondere Aufmerksamkeit brauchen.', 'url' => '{page:ghid-zincare}', 'label' => 'Leitfaden lesen', 'illus' => 'zinc-layer'],
                 ],
             ]],
@@ -578,7 +578,7 @@ return [
             ]],
             ['text', [
                 'heading' => 'Der gemischte Weg',
-                'body' => "Ein häufiger Weg: Die Vorserie entsteht per Laserschneiden und Abkanten, solange die Zeichnung validiert wird. Das Folgeverbundwerkzeug wird gebaut, wenn die Zeichnung eingefroren ist. Wichtig ist, das Teil von Anfang an stanzgerecht zu gestalten, damit keine Neukonstruktion nötig wird: realistische Biegeradien, ausreichende Abstände zwischen Löchern und Rändern, keine scharfen Innenecken.\n\nIm Angebot sagen wir Ihnen, welchen Weg wir empfehlen und worauf die Empfehlung beruht. Die Kosten vergleicht der Leitfaden [Werkzeugkosten und Stückzahl]({page:ghid-cost-scula}).",
+                'body' => "Ein häufiger Weg: Die Vorserie entsteht per Laserschneiden und Abkanten, solange die Zeichnung validiert wird. Das Folgeverbundwerkzeug wird gebaut, wenn die Zeichnung eingefroren ist. Wichtig ist, das Teil von Anfang an stanzgerecht zu gestalten, damit keine Neukonstruktion nötig wird: realistische Biegeradien, ausreichende Abstände zwischen Löchern und Rändern, keine scharfen Innenecken.\n\nIm Angebot sagen wir Ihnen, welchen Weg wir empfehlen und worauf die Empfehlung beruht. Die Kosten vergleicht der Leitfaden [Werkzeugkosten und Stückzahl]({page:ghid-cost-stanta}).",
             ]],
             ['cta', [
                 'heading' => 'Sie wissen nicht, welches Verfahren passt?',
@@ -642,7 +642,7 @@ return [
         ],
     ],
 
-    'ghid-cost-scula' => [
+    'ghid-cost-stanta' => [
         'template' => 'standard',
         'title' => 'Werkzeugkosten und Stückzahl',
         'nav' => 'Werkzeugkosten',

@@ -187,8 +187,10 @@ class HubTest extends TestCase
     public function test_claims_lifecycle_controls_what_is_published(): void
     {
         $url = Technology::byProcess('stantare_progresiva')->url('ro');
-        // decizia beneficiarului: toate afirmațiile pornesc aprobate și sunt publice
-        $this->assertSame(0, Claim::where('status', '!=', 'aprobat')->count());
+        // decizia beneficiarului: toate afirmațiile existente pornesc aprobate și sunt publice;
+        // excepție: CE, ETA și testul de coroziune din catalogul vechi de papuci, care cer documente
+        $this->assertSame(['produs.papuci.ce', 'produs.papuci.eta', 'produs.papuci.test-coroziune'],
+            Claim::where('status', '!=', 'aprobat')->orderBy('key')->pluck('key')->all());
         $this->get($url)->assertOk()->assertSee('63–315')->assertSee('Industria auto')->assertDontSee('de validat');
         $this->get('/')->assertSee('1950 × 1000 × 450');
 

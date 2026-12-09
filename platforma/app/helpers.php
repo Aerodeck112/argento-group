@@ -23,11 +23,42 @@ if (! function_exists('md')) {
             return new HtmlString('');
         }
 
-        return new HtmlString(Str::markdown($text, [
+        return new HtmlString(Str::markdown(resolve_links($text), [
             'html_input' => 'strip',
             'allow_unsafe_links' => false,
             'max_nesting_level' => 10,
         ]));
+    }
+}
+
+if (! function_exists('resolve_links')) {
+    /**
+     * Legături interne scrise independent de limbă: {page:cheie} → pagina cu acea cheie de traducere,
+     * {tech:proces} → pagina tehnologiei, ambele în limba curentă. Adresele se schimbă în admin fără a strica textele.
+     */
+    function resolve_links(?string $text, ?string $locale = null): string
+    {
+        $text = (string) $text;
+        if (! str_contains($text, '{')) {
+            return $text;
+        }
+
+        return preg_replace_callback('/\{(page|tech):([a-z0-9_\-]+)\}/', function ($m) use ($locale) {
+            if ($m[1] === 'page') {
+                return page_url($m[2], $locale);
+            }
+            $t = \App\Models\Technology::byProcess($m[2]);
+
+            return ($t && $t->is_published ? $t->url($locale) : null) ?? lurl('/', $locale);
+        }, $text);
+    }
+}
+
+if (! function_exists('link_url')) {
+    /** Link dintr-un câmp de conținut: legături interne rezolvate, apoi filtrate ca orice URL introdus în admin. */
+    function link_url(?string $url, string $fallback = '#'): string
+    {
+        return safe_url(resolve_links($url), $fallback);
     }
 }
 

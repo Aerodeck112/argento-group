@@ -12,6 +12,7 @@ const reduce = () => root.classList.contains('motion-reduce');
 const REVEAL = [
   '.sec__head', '.sec .wrap > h2', '.split__text', '.split__media', '.frame', '.illus.frame', '.card', '.company', '.fact', '.tech',
   '.flow li', '.checklist', '.cap-table', '.entry-card', '.tags li', '.prose > *', '.cards > li', '.demo__head', '.footer__grid > div',
+  '.cert', '.flowline > li', '.co-profile__side', '.spec-wrap', '.glossary > div', '.matrix-wrap',
 ].join(',');
 const SKIP = '.hero, .page-head, form, .wizard, .header, .demo__stage, .cookie-banner, [data-no-reveal]';
 

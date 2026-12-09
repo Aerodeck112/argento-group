@@ -234,7 +234,7 @@ class ContentSeeder extends Seeder
         // Paginile tehnologice ale site-ului vechi (captura din 08.12.2026) duc la noile pagini, în limba lor.
         $old = [
             'proiectare_stante' => ['stante-proiectare-productie', 'matrite-personalizate'],
-            'productie_piese' => ['productie-piese-metalice-cnc', 'produse-stantate', 'ambutisare-metal'],
+            'productie_piese' => ['productie-piese-metalice-cnc', 'ambutisare-metal'], // produse-stantate → Piese și aplicații (EditorialSeeder)
             'zincare_electrolitica' => ['zincare-electrolitica'],
             'prelucrari_cnc' => ['prelucrari-mecanice-prin-aschiere'],
             'electroeroziune' => ['prelucrari-metal-prin-eroziune-electrica'],

@@ -35,9 +35,17 @@ class PageController extends Controller
     public function render(Page $page, array $data, bool $preview = false)
     {
         $crumbs = [[$data['title'], null]];
+        $trail = [[__('Acasă'), lurl('/')]];
+        // Subpagină (părinte/copil): firul de navigare trece prin pagina părinte, dacă e publicată.
+        if (str_contains($page->slug, '/') && ($parent = Page::findPublished(strtok($page->slug, '/'), $page->locale)) && $parent->published_data) {
+            $label = ($parent->published_data['nav_title'] ?? null) ?: ($parent->nav_title ?: $parent->published_data['title']); // numele scurt din meniu
+            array_unshift($crumbs, [$label, $parent->url()]);
+            $trail[] = [$label, $parent->url()];
+        }
         $structured = [];
         if ($page->slug !== '/') {
-            $structured[] = StructuredData::breadcrumbs([[__('Acasă'), lurl('/')], [$data['title'], $page->url()]]);
+            $trail[] = [$data['title'], $page->url()];
+            $structured[] = StructuredData::breadcrumbs($trail);
         }
         if ($page->template === 'faq') {
             $faqs = Faq::published()->get();

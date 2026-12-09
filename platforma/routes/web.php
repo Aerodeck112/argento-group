@@ -32,7 +32,8 @@ foreach ($locales as $code => $l) {
         Route::get('/'.$l['segments']['technologies'].'/{slug}', [TechnologyController::class, 'show'])->where('slug', '[a-z0-9\-]+')->name('technology');
         Route::get('/'.$l['segments']['services'].'/{slug}', [PageController::class, 'service'])->where('slug', '[a-z0-9\-]+')->name('service');
         Route::get('/'.$l['segments']['projects'].'/{slug}', [PageController::class, 'project'])->where('slug', '[a-z0-9\-]+')->name('project');
-        Route::get('/{slug}', [PageController::class, 'show'])->where('slug', '[a-z0-9\-]+')->name('page');
+        // Paginile pot avea un nivel de subpagini (grup/fepo, resurse-tehnice/ghid).
+        Route::get('/{slug}', [PageController::class, 'show'])->where('slug', '[a-z0-9\-]+(?:/[a-z0-9\-]+)?')->name('page');
     });
 }
 

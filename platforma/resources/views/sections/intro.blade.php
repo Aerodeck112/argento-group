@@ -5,8 +5,10 @@
                 @if (! empty($d['heading']))<h2>{{ $d['heading'] }}</h2>@endif
                 <div class="prose">{{ md($d['body'] ?? '') }}</div>
             </div>
-            @if (! empty($d['image']))
+            @if (! empty($d['image']) && media_item($d['image']))
                 <figure class="frame split__media"><x-img :media="$d['image']" sizes="(max-width: 900px) 100vw, 50vw" /></figure>
+            @elseif (! empty($d['illus']) && view()->exists('illus.'.$d['illus']))
+                <x-illus :name="$d['illus']" class="frame split__media" />
             @endif
         </div>
     </div>

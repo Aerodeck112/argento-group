@@ -21,12 +21,15 @@
                 <h2>{{ __('Tehnologii') }}</h2>
                 <ul>
                     @foreach ($techs as $t)<li><a href="{{ $t->url() }}">{{ $t->tr('nav') ?: $t->tr('title') }}</a></li>@endforeach
-                    @foreach ($main as $i)@if (! $techs->contains(fn ($t) => $t->url() === $i->url))<li><a href="{{ safe_url($i->url) }}">{{ $i->label }}</a></li>@endif @endforeach
                 </ul>
             </div>
             <div>
                 <h2>{{ __('Informații') }}</h2>
-                <ul>@foreach ($footer as $i)<li><a href="{{ safe_url($i->url) }}">{{ $i->label }}</a></li>@endforeach</ul>
+                {{-- meniul principal (fără tehnologiile listate alături), apoi paginile secundare și politicile --}}
+                <ul>
+                    @foreach ($main as $i)@if (! $techs->contains(fn ($t) => $t->url() === url($i->url) || $t->url() === $i->url))<li><a href="{{ safe_url($i->url) }}">{{ $i->label }}</a></li>@endif @endforeach
+                    @foreach ($footer as $i)@if (! $main->contains('url', $i->url))<li><a href="{{ safe_url($i->url) }}">{{ $i->label }}</a></li>@endif @endforeach
+                </ul>
             </div>
             <div>
                 <h2>{{ __('Contact') }}</h2>

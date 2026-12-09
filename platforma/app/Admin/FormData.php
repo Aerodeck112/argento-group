@@ -42,7 +42,7 @@ class FormData
 
         return match ($f['type']) {
             'media' => 'nullable|integer|exists:media,id',
-            'url' => ['nullable', 'string', 'max:500', 'regex:/^(https?:\/\/|\/|mailto:|tel:|#)/'],
+            'url' => ['nullable', 'string', 'max:500', 'regex:/^(https?:\/\/|\/|mailto:|tel:|#|\{(page|tech):[a-z0-9_\-]+\})/'],
             'select' => 'nullable|in:'.implode(',', array_keys($f['options'] ?? [])),
             'number' => 'nullable|numeric',
             'markdown', 'textarea' => 'nullable|string|max:'.($max ?? 20000),

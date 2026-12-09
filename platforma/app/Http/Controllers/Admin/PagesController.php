@@ -73,16 +73,31 @@ class PagesController extends Controller
         return redirect()->route('admin.pages.edit', $copy)->with('warning', 'Ciorna în '.Locales::all()[$loc]['name'].' a fost creată cu textele din original. Traduceți titlul, adresa, SEO și fiecare secțiune, apoi publicați.');
     }
 
+    /**
+     * Adrese pe care nu le poate lua o pagină: rutele aplicației, codurile de limbă și segmentele traduse.
+     * La o subpagină („părinte/copil”) contează și primul segment: „tehnologii/x” sau „proiecte/x” ar fi acoperite de alte rute.
+     */
+    private function reserved(string $slug, string $loc): bool
+    {
+        $segments = collect(Locales::all())->pluck('segments')->flatMap(fn ($s) => array_map(fn ($v) => strtok($v, '/'), array_values($s)));
+        $taken = array_merge(self::RESERVED, array_keys(Locales::all()), $segments->all());
+        if (in_array($slug, array_merge(self::RESERVED, array_keys(Locales::all()), array_column(array_column(Locales::all(), 'segments'), 'services')), true)) {
+            return true;
+        }
+
+        return str_contains($slug, '/') && in_array(strtok($slug, '/'), $taken, true);
+    }
+
     public function store(Request $request)
     {
         $d = $request->validate([
             'title' => 'required|string|max:160',
-            'slug' => ['nullable', 'string', 'max:120', 'regex:/^[a-z0-9\-]+$/'],
+            'slug' => ['nullable', 'string', 'max:120', 'regex:/^[a-z0-9\-]+(\/[a-z0-9\-]+)?$/'],
             'template' => ['required', Rule::in(array_diff(array_keys(Page::TEMPLATES), ['home']))],
         ]);
         $loc = $this->locale($request);
         $slug = $d['slug'] ?: Str::slug($d['title']);
-        if (in_array($slug, self::RESERVED, true) || in_array($slug, array_column(array_column(Locales::all(), 'segments'), 'services'), true) || Page::where('slug', $slug)->where('locale', $loc)->exists()) {
+        if ($this->reserved($slug, $loc) || Page::where('slug', $slug)->where('locale', $loc)->exists()) {
             return back()->withInput()->withErrors(['slug' => 'Adresa „'.$slug.'” este deja folosită sau rezervată.']);
         }
         $page = Page::create(['title' => $d['title'], 'slug' => $slug, 'template' => $d['template'], 'status' => 'draft', 'sort' => (int) Page::max('sort') + 10, 'locale' => $loc]);
@@ -110,13 +125,13 @@ class PagesController extends Controller
             'meta_description' => 'nullable|string|max:170',
             'og_image_id' => 'nullable|integer|exists:media,id',
             'noindex' => 'nullable|boolean',
-            'slug' => ['nullable', 'string', 'max:120', 'regex:/^[a-z0-9\-]+$/'],
+            'slug' => ['nullable', 'string', 'max:120', 'regex:/^[a-z0-9\-]+(\/[a-z0-9\-]+)?$/'],
         ], ['meta_title.max' => 'Titlul SEO poate avea cel mult 70 de caractere.', 'meta_description.max' => 'Descrierea SEO poate avea cel mult 170 de caractere.']);
         $d['noindex'] = $request->boolean('noindex');
         if ($page->slug === '/' || ($page->is_system && $page->locale === Locales::default())) {
             unset($d['slug']);
         } elseif (! empty($d['slug']) && $d['slug'] !== $page->slug) {
-            if (in_array($d['slug'], self::RESERVED, true) || Page::where('slug', $d['slug'])->where('locale', $page->locale)->where('id', '!=', $page->id)->exists()) {
+            if ($this->reserved($d['slug'], $page->locale) || Page::where('slug', $d['slug'])->where('locale', $page->locale)->where('id', '!=', $page->id)->exists()) {
                 return back()->withInput()->withErrors(['slug' => 'Adresa este deja folosită sau rezervată.']);
             }
             // keep old links working (only once the page has been public)

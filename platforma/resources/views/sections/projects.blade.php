@@ -1,8 +1,11 @@
 @php $items = \App\Models\Project::published()->get(); @endphp
-@if ($items->isNotEmpty())
+@if ($items->isNotEmpty() || ! empty($d['empty']))
 <section class="sec {{ $tone ?? 'sec--white' }}">
     <div class="wrap">
         @include('sections._head')
+        @if ($items->isEmpty())
+            <p class="pending"><span class="badge badge--line">{{ __('În pregătire') }}</span> {{ $d['empty'] }}</p>
+        @else
         <div class="tiles">
             @foreach ($items as $p)
                 <a class="tile" href="{{ project_url($p) }}">
@@ -12,6 +15,7 @@
                 </a>
             @endforeach
         </div>
+        @endif
     </div>
 </section>
 @endif

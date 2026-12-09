@@ -40,7 +40,7 @@ class EditorialTest extends TestCase
 
     public function test_every_editorial_page_exists_in_every_language_with_hreflang_and_resolved_links(): void
     {
-        $this->assertCount(17, $this->keys());
+        $this->assertCount(18, $this->keys());
         foreach (Locales::enabled() as $loc) {
             foreach ($this->keys() as $key) {
                 $page = Page::where('translation_key', $key)->where('locale', $loc)->where('status', 'published')->first();

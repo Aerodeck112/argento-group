@@ -65,6 +65,15 @@ return [
                     ['title' => 'ELGAROM', 'text' => 'The group’s electrolytic zinc plating line in Târgu Mureș, with its own chemical laboratory.', 'url' => '{page:elgarom}', 'label' => 'Company profile', 'illus' => 'icon-bath'],
                 ],
             ]],
+            ['cards', [
+                'heading' => 'Management',
+                'intro' => 'We believe that quality products and services can only be made by quality people.',
+                'items' => [
+                    ['title' => 'Narcis Pop', 'text' => 'Chief Executive Officer', 'image' => 'portret-narcis-pop.jpg'],
+                    ['title' => 'Horațiu Abrudan', 'text' => 'Technical Production Director', 'image' => 'portret-horatiu-abrudan.jpg'],
+                    ['title' => 'Dorin Boțog', 'text' => 'Sales Director', 'image' => 'portret-dorin-botog.jpg'],
+                ],
+            ]],
             ['features', [
                 'heading' => 'How we work with you',
                 'intro' => '',
@@ -102,6 +111,10 @@ return [
                 'heading' => '',
                 'company' => 'grup-simex',
                 'body' => "Grup Simex is the core company of the group. This is where parts are stamped in series from sheet metal strip, on progressive stamping dies designed and built by FEPO, and where machining is carried out: turning, milling and EDM.\n\nGrup Simex holds the group’s management system certifications; details are on the [Quality and certification]({page:calitate}) page. It is also the controller of the personal data collected through this website.",
+            ]],
+            ['photo_band', [
+                'image' => 'cladire-grup-simex.jpg',
+                'caption' => 'Grup Simex production hall',
             ]],
             ['cta', [
                 'heading' => 'A part for stamping or machining?',
@@ -149,7 +162,7 @@ return [
             ['company', [
                 'heading' => '',
                 'company' => 'elgarom',
-                'body' => "ELGAROM operates the group’s electrolytic zinc plating line. The process is weak-acid: large or impact-sensitive parts are plated on racks, while small parts are plated in bulk in barrels. Passivation follows and, for small parts, a top coat on request. The baths are analysed in the line’s chemical laboratory.\n\nZinc plating can also be ordered on its own, for parts made elsewhere: a plating-only request goes directly to ELGAROM and does not require you to order the part.",
+                'body' => "ELGAROM operates the group’s electrolytic zinc plating line. The process is weak-acid: large or impact-sensitive parts are plated on racks, while small parts are plated in bulk in barrels. Passivation follows and, for small parts, a top coat on request. The baths are analysed in the line’s chemical laboratory.\n\nZinc plating can also be ordered on its own, for parts made elsewhere: a plating-only request goes directly to ELGAROM and does not require you to order the part.\n\nThe line was designed and built together with European partners. Rinse water is treated before discharge to remove chemicals harmful to the environment.",
             ]],
             ['cta', [
                 'heading' => 'Do you have parts to zinc plate?',
@@ -212,7 +225,8 @@ return [
                 'intro' => 'Sheet steel fixings with electrolytic zinc plating.',
                 'items' => [
                     ['title' => 'Post bases', 'text' => 'U-shaped supports for timber posts and beams: with or without a rod, in 4 and 5 mm thickness.', 'url' => '{page:papuci-de-reazem}', 'label' => 'Data sheet', 'image' => 'papuc-de-reazem-tija.jpg'],
-                    ['title' => 'Angle bracket', 'text' => 'A part with two flanges at right angles, for reinforcing and protecting corner joints.', 'url' => '{page:coltar-metalic}', 'label' => 'Details', 'illus' => 'corner-bracket'],
+                    ['title' => 'Angle bracket', 'text' => 'A part with two flanges at right angles, for reinforcing and protecting corner joints.', 'url' => '{page:coltar-metalic}', 'label' => 'Details', 'image' => 'coltar-metalic.jpg'],
+                    ['title' => 'Solar panel mounting parts', 'text' => 'Roof tile hooks, flat roof fixings and brackets for metal roofs, stamped and zinc plated.', 'url' => '{page:fixari-fotovoltaice}', 'label' => 'Details', 'image' => 'fixare-fv-carlig-tigla.jpg'],
                 ],
             ]],
             ['cards', [
@@ -327,7 +341,7 @@ return [
             ['intro', [
                 'heading' => 'Use',
                 'body' => "The perforated metal angle bracket connects two elements set at right angles, most often in timber construction: beams, rafters, posts, shelving and furniture. The holes in both flanges allow fixing with nails or screws.\n\nDimensions, thickness and hole layout are defined by the application. For your own series, send the drawing or the basic dimensions and the annual volume.",
-                'illus' => 'corner-bracket',
+                'image' => 'coltar-metalic.jpg',
                 'image_side' => 'right',
             ]],
             ['features', [
@@ -350,6 +364,34 @@ return [
         ],
     ],
 
+    'fixari-fotovoltaice' => [
+        'template' => 'standard',
+        'title' => 'Solar panel mounting parts',
+        'nav' => 'Solar mounting parts',
+        'lead' => 'Roof tile hooks, flat roof fixings and brackets for metal roofs, stamped from steel and electrolytically zinc plated within the group.',
+        'meta_title' => 'Solar panel mounting parts | ARGENTO GROUP',
+        'meta_description' => 'Roof tile hooks, flat roof fixings and brackets for metal roofs for solar panels, stamped from steel and electrolytically zinc plated within the group.',
+        'sections' => [
+            ['text', [
+                'heading' => 'What the range includes',
+                'body' => "- **Adjustable hook for universal roof tiles**\n- **Fixed hook for universal roof tiles**\n- **Flat roof mounting parts**\n- **Bracket for metal sheet roofs**\n\nThe parts are stamped from steel strip and electrolytically zinc plated on the group's line. Dimensions, thickness and holes are set to suit the mounting system and the roof type. For your own series, send the drawing or a reference part.",
+            ]],
+            ['gallery', [
+                'heading' => 'Examples from production',
+                'intro' => '',
+                'images' => ['fixare-fv-carlig-tigla.jpg', 'fixare-fv-carlig-profil.jpg', 'fixare-fv-prindere-panou.jpg', 'fixare-fv-prindere-profil.jpg'],
+            ]],
+            ['cta', [
+                'heading' => 'Need mounting parts in series?',
+                'text' => 'Send the drawing or a reference part, the material and the annual volume.',
+                'button_label' => 'Send the drawing',
+                'button_url' => '{page:solicita-oferta}?proces=productie_piese&intrare=desen#formular',
+                'secondary_label' => 'All parts',
+                'secondary_url' => '{page:piese}',
+            ]],
+        ],
+    ],
+
     'industrii' => [
         'template' => 'industries',
         'title' => 'Industries',
@@ -367,6 +409,8 @@ return [
                     ['title' => 'Construction', 'text' => 'Zinc-plated sheet metal fixings for timber and steel structures, such as post bases and angle brackets.', 'url' => '{page:piese}', 'label' => 'Parts and applications', 'illus' => 'icon-build'],
                     ['title' => 'Agricultural machinery', 'text' => 'Bent or deep-drawn sheet metal parts and machined parts, zinc plated for outdoor use.', 'url' => '{tech:productie_piese}', 'label' => 'Parts production', 'illus' => 'icon-agri'],
                     ['title' => 'Electrical equipment', 'text' => 'Contacts, clamps, brackets and sheet metal housings, with dense hole patterns and dimensions that repeat from one part to the next.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Progressive die stamping', 'illus' => 'icon-electric'],
+                    ['title' => 'Household appliances', 'text' => 'Hinges, panels, brackets and sheet metal housings for household appliances, stamped in series and zinc plated where needed.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Progressive die stamping', 'illus' => 'icon-press'],
+                    ['title' => 'Industrial equipment and petrochemicals', 'text' => 'Turned, milled and EDM-machined parts for machinery, installations and industrial equipment, including the petrochemical industry.', 'url' => '{tech:prelucrari_cnc}', 'label' => 'CNC machining', 'illus' => 'icon-die'],
                 ],
                 'note' => 'These are the sectors we target commercially, not a client list. Completed projects appear on the [Projects]({page:proiecte}) page, only with the clients’ consent.',
             ]],
@@ -531,6 +575,11 @@ return [
                     ['term' => 'Embossing', 'text' => 'Shallow forming for stiffening ribs, lettering or markings.'],
                     ['term' => 'Seaming', 'text' => 'Joining two sheets by bends parallel to the edge.'],
                     ['term' => 'Eyelet and collar riveting', 'text' => 'Joining parts by deforming eyelets or the collar of one of the parts.'],
+                    ['term' => 'Cutting die and forming die', 'text' => 'In current practice, a cutting die performs only cutting operations, while a forming die performs at least one plastic forming operation. Both work cold, on a press, and are not injection or casting moulds.'],
+                    ['term' => 'Cold and hot deep drawing', 'text' => 'Cold drawing, without heating the blank, is used for thin sheet. Hot drawing, with the blank heated first, is used for thick or hard material and simple shapes.'],
+                    ['term' => 'Shaving', 'text' => 'Cutting the excess material from the part contour to reach the final dimension and a clean edge.'],
+                    ['term' => 'Tab joining', 'text' => 'Joining two parts by bending one over the other or by lancing them together.'],
+                    ['term' => 'Coining', 'text' => 'Imprinting a profile or pattern on the part surface by plastic deformation between punch and die, as with coins and medals.'],
                     ['term' => 'Trial batch', 'text' => 'The first parts produced with the new tool, sent to the client for approval before series production.'],
                     ['term' => 'Electrolytic zinc plating', 'text' => 'Depositing a zinc layer on the part by electrolysis, in a bath of zinc salts.'],
                     ['term' => 'Passivation', 'text' => 'A conversion treatment after zinc plating that slows down zinc corrosion and gives the final colour.'],

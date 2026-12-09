@@ -63,6 +63,15 @@ return [
                     ['title' => 'ELGAROM', 'text' => 'La ligne de zingage électrolytique du groupe, à Târgu Mureș, avec son propre laboratoire de chimie.', 'url' => '{page:elgarom}', 'label' => 'Profil de la société', 'illus' => 'icon-bath'],
                 ],
             ]],
+            ['cards', [
+                'heading' => 'Direction',
+                'intro' => 'Nous croyons que des produits et des services de qualité ne peuvent naître que de personnes de qualité.',
+                'items' => [
+                    ['title' => 'Narcis Pop', 'text' => 'Directeur général', 'image' => 'portret-narcis-pop.jpg'],
+                    ['title' => 'Horațiu Abrudan', 'text' => 'Directeur technique de la production', 'image' => 'portret-horatiu-abrudan.jpg'],
+                    ['title' => 'Dorin Boțog', 'text' => 'Directeur commercial', 'image' => 'portret-dorin-botog.jpg'],
+                ],
+            ]],
             ['features', [
                 'heading' => 'Comment nous travaillons avec vous',
                 'intro' => '',
@@ -100,6 +109,10 @@ return [
                 'heading' => '',
                 'company' => 'grup-simex',
                 'body' => "Grup Simex est la société principale du groupe. C’est ici que les pièces sont découpées en série à partir de bande de tôle, dans des outils à suivre conçus et fabriqués par FEPO, et que sont réalisés les usinages : tournage, fraisage et électroérosion.\n\nGrup Simex détient les certifications des systèmes de management du groupe ; les détails figurent sur la page [Qualité et certifications]({page:calitate}). C’est aussi le responsable du traitement des données personnelles collectées via ce site.",
+            ]],
+            ['photo_band', [
+                'image' => 'cladire-grup-simex.jpg',
+                'caption' => 'Le bâtiment de production de Grup Simex',
             ]],
             ['cta', [
                 'heading' => 'Une pièce à découper ou à usiner ?',
@@ -147,7 +160,7 @@ return [
             ['company', [
                 'heading' => '',
                 'company' => 'elgarom',
-                'body' => "ELGAROM exploite la ligne de zingage électrolytique du groupe. Le procédé est faiblement acide : les pièces grandes ou sensibles aux chocs sont zinguées à l’attache, les petites pièces en vrac, au tonneau. Viennent ensuite la passivation et, pour les petites pièces et sur demande, le top coat. Les bains sont analysés au laboratoire de chimie de la ligne.\n\nLe zingage peut aussi être commandé séparément, pour des pièces fabriquées ailleurs : une demande de zingage seul parvient directement à ELGAROM et n’implique pas de commander la pièce.",
+                'body' => "ELGAROM exploite la ligne de zingage électrolytique du groupe. Le procédé est faiblement acide : les pièces grandes ou sensibles aux chocs sont zinguées à l’attache, les petites pièces en vrac, au tonneau. Viennent ensuite la passivation et, pour les petites pièces et sur demande, le top coat. Les bains sont analysés au laboratoire de chimie de la ligne.\n\nLe zingage peut aussi être commandé séparément, pour des pièces fabriquées ailleurs : une demande de zingage seul parvient directement à ELGAROM et n’implique pas de commander la pièce.\n\nLa ligne a été conçue et construite avec des partenaires européens. Les eaux de rinçage sont traitées avant rejet, afin d’en extraire les substances chimiques nocives pour l’environnement.",
             ]],
             ['cta', [
                 'heading' => 'Vous avez des pièces à zinguer ?',
@@ -210,7 +223,8 @@ return [
                 'intro' => 'Éléments de fixation en tôle d’acier, zingués électrolytiquement.',
                 'items' => [
                     ['title' => 'Pieds de poteau', 'text' => 'Supports en U pour poteaux et poutres en bois : avec ou sans tige, épaisseurs de 4 et 5 mm.', 'url' => '{page:papuci-de-reazem}', 'label' => 'Fiche technique', 'image' => 'papuc-de-reazem-tija.jpg'],
-                    ['title' => 'Équerre métallique', 'text' => 'Pièce à deux ailes à angle droit, pour renforcer et protéger les assemblages d’angle.', 'url' => '{page:coltar-metalic}', 'label' => 'Détails', 'illus' => 'corner-bracket'],
+                    ['title' => 'Équerre métallique', 'text' => 'Pièce à deux ailes à angle droit, pour renforcer et protéger les assemblages d’angle.', 'url' => '{page:coltar-metalic}', 'label' => 'Détails', 'image' => 'coltar-metalic.jpg'],
+                    ['title' => 'Fixations pour panneaux photovoltaïques', 'text' => 'Crochets pour tuiles, fixations pour toits plats et pattes pour couvertures en tôle, découpés et zingués.', 'url' => '{page:fixari-fotovoltaice}', 'label' => 'Détails', 'image' => 'fixare-fv-carlig-tigla.jpg'],
                 ],
             ]],
             ['cards', [
@@ -325,7 +339,7 @@ return [
             ['intro', [
                 'heading' => 'Utilisation',
                 'body' => "L’équerre métallique perforée relie deux éléments placés à angle droit, le plus souvent dans la construction bois : poutres, chevrons, poteaux, étagères et mobilier. Les trous sur les deux ailes permettent la fixation par pointes ou par vis.\n\nLes dimensions, l’épaisseur et la disposition des trous sont définies selon l’application. Pour une série propre, envoyez le plan ou les cotes principales et le volume annuel.",
-                'illus' => 'corner-bracket',
+                'image' => 'coltar-metalic.jpg',
                 'image_side' => 'right',
             ]],
             ['features', [
@@ -348,6 +362,34 @@ return [
         ],
     ],
 
+    'fixari-fotovoltaice' => [
+        'template' => 'standard',
+        'title' => 'Fixations pour panneaux photovoltaïques',
+        'nav' => 'Fixations photovoltaïques',
+        'lead' => 'Crochets pour tuiles, fixations pour toits plats et pattes pour couvertures en tôle, découpés dans l’acier et zingués électrolytiquement dans le groupe.',
+        'meta_title' => 'Fixations pour panneaux photovoltaïques | ARGENTO GROUP',
+        'meta_description' => 'Crochets pour tuiles, fixations pour toits plats et pattes pour couvertures en tôle pour panneaux photovoltaïques, découpés et zingués électrolytiquement.',
+        'sections' => [
+            ['text', [
+                'heading' => 'Ce que comprend la gamme',
+                'body' => "- **Crochet réglable pour tuile universelle**\n- **Crochet fixe pour tuile universelle**\n- **Fixations pour toits plats**\n- **Patte de fixation sur tôle**\n\nLes pièces sont découpées dans du feuillard d’acier et zinguées électrolytiquement sur la ligne du groupe. Dimensions, épaisseur et perçages s’adaptent au système de montage et au type de toit. Pour votre propre série, envoyez le plan ou une pièce de référence.",
+            ]],
+            ['gallery', [
+                'heading' => 'Exemples de production',
+                'intro' => '',
+                'images' => ['fixare-fv-carlig-tigla.jpg', 'fixare-fv-carlig-profil.jpg', 'fixare-fv-prindere-panou.jpg', 'fixare-fv-prindere-profil.jpg'],
+            ]],
+            ['cta', [
+                'heading' => 'Besoin de fixations en série ?',
+                'text' => 'Envoyez le plan ou une pièce de référence, le matériau et le volume annuel.',
+                'button_label' => 'Envoyer le plan',
+                'button_url' => '{page:solicita-oferta}?proces=productie_piese&intrare=desen#formular',
+                'secondary_label' => 'Toutes les pièces',
+                'secondary_url' => '{page:piese}',
+            ]],
+        ],
+    ],
+
     'industrii' => [
         'template' => 'industries',
         'title' => 'Secteurs',
@@ -365,6 +407,8 @@ return [
                     ['title' => 'Bâtiment', 'text' => 'Éléments de fixation en tôle zinguée pour structures bois et métal, comme les pieds de poteau et les équerres.', 'url' => '{page:piese}', 'label' => 'Pièces et applications', 'illus' => 'icon-build'],
                     ['title' => 'Machinisme agricole', 'text' => 'Pièces en tôle pliées ou embouties et pièces usinées, zinguées pour une utilisation en extérieur.', 'url' => '{tech:productie_piese}', 'label' => 'Production de pièces métalliques', 'illus' => 'icon-agri'],
                     ['title' => 'Équipements électriques', 'text' => 'Contacts, brides, supports et boîtiers en tôle, avec des trous rapprochés et des cotes répétables d’une pièce à l’autre.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Découpage en outil à suivre', 'illus' => 'icon-electric'],
+                    ['title' => 'Électroménager', 'text' => 'Charnières, panneaux, supports et carters en tôle pour l’électroménager, découpés en série et zingués si nécessaire.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Découpage en outil à suivre', 'illus' => 'icon-press'],
+                    ['title' => 'Équipements industriels et pétrochimie', 'text' => 'Pièces tournées, fraisées et usinées par électroérosion pour machines, installations et équipements industriels, y compris pour la pétrochimie.', 'url' => '{tech:prelucrari_cnc}', 'label' => 'Usinage CNC', 'illus' => 'icon-die'],
                 ],
                 'note' => 'Ce sont les secteurs visés commercialement, pas une liste de clients. Les projets réalisés figurent sur la page [Projets]({page:proiecte}), uniquement avec l’accord des clients.',
             ]],
@@ -529,6 +573,11 @@ return [
                     ['term' => 'Repoussage (nervurage)', 'text' => 'Déformation de faible profondeur pour des nervures de raidissement, des inscriptions ou des marquages.'],
                     ['term' => 'Agrafage', 'text' => 'Assemblage de deux tôles par des plis parallèles au bord.'],
                     ['term' => 'Rivetage', 'text' => 'Assemblage de pièces par déformation de rivets ou du collet de l’une des pièces.'],
+                    ['term' => 'Outil de découpage et outil de formage', 'text' => 'Dans la pratique actuelle, l’outil de découpage n’effectue que des opérations de coupe, l’outil de formage au moins une opération de déformation plastique. Tous deux travaillent à froid, sur presse, et ne sont pas des moules d’injection ou de fonderie.'],
+                    ['term' => 'Emboutissage à froid et à chaud', 'text' => 'À froid, sans chauffer le flan, pour les tôles minces. À chaud, avec chauffage préalable, pour les fortes épaisseurs ou les matériaux durs et les formes simples.'],
+                    ['term' => 'Calibrage par rasage', 'text' => 'Découpe de la surépaisseur sur le contour de la pièce, pour la cote finale et un bord net.'],
+                    ['term' => 'Assemblage par pattes', 'text' => 'Assemblage de deux pièces en repliant l’une sur l’autre ou en les crevant ensemble.'],
+                    ['term' => 'Frappe à froid', 'text' => 'Impression d’un profil ou d’un motif sur la surface de la pièce par déformation plastique entre poinçon et matrice, comme pour les pièces de monnaie et les médailles.'],
                     ['term' => 'Présérie (lot d’échantillons)', 'text' => 'Premières pièces obtenues avec l’outil neuf, envoyées au client pour validation avant la série.'],
                     ['term' => 'Zingage électrolytique', 'text' => 'Dépôt d’une couche de zinc sur la pièce par électrolyse, dans un bain de sels de zinc.'],
                     ['term' => 'Passivation', 'text' => 'Traitement de conversion après zingage, qui ralentit la corrosion du zinc et donne la teinte finale.'],

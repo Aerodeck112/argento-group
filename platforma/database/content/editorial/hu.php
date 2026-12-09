@@ -62,6 +62,15 @@ return [
                     ['title' => 'ELGAROM', 'text' => 'A csoport galvanikus horganyzó sora Marosvásárhelyen (Târgu Mureș), saját vegyi laboratóriummal.', 'url' => '{page:elgarom}', 'label' => 'A cég bemutatása', 'illus' => 'icon-bath'],
                 ],
             ]],
+            ['cards', [
+                'heading' => 'Vezetőség',
+                'intro' => 'Hisszük, hogy minőségi termékeket és szolgáltatásokat csak minőségi emberek tudnak létrehozni.',
+                'items' => [
+                    ['title' => 'Narcis Pop', 'text' => 'Vezérigazgató', 'image' => 'portret-narcis-pop.jpg'],
+                    ['title' => 'Horațiu Abrudan', 'text' => 'Műszaki gyártási igazgató', 'image' => 'portret-horatiu-abrudan.jpg'],
+                    ['title' => 'Dorin Boțog', 'text' => 'Értékesítési igazgató', 'image' => 'portret-dorin-botog.jpg'],
+                ],
+            ]],
             ['features', [
                 'heading' => 'Hogyan dolgozunk Önnel',
                 'intro' => '',
@@ -99,6 +108,10 @@ return [
                 'heading' => '',
                 'company' => 'grup-simex',
                 'body' => "A Grup Simex a csoport törzscége. Itt sajtolják sorozatban a lemezszalagból készülő alkatrészeket, a FEPO által tervezett és gyártott progresszív sajtolószerszámokkal, és itt végzik a forgácsoló megmunkálást: esztergálást, marást és szikraforgácsolást.\n\nA csoport irányítási rendszereinek tanúsítványai a Grup Simex nevére szólnak; a részleteket a [Minőség és tanúsítványok]({page:calitate}) oldalon találja. A Grup Simex egyben az ezen a weboldalon keresztül gyűjtött személyes adatok adatkezelője.",
+            ]],
+            ['photo_band', [
+                'image' => 'cladire-grup-simex.jpg',
+                'caption' => 'A Grup Simex gyártócsarnoka',
             ]],
             ['cta', [
                 'heading' => 'Sajtolandó vagy megmunkálandó alkatrésze van?',
@@ -146,7 +159,7 @@ return [
             ['company', [
                 'heading' => '',
                 'company' => 'elgarom',
-                'body' => "Az ELGAROM üzemelteti a csoport galvanikus horganyzó sorát. Az eljárás gyengén savas: a nagy vagy ütésre érzékeny alkatrészeket függesztve, a kis, ömlesztett alkatrészeket dobban horganyozzuk. Ezt passziválás követi, a kis alkatrészeknél kérésre top coat bevonat is. A fürdőket a sor vegyi laboratóriumában elemzik.\n\nA horganyzás külön is megrendelhető, máshol gyártott alkatrészekhez: a csak horganyzásra szóló ajánlatkérés közvetlenül az ELGAROM-hoz kerül, és nem jár együtt az alkatrész megrendelésével.",
+                'body' => "Az ELGAROM üzemelteti a csoport galvanikus horganyzó sorát. Az eljárás gyengén savas: a nagy vagy ütésre érzékeny alkatrészeket függesztve, a kis, ömlesztett alkatrészeket dobban horganyozzuk. Ezt passziválás követi, a kis alkatrészeknél kérésre top coat bevonat is. A fürdőket a sor vegyi laboratóriumában elemzik.\n\nA horganyzás külön is megrendelhető, máshol gyártott alkatrészekhez: a csak horganyzásra szóló ajánlatkérés közvetlenül az ELGAROM-hoz kerül, és nem jár együtt az alkatrész megrendelésével.\n\nA sort európai partnerekkel közösen tervezték és építették. Az öblítővizet elvezetés előtt kezeljük, hogy eltávolítsuk belőle a környezetre káros vegyi anyagokat.",
             ]],
             ['cta', [
                 'heading' => 'Horganyzandó alkatrészei vannak?',
@@ -209,7 +222,8 @@ return [
                 'intro' => 'Rögzítőelemek acéllemezből, galvanikusan horganyozva.',
                 'items' => [
                     ['title' => 'Oszloptalpak', 'text' => 'U alakú tartók fa oszlopokhoz és gerendákhoz: rúddal vagy anélkül, 4 és 5 mm vastagságban.', 'url' => '{page:papuci-de-reazem}', 'label' => 'Műszaki adatlap', 'image' => 'papuc-de-reazem-tija.jpg'],
-                    ['title' => 'Fém sarokelem', 'text' => 'Két, derékszögben álló szárú elem sarokkötések megerősítésére és védelmére.', 'url' => '{page:coltar-metalic}', 'label' => 'Részletek', 'illus' => 'corner-bracket'],
+                    ['title' => 'Fém sarokelem', 'text' => 'Két, derékszögben álló szárú elem sarokkötések megerősítésére és védelmére.', 'url' => '{page:coltar-metalic}', 'label' => 'Részletek', 'image' => 'coltar-metalic.jpg'],
+                    ['title' => 'Napelem-rögzítő elemek', 'text' => 'Cserépkampók, lapostetős rögzítők és trapézlemezes tetőkhöz való tartók, sajtolva és horganyozva.', 'url' => '{page:fixari-fotovoltaice}', 'label' => 'Részletek', 'image' => 'fixare-fv-carlig-tigla.jpg'],
                 ],
             ]],
             ['cards', [
@@ -324,7 +338,7 @@ return [
             ['intro', [
                 'heading' => 'Alkalmazás',
                 'body' => "A perforált fém sarokelem két, derékszögben álló elemet köt össze, leggyakrabban faszerkezetekben: gerendákat, szarufákat, oszlopokat, polcokat és bútorokat. A két szár furatai szeges vagy csavaros rögzítést tesznek lehetővé.\n\nA méreteket, a vastagságot és a furatkiosztást az alkalmazáshoz igazítjuk. Saját sorozathoz küldje el a rajzot vagy az alapméreteket és az éves mennyiséget.",
-                'illus' => 'corner-bracket',
+                'image' => 'coltar-metalic.jpg',
                 'image_side' => 'right',
             ]],
             ['features', [
@@ -347,6 +361,34 @@ return [
         ],
     ],
 
+    'fixari-fotovoltaice' => [
+        'template' => 'standard',
+        'title' => 'Napelem-rögzítő elemek',
+        'nav' => 'Napelem-rögzítők',
+        'lead' => 'Cserépkampók, lapostetős rögzítők és lemeztetőkhöz való tartók, acélból sajtolva és a csoporton belül galvanikusan horganyozva.',
+        'meta_title' => 'Napelem-rögzítő elemek | ARGENTO GROUP',
+        'meta_description' => 'Cserépkampók, lapostetős rögzítők és lemeztetős tartók napelemekhez, acélból sajtolva és a csoporton belül galvanikusan horganyozva.',
+        'sections' => [
+            ['text', [
+                'heading' => 'Mit tartalmaz a választék',
+                'body' => "- **Állítható kampó univerzális cseréphez**\n- **Fix kampó univerzális cseréphez**\n- **Rögzítőelemek lapostetőhöz**\n- **Tartó lemeztetőhöz**\n\nAz alkatrészeket acélszalagból sajtoljuk, és a csoport horganyzósorán galvanikusan horganyozzuk. A méreteket, a vastagságot és a furatokat a szerelési rendszerhez és a tető típusához igazítjuk. Saját sorozathoz küldje el a rajzot vagy egy mintadarabot.",
+            ]],
+            ['gallery', [
+                'heading' => 'Példák a gyártásból',
+                'intro' => '',
+                'images' => ['fixare-fv-carlig-tigla.jpg', 'fixare-fv-carlig-profil.jpg', 'fixare-fv-prindere-panou.jpg', 'fixare-fv-prindere-profil.jpg'],
+            ]],
+            ['cta', [
+                'heading' => 'Rögzítőelemekre van szüksége sorozatban?',
+                'text' => 'Küldje el a rajzot vagy egy mintadarabot, az anyagot és az éves mennyiséget.',
+                'button_label' => 'Rajz küldése',
+                'button_url' => '{page:solicita-oferta}?proces=productie_piese&intrare=desen#formular',
+                'secondary_label' => 'Összes alkatrész',
+                'secondary_url' => '{page:piese}',
+            ]],
+        ],
+    ],
+
     'industrii' => [
         'template' => 'industries',
         'title' => 'Iparágak',
@@ -364,6 +406,8 @@ return [
                     ['title' => 'Építőipar', 'text' => 'Horganyzott lemez rögzítőelemek fa- és fémszerkezetekhez, például oszloptalpak és sarokelemek.', 'url' => '{page:piese}', 'label' => 'Alkatrészek és alkalmazások', 'illus' => 'icon-build'],
                     ['title' => 'Mezőgazdasági gépek', 'text' => 'Hajlított vagy mélyhúzott lemezalkatrészek és forgácsolt alkatrészek, kültéri használatra horganyozva.', 'url' => '{tech:productie_piese}', 'label' => 'Fémalkatrész-gyártás', 'illus' => 'icon-agri'],
                     ['title' => 'Villamos berendezések', 'text' => 'Lemezből készült érintkezők, bilincsek, tartók és házak, sűrű lyukasztással és darabról darabra ismételhető méretekkel.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Progresszív sajtolás', 'illus' => 'icon-electric'],
+                    ['title' => 'Háztartási gépek', 'text' => 'Zsanérok, panelek, tartók és lemezházak háztartási gépekhez, sorozatban sajtolva és szükség szerint horganyozva.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Progresszív sajtolás', 'illus' => 'icon-press'],
+                    ['title' => 'Ipari berendezések és petrolkémia', 'text' => 'Esztergált, mart és szikraforgácsolt alkatrészek gépekhez, létesítményekhez és ipari berendezésekhez, a petrolkémiai ipart is beleértve.', 'url' => '{tech:prelucrari_cnc}', 'label' => 'CNC-megmunkálás', 'illus' => 'icon-die'],
                 ],
                 'note' => 'Ezek a kereskedelmileg megcélzott ágazatok, nem ügyféllista. A megvalósult projektek a [Projektek]({page:proiecte}) oldalon jelennek meg, kizárólag az ügyfelek hozzájárulásával.',
             ]],
@@ -528,6 +572,11 @@ return [
                     ['term' => 'Domborítás', 'text' => 'Kis mélységű alakítás merevítő bordák, feliratok vagy jelölések készítéséhez.'],
                     ['term' => 'Korcolás', 'text' => 'Két lemez összekötése az élükkel párhuzamos hajlításokkal.'],
                     ['term' => 'Csőszegecselés', 'text' => 'Alkatrészek összekötése csőszegecsek vagy az egyik alkatrész gallérjának alakításával.'],
+                    ['term' => 'Vágószerszám és alakítószerszám', 'text' => 'A mai gyakorlatban a vágószerszám csak vágási műveleteket végez, az alakítószerszám legalább egy képlékeny alakítást. Mindkettő hidegen, présen dolgozik, és nem fröccsöntő- vagy öntőforma.'],
+                    ['term' => 'Hideg és meleg mélyhúzás', 'text' => 'Hidegen, a munkadarab melegítése nélkül, vékony lemezekhez. Melegen, előzetes melegítéssel, nagy vastagsághoz vagy kemény anyagokhoz és egyszerű formákhoz.'],
+                    ['term' => 'Utánvágás', 'text' => 'A felesleges anyag levágása az alkatrész kontúrjáról a végső méret és a tiszta él érdekében.'],
+                    ['term' => 'Fülhajlításos kötés', 'text' => 'Két alkatrész összekötése az egyik ráhajlításával a másikra vagy közös bevágásukkal.'],
+                    ['term' => 'Prégelés', 'text' => 'Profil vagy minta benyomása az alkatrész felületébe képlékeny alakítással, bélyeg és matrica között, mint az érméknél és érmeknél.'],
                     ['term' => 'Próbasorozat', 'text' => 'Az új szerszámmal készült első alkatrészek, amelyeket a sorozatgyártás előtt jóváhagyásra küldünk az ügyfélnek.'],
                     ['term' => 'Galvanikus horganyzás', 'text' => 'Cinkréteg leválasztása az alkatrészre elektrolízissel, cinksókat tartalmazó fürdőben.'],
                     ['term' => 'Passziválás', 'text' => 'Horganyzás utáni konverziós kezelés, amely lassítja a cink korrózióját, és megadja a végső színt.'],

@@ -19,8 +19,17 @@ class MediaService
 
     public const MAX_EDGE = 2560;
 
+    /** Doar în teste: aceeași imagine sursă se procesează o dată pe rulare (seeder-ele rulează la fiecare test). */
+    private static array $testMemo = [];
+
     public function storeImage(string $sourcePath, string $originalName, string $folder = 'general', ?string $alt = null, ?int $userId = null): Media
     {
+        $memoKey = app()->runningUnitTests() && is_file($sourcePath) ? sha1_file($sourcePath) : null;
+        if ($memoKey && isset(self::$testMemo[$memoKey]) && is_file(public_path('media/'.self::$testMemo[$memoKey]['path']))) {
+            return Media::create(self::$testMemo[$memoKey] + [
+                'original_name' => Str::limit($originalName, 250, ''), 'alt' => $alt, 'folder' => $folder, 'created_by' => $userId,
+            ]);
+        }
         $info = @getimagesize($sourcePath);
         $mime = (new \finfo(FILEINFO_MIME_TYPE))->file($sourcePath);
         $allowed = ['image/jpeg', 'image/png', 'image/webp'];
@@ -92,16 +101,22 @@ class MediaService
         }
         imagedestroy($src);
 
-        return Media::create([
+        $file = [
             'path' => $mainRel,
-            'original_name' => Str::limit($originalName, 250, ''),
             'mime' => $hasAlpha ? 'image/png' : 'image/jpeg',
             'size' => filesize(public_path('media/'.$mainRel)),
             'width' => $mw,
             'height' => $mh,
+            'variants' => $variants,
+        ];
+        if ($memoKey) {
+            self::$testMemo[$memoKey] = $file;
+        }
+
+        return Media::create($file + [
+            'original_name' => Str::limit($originalName, 250, ''),
             'alt' => $alt,
             'folder' => $folder,
-            'variants' => $variants,
             'created_by' => $userId,
         ]);
     }

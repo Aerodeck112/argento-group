@@ -26,6 +26,16 @@
         'zincare-electrolitica' => [[__('Gabarit maxim pe dispozitiv'), 'zincare.gabarit'], [__('Încărcare maximă în tambur'), 'zincare.tambur']],
     ][$tech->key] ?? []), fn ($r) => $r['c']);
     $a = $answers;
+    // Galerii cu fotografiile reale din arhiva site-ului vechi (lipsa fișierelor ascunde secțiunea).
+    $gallery = [
+        'proiectare-stante' => [__('Ștanțe executate în grup'), __('Ștanța progresivă și matrița pentru balamaua „Balama 100”, după execuție.'),
+            ['stanta-balama-1.jpg', 'stanta-balama-2.jpg', 'stanta-balama-3.jpg', 'stanta-balama-4.jpg', 'matrita-balama-1.jpg', 'matrita-balama-2.jpg']],
+        'productie-piese' => [__('Din producția noastră'), __('Elemente de fixare pentru panouri fotovoltaice, ștanțate și zincate în grup.'),
+            ['fixare-fv-carlig-tigla.jpg', 'fixare-fv-carlig-profil.jpg', 'fixare-fv-prindere-panou.jpg', 'fixare-fv-prindere-profil.jpg']],
+        'zincare-electrolitica' => [__('Linia de zincare în imagini'), __('Procesul monitorizat electronic, piese mici zincate în tambur și pasivări în culori diferite.'),
+            ['zincare-panou-comanda.jpg', 'zincare-piulite-tambur.jpg', 'zincare-piese-stantate.jpg', 'zincare-pasivare-culori.jpg']],
+    ][$tech->key] ?? null;
+    $galleryIds = $gallery ? array_values(array_filter(array_map(fn ($f) => media_named($f)?->id, $gallery[2]))) : [];
 @endphp
 @section('content')
     <header @class(["page-head", "page-head--tech", "on-dark", "page-head--illus" => ! $photoTool && $illTool])>
@@ -118,6 +128,10 @@
             <ol class="flow">@foreach ($a['verification']['steps'] ?? [] as $s)<li>{{ $s }}</li>@endforeach</ol>
         </div>
     </section>
+    @endif
+
+    @if ($galleryIds)
+        @include('sections.gallery', ['d' => ['heading' => $gallery[0], 'intro' => $gallery[1], 'images' => $galleryIds], 'tone' => 'sec--zinc'])
     @endif
 
     @if (! empty($a['intake']))

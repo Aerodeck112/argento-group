@@ -23,6 +23,12 @@ class ContentSeeder extends Seeder
 {
     private array $m = [];
 
+    /** Cărțile de vizită digitale ale site-ului vechi (/narcis-pop, /dorin-botog), cu vCard-ul de pe vcard.link. */
+    public const CARDS = [
+        ['slug' => 'narcis-pop', 'name' => 'Narcis Pop', 'role' => 'Director general', 'vcard' => 'https://vcard.link/card/Dkdt.vcf', 'photo' => 'portret-narcis-pop.jpg'],
+        ['slug' => 'dorin-botog', 'name' => 'Dorin Boțog', 'role' => 'Director vânzări', 'vcard' => 'https://vcard.link/card/Ddyv.vcf', 'photo' => 'portret-dorin-botog.jpg'],
+    ];
+
     public function run(): void
     {
         if (Page::exists()) {
@@ -112,6 +118,10 @@ class ContentSeeder extends Seeder
             'footer.text.bg' => 'ARGENTO GROUP обединява Grup Simex, FEPO и ELGAROM: проектиране на щанцови инструменти, производство на метални детайли и електролитно поцинковане в окръг Муреш, Румъния.',
             'footer.text.it' => 'ARGENTO GROUP riunisce Grup Simex, FEPO ed ELGAROM: progettazione di stampi, produzione di pezzi metallici e zincatura elettrolitica, nel distretto di Mureș, Romania.',
             'footer.text.fr' => 'ARGENTO GROUP réunit Grup Simex, FEPO et ELGAROM : conception d\'outillage, production de pièces métalliques et zingage électrolytique, dans le département de Mureș, Roumanie.',
+            // Profilurile din subsolul și din cărțile de vizită ale site-ului vechi (captura din 08.12.2026).
+            'social.facebook' => 'https://www.facebook.com/profile.php?id=100087476215806',
+            'social.linkedin' => 'https://www.linkedin.com/company/argento-group-romania',
+            'cards.people' => self::CARDS,
             'seo.site_name' => 'ARGENTO GROUP',
             'seo.default_description' => 'Componente metalice de la desen la serie: proiectare ștanțe, ștanțare progresivă, prelucrări mecanice și zincare electrolitică. Trimiteți desenul pentru analiză tehnică.',
             'seo.default_og_image_id' => $this->mid('stanta-progresiva'),

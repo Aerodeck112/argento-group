@@ -67,6 +67,15 @@ return [
                     ['title' => 'ELGAROM', 'text' => 'Linia de zincare electrolitică a grupului, în Târgu Mureș, cu laborator chimic propriu.', 'url' => '{page:elgarom}', 'label' => 'Profilul companiei', 'illus' => 'icon-bath'],
                 ],
             ]],
+            ['cards', [
+                'heading' => 'Conducerea',
+                'intro' => 'Credem că produsele și serviciile de calitate pot fi realizate doar de oameni de calitate.',
+                'items' => [
+                    ['title' => 'Narcis Pop', 'text' => 'Director general', 'image' => 'portret-narcis-pop.jpg'],
+                    ['title' => 'Horațiu Abrudan', 'text' => 'Director tehnic producție', 'image' => 'portret-horatiu-abrudan.jpg'],
+                    ['title' => 'Dorin Boțog', 'text' => 'Director vânzări', 'image' => 'portret-dorin-botog.jpg'],
+                ],
+            ]],
             ['features', [
                 'heading' => 'Cum lucrăm cu dumneavoastră',
                 'intro' => '',
@@ -104,6 +113,10 @@ return [
                 'heading' => '',
                 'company' => 'grup-simex',
                 'body' => "Grup Simex este compania de bază a grupului. Aici se ștanțează în serie reperele din bandă de tablă, pe ștanțe progresive proiectate și produse de FEPO, și se execută prelucrările mecanice: strunjire, frezare și electroeroziune.\n\nGrup Simex deține certificările sistemelor de management ale grupului; detaliile sunt în pagina [Calitate și certificări]({page:calitate}). Este și operatorul datelor personale colectate prin acest site.",
+            ]],
+            ['photo_band', [
+                'image' => 'cladire-grup-simex.jpg',
+                'caption' => 'Hala de producție Grup Simex',
             ]],
             ['cta', [
                 'heading' => 'Un reper pentru ștanțare sau prelucrare?',
@@ -151,7 +164,7 @@ return [
             ['company', [
                 'heading' => '',
                 'company' => 'elgarom',
-                'body' => "ELGAROM operează linia de zincare electrolitică a grupului. Procesul este slab acid: piesele mari sau sensibile la lovire se zincă pe dispozitive (agățate), iar piesele mici, în vrac, în tamburi. Urmează pasivarea și, pentru piesele mici, la cerere, top coating-ul. Băile se analizează în laboratorul chimic al liniei.\n\nZincarea se poate comanda și separat, pentru piese produse în altă parte: o cerere doar pentru zincare ajunge direct la ELGAROM și nu presupune comandarea piesei.",
+                'body' => "ELGAROM operează linia de zincare electrolitică a grupului. Procesul este slab acid: piesele mari sau sensibile la lovire se zincă pe dispozitive (agățate), iar piesele mici, în vrac, în tamburi. Urmează pasivarea și, pentru piesele mici, la cerere, top coating-ul. Băile se analizează în laboratorul chimic al liniei.\n\nZincarea se poate comanda și separat, pentru piese produse în altă parte: o cerere doar pentru zincare ajunge direct la ELGAROM și nu presupune comandarea piesei.\n\nLinia a fost proiectată și construită împreună cu parteneri europeni. Apele de spălare se tratează înainte de deversare, pentru a extrage elementele chimice dăunătoare mediului.",
             ]],
             ['cta', [
                 'heading' => 'Aveți piese de zincat?',
@@ -214,7 +227,8 @@ return [
                 'intro' => 'Elemente de prindere din tablă de oțel, zincate electrolitic.',
                 'items' => [
                     ['title' => 'Papuci de reazem', 'text' => 'Suporturi în formă de U pentru stâlpi și grinzi din lemn: cu sau fără tijă, grosimi de 4 și 5 mm.', 'url' => '{page:papuci-de-reazem}', 'label' => 'Fișa tehnică', 'image' => 'papuc-de-reazem-tija.jpg'],
-                    ['title' => 'Colțar metalic', 'text' => 'Piesă cu două aripi în unghi drept, pentru consolidarea și protejarea îmbinărilor de colț.', 'url' => '{page:coltar-metalic}', 'label' => 'Detalii', 'illus' => 'corner-bracket'],
+                    ['title' => 'Colțar metalic', 'text' => 'Piesă cu două aripi în unghi drept, pentru consolidarea și protejarea îmbinărilor de colț.', 'url' => '{page:coltar-metalic}', 'label' => 'Detalii', 'image' => 'coltar-metalic.jpg'],
+                    ['title' => 'Elemente de fixare pentru panouri fotovoltaice', 'text' => 'Cârlige pentru țiglă, fixări pentru acoperiș plat și elemente de prindere pe tablă, ștanțate și zincate.', 'url' => '{page:fixari-fotovoltaice}', 'label' => 'Detalii', 'image' => 'fixare-fv-carlig-tigla.jpg'],
                 ],
             ]],
             ['cards', [
@@ -329,7 +343,7 @@ return [
             ['intro', [
                 'heading' => 'Utilizare',
                 'body' => "Colțarul metalic perforat leagă două elemente așezate în unghi drept, cel mai des în construcțiile din lemn: grinzi, căpriori, stâlpi, rafturi și mobilier. Găurile de pe ambele aripi permit fixarea cu cuie sau cu șuruburi.\n\nDimensiunile, grosimea și dispunerea găurilor se stabilesc după aplicație. Pentru o serie proprie, trimiteți desenul sau cotele de bază și volumul anual.",
-                'illus' => 'corner-bracket',
+                'image' => 'coltar-metalic.jpg',
                 'image_side' => 'right',
             ]],
             ['features', [
@@ -352,6 +366,34 @@ return [
         ],
     ],
 
+    'fixari-fotovoltaice' => [
+        'template' => 'standard',
+        'title' => 'Elemente de fixare pentru panouri fotovoltaice',
+        'nav' => 'Fixări fotovoltaice',
+        'lead' => 'Cârlige pentru țiglă, elemente pentru acoperiș plat și piese de prindere pe tablă, ștanțate din oțel și zincate electrolitic în grup.',
+        'meta_title' => 'Fixări pentru panouri fotovoltaice | ARGENTO GROUP',
+        'meta_description' => 'Cârlige pentru țiglă, fixări pentru acoperiș plat și elemente de prindere pe tablă pentru panouri fotovoltaice, ștanțate și zincate electrolitic în grup.',
+        'sections' => [
+            ['text', [
+                'heading' => 'Ce cuprinde gama',
+                'body' => "- **Cârlig ajustabil pentru țiglă universală**\n- **Cârlig fix pentru țiglă universală**\n- **Elemente de fixare pentru acoperiș plat**\n- **Element de prindere pe tablă**\n\nPiesele se ștanțează din bandă de oțel și se zincă electrolitic pe linia grupului. Dimensiunile, grosimea și găurile se stabilesc după sistemul de montaj și după tipul acoperișului. Pentru o serie proprie, trimiteți desenul sau o piesă de referință.",
+            ]],
+            ['gallery', [
+                'heading' => 'Exemple din producție',
+                'intro' => '',
+                'images' => ['fixare-fv-carlig-tigla.jpg', 'fixare-fv-carlig-profil.jpg', 'fixare-fv-prindere-panou.jpg', 'fixare-fv-prindere-profil.jpg'],
+            ]],
+            ['cta', [
+                'heading' => 'Aveți nevoie de fixări în serie?',
+                'text' => 'Trimiteți desenul sau o piesă de referință, materialul și volumul anual.',
+                'button_label' => 'Trimite desenul',
+                'button_url' => '{page:solicita-oferta}?proces=productie_piese&intrare=desen#formular',
+                'secondary_label' => 'Toate piesele',
+                'secondary_url' => '{page:piese}',
+            ]],
+        ],
+    ],
+
     'industrii' => [
         'template' => 'industries',
         'title' => 'Industrii',
@@ -369,6 +411,8 @@ return [
                     ['title' => 'Construcții', 'text' => 'Elemente de prindere din tablă zincată pentru structuri din lemn și metal, ca papucii de reazem și colțarele.', 'url' => '{page:piese}', 'label' => 'Piese și aplicații', 'illus' => 'icon-build'],
                     ['title' => 'Mașini agricole', 'text' => 'Piese din tablă îndoite sau ambutisate și piese prelucrate prin așchiere, zincate pentru lucrul în exterior.', 'url' => '{tech:productie_piese}', 'label' => 'Producție de piese', 'illus' => 'icon-agri'],
                     ['title' => 'Echipamente electrice', 'text' => 'Contacte, bride, suporți și carcase din tablă, cu perforări dese și cote repetabile de la o piesă la alta.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Ștanțare progresivă', 'illus' => 'icon-electric'],
+                    ['title' => 'Electrocasnice', 'text' => 'Balamale, panouri, suporți și carcase din tablă pentru electrocasnice, ștanțate în serie și zincate la nevoie.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Ștanțare progresivă', 'illus' => 'icon-press'],
+                    ['title' => 'Echipamente industriale și petrochimie', 'text' => 'Piese strunjite, frezate și prelucrate prin electroeroziune pentru utilaje, instalații și echipamente industriale, inclusiv din industria petrochimică.', 'url' => '{tech:prelucrari_cnc}', 'label' => 'Prelucrări CNC', 'illus' => 'icon-die'],
                 ],
                 'note' => 'Acestea sunt sectoarele vizate comercial, nu o listă de clienți. Proiectele realizate apar în pagina [Proiecte]({page:proiecte}), doar cu acordul clienților.',
             ]],
@@ -533,6 +577,11 @@ return [
                     ['term' => 'Reliefare', 'text' => 'Deformare de mică adâncime pentru nervuri de rigidizare, inscripții sau marcaje.'],
                     ['term' => 'Fălțuire', 'text' => 'Îmbinarea a două table prin îndoiri paralele cu muchia.'],
                     ['term' => 'Capsare', 'text' => 'Îmbinarea pieselor prin deformarea unor capse sau a gulerului uneia dintre piese.'],
+                    ['term' => 'Ștanță și matriță', 'text' => 'În practica actuală, ștanța execută numai operații de tăiere, iar matrița cel puțin o operație de deformare plastică. Ambele lucrează la rece, pe presă, și nu sunt matrițe de injecție sau de turnare.'],
+                    ['term' => 'Ambutisare la rece și la cald', 'text' => 'La rece, fără încălzirea semifabricatului, pentru table subțiri. La cald, cu încălzire prealabilă, pentru grosimi mari sau materiale dure și forme simple.'],
+                    ['term' => 'Calibrare prin tăiere', 'text' => 'Tăierea surplusului de material de pe conturul piesei, pentru cota finală și o muchie curată.'],
+                    ['term' => 'Agrafare', 'text' => 'Îmbinarea a două piese prin îndoirea uneia dintre ele peste cealaltă sau prin crestarea lor simultană.'],
+                    ['term' => 'Stampare', 'text' => 'Imprimarea unui profil sau a unui desen pe suprafața piesei prin deformare plastică, între poanson și matriță, ca la monede și medalii.'],
                     ['term' => 'Lot de probă', 'text' => 'Primele piese obținute cu ștanța nouă, trimise clientului spre aprobare înainte de serie.'],
                     ['term' => 'Zincare electrolitică', 'text' => 'Depunerea unui strat de zinc pe piesă prin electroliză, într-o baie cu săruri de zinc.'],
                     ['term' => 'Pasivare', 'text' => 'Tratament de conversie după zincare, care încetinește coroziunea zincului și dă culoarea finală.'],

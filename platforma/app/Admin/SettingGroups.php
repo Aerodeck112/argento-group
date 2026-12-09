@@ -83,6 +83,15 @@ class SettingGroups
                 ['name' => 'group.name', 'label' => 'Grup', 'type' => 'text', 'max' => 120],
                 ['name' => 'group.url', 'label' => 'Website grup', 'type' => 'url'],
                 ['name' => 'footer.text', 'i18n' => true, 'label' => 'Text subsol', 'type' => 'textarea', 'max' => 400],
+                ['name' => 'social.facebook', 'label' => 'Pagina de Facebook', 'type' => 'url', 'hint' => 'Apare în subsol, pe cărțile de vizită digitale și în datele structurate.'],
+                ['name' => 'social.linkedin', 'label' => 'Pagina de LinkedIn', 'type' => 'url'],
+                ['name' => 'cards.people', 'label' => 'Cărți de vizită digitale', 'type' => 'repeater', 'hint' => 'Fiecare carte are adresa /{adresă} (și /en/{adresă}, /hu/{adresă}…), folosită în codul QR de pe cartea tipărită. Paginile nu apar în motoarele de căutare.', 'fields' => [
+                    ['name' => 'slug', 'label' => 'Adresă (ex. narcis-pop)', 'type' => 'text', 'max' => 60],
+                    ['name' => 'name', 'label' => 'Nume', 'type' => 'text', 'max' => 80],
+                    ['name' => 'role', 'label' => 'Funcție (în română; se traduce automat dacă există în traduceri)', 'type' => 'text', 'max' => 80],
+                    ['name' => 'vcard', 'label' => 'Link vCard (.vcf)', 'type' => 'text', 'max' => 300],
+                    ['name' => 'photo', 'label' => 'Fotografie (ID sau numele fișierului din Media)', 'type' => 'text', 'max' => 120],
+                ]],
             ]],
             'motion' => ['label' => 'Animații', 'perm' => 'content', 'intro' => 'Animațiile (ilustrațiile tehnice, apariția la derulare, banda din primul ecran) pornesc doar cât sunt vizibile. Vizitatorii care au cerut mișcare redusă în sistem sau economisirea datelor le văd mereu oprite.', 'fields' => [
                 ['name' => 'motion.enabled', 'label' => 'Animații active pe site', 'type' => 'checkbox', 'hint' => 'Dezactivat: tot site-ul se afișează static, ca în modul cu mișcare redusă.'],

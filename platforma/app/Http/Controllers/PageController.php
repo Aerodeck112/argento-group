@@ -23,13 +23,34 @@ class PageController extends Controller
     {
         $page = Page::findPublished($slug);
         if (! $page || ! $page->published_data) {
-            return app(SeoController::class)->fallback(request());
+            return $this->card($slug) ?? app(SeoController::class)->fallback(request());
         }
         if ($page->template === 'home') {
             return redirect('/', 301);
         }
 
         return $this->render($page, $page->published_data);
+    }
+
+    /**
+     * Carte de vizită digitală (/narcis-pop, /en/narcis-pop…): adresa din codul QR al cărții tipărite, preluată de pe site-ul vechi.
+     * Datele vin din setarea cards.people; pagina nu se indexează și nu intră în sitemap.
+     */
+    private function card(string $slug)
+    {
+        $person = collect(setting('cards.people', []))->first(fn ($p) => ($p['slug'] ?? null) === $slug && ! empty($p['name']));
+        if (! $person) {
+            return null;
+        }
+        return response()->view('pages.card', [
+            'person' => $person,
+            'photo' => ctype_digit((string) ($person['photo'] ?? '')) ? media_item((int) $person['photo']) : (! empty($person['photo']) ? media_named($person['photo']) : null),
+            'metaTitle' => $person['name'].' – '.__($person['role'] ?? '').' | '.setting('seo.site_name', 'ARGENTO GROUP'),
+            'metaDescription' => __('Carte de vizită digitală: :name, :role, ARGENTO GROUP.', ['name' => $person['name'], 'role' => __($person['role'] ?? '')]),
+            'canonical' => url(\App\Support\Locales::prefix(app()->getLocale()).'/'.$slug),
+            'noindex' => true,
+            'alternates' => [],
+        ])->header('X-Robots-Tag', 'noindex');
     }
 
     public function render(Page $page, array $data, bool $preview = false)

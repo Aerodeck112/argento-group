@@ -97,6 +97,9 @@ class EditorialSeeder extends Seeder
             } elseif ($k === 'image' && is_string($v) && $v !== '') {
                 $data[$k] = Media::where('original_name', $v)->value('id');
             }
+            if ($k === 'images' && is_array($v)) { // galerie: nume de fișiere → id-uri, în aceeași ordine
+                $data[$k] = array_values(array_filter(array_map(fn ($f) => is_string($f) ? Media::where('original_name', $f)->value('id') : $f, $v)));
+            }
         }
 
         return $data;
@@ -124,6 +127,12 @@ class EditorialSeeder extends Seeder
                 'fr' => 'Pied de poteau en U en acier zingué, avec tige',
             ],
         ];
+        // Fotografiile reale din arhiva site-ului vechi (dosarul ales pentru fiecare, alt în 7 limbi).
+        $folders = [];
+        foreach (require database_path('content/foto-arhiva.php') as $file => $f) {
+            $folders[$file] = $f['folder'];
+            $items[$file] = array_diff_key($f, ['folder' => 1, 'sursa' => 1]);
+        }
         $svc = app(MediaService::class);
         foreach ($items as $file => $alt) {
             $path = database_path('seed-media/'.$file.'.jpg');
@@ -132,9 +141,15 @@ class EditorialSeeder extends Seeder
             }
             $tmp = tempnam(sys_get_temp_dir(), 'seed');
             copy($path, $tmp);
-            $media = $svc->storeImage($tmp, basename($path), 'produse', $alt['ro']);
+            $media = $svc->storeImage($tmp, basename($path), $folders[$file] ?? 'produse', $alt['ro']);
             $media->update(['alt_i18n' => array_diff_key($alt, ['ro' => 1])]);
             @unlink($tmp);
+        }
+        // Logo-ul pe fundal galben (site-ul vechi) pentru fundal deschis: date structurate și autentificarea din admin.
+        // Se pune doar dacă setarea are încă logo-ul alb al instalării (nu a fost schimbată din admin).
+        $yellow = Media::where('original_name', 'logo-argento-galben.jpg')->value('id');
+        if ($yellow && (! setting('company.logo_id') || (int) setting('company.logo_id') === (int) setting('company.logo_dark_id'))) {
+            Setting::put('company.logo_id', $yellow);
         }
     }
 
@@ -209,9 +224,11 @@ class EditorialSeeder extends Seeder
     private function redirects(): void
     {
         $map = [
-            'page:grup' => ['despre-noi', 'grupsimex', 'dorin-botog', 'narcis-pop'],
+            // /narcis-pop și /dorin-botog rămân cărți de vizită digitale (codul QR de pe cărțile tipărite): PageController::card().
+            'page:grup' => ['despre-noi', 'grupsimex'],
             'page:coltar-metalic' => ['coltar-metalic'],
-            'page:papuci-de-reazem' => ['papuc-de-reazem-sarcini-grele', 'papuc-de-reazem-sarcini-usoare'],
+            // web/content/51127: catalogul PDF al papucilor; conținutul e pe pagină, PDF-ul are afirmații nevalidate (CE, ETA, coroziune)
+            'page:papuci-de-reazem' => ['papuc-de-reazem-sarcini-grele', 'papuc-de-reazem-sarcini-usoare', 'web/content/51127'],
             'page:piese' => ['produse-stantate'],
             'page:resurse' => ['blog', 'definitii-argento-group'],
             'page:industrii' => ['furnizor-de-piese-ambutisate-in-domeniul-auto'],
@@ -248,6 +265,12 @@ class EditorialSeeder extends Seeder
                         $existing->update(['to_url' => $dest]);
                     }
                 }
+            }
+        }
+        // Pagina de sistem Odoo nu are echivalent: 410 (harta de migrare).
+        foreach (['/website/info', '/en/website/info', '/hu/website/info'] as $from) {
+            if (! Redirect::where('from_path', $from)->exists()) {
+                Redirect::create(['from_path' => $from, 'to_url' => '', 'status_code' => 410]);
             }
         }
     }

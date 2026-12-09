@@ -65,6 +65,15 @@ return [
                     ['title' => 'ELGAROM', 'text' => 'Die galvanische Verzinkungsanlage der Gruppe in Târgu Mureș, mit eigenem chemischem Labor.', 'url' => '{page:elgarom}', 'label' => 'Unternehmensprofil', 'illus' => 'icon-bath'],
                 ],
             ]],
+            ['cards', [
+                'heading' => 'Geschäftsleitung',
+                'intro' => 'Wir sind überzeugt: Qualitätsprodukte und -leistungen entstehen nur durch Menschen, die Qualität leben.',
+                'items' => [
+                    ['title' => 'Narcis Pop', 'text' => 'Geschäftsführer', 'image' => 'portret-narcis-pop.jpg'],
+                    ['title' => 'Horațiu Abrudan', 'text' => 'Technischer Produktionsleiter', 'image' => 'portret-horatiu-abrudan.jpg'],
+                    ['title' => 'Dorin Boțog', 'text' => 'Vertriebsleiter', 'image' => 'portret-dorin-botog.jpg'],
+                ],
+            ]],
             ['features', [
                 'heading' => 'So arbeiten wir mit Ihnen',
                 'intro' => '',
@@ -102,6 +111,10 @@ return [
                 'heading' => '',
                 'company' => 'grup-simex',
                 'body' => "Grup Simex ist das Stammunternehmen der Gruppe. Hier werden Teile aus Blechband in Serie gestanzt, auf Folgeverbundwerkzeugen, die FEPO konstruiert und baut. Hier erfolgt auch die mechanische Bearbeitung: Drehen, Fräsen und Funkenerosion.\n\nGrup Simex hält die Managementsystem-Zertifizierungen der Gruppe; Details finden Sie auf der Seite [Qualität und Zertifizierung]({page:calitate}). Grup Simex ist außerdem Verantwortlicher für die personenbezogenen Daten, die über diese Website erhoben werden.",
+            ]],
+            ['photo_band', [
+                'image' => 'cladire-grup-simex.jpg',
+                'caption' => 'Produktionshalle von Grup Simex',
             ]],
             ['cta', [
                 'heading' => 'Ein Teil zum Stanzen oder Bearbeiten?',
@@ -149,7 +162,7 @@ return [
             ['company', [
                 'heading' => '',
                 'company' => 'elgarom',
-                'body' => "ELGAROM betreibt die galvanische Verzinkungsanlage der Gruppe. Das Verfahren ist schwachsauer: Große oder stoßempfindliche Teile werden am Gestell verzinkt, kleine Teile als Schüttgut in Trommeln. Danach folgt die Passivierung und bei Kleinteilen auf Wunsch eine Versiegelung (Top Coat). Die Bäder werden im chemischen Labor der Anlage analysiert.\n\nDie Verzinkung können Sie auch separat beauftragen, für anderswo gefertigte Teile: Eine reine Verzinkungsanfrage geht direkt an ELGAROM. Sie müssen dafür nicht das Teil selbst bestellen.",
+                'body' => "ELGAROM betreibt die galvanische Verzinkungsanlage der Gruppe. Das Verfahren ist schwachsauer: Große oder stoßempfindliche Teile werden am Gestell verzinkt, kleine Teile als Schüttgut in Trommeln. Danach folgt die Passivierung und bei Kleinteilen auf Wunsch eine Versiegelung (Top Coat). Die Bäder werden im chemischen Labor der Anlage analysiert.\n\nDie Verzinkung können Sie auch separat beauftragen, für anderswo gefertigte Teile: Eine reine Verzinkungsanfrage geht direkt an ELGAROM. Sie müssen dafür nicht das Teil selbst bestellen.\n\nDie Anlage wurde gemeinsam mit europäischen Partnern geplant und gebaut. Das Spülwasser wird vor der Einleitung behandelt, um umweltschädliche chemische Stoffe zu entfernen.",
             ]],
             ['cta', [
                 'heading' => 'Sie haben Teile zu verzinken?',
@@ -212,7 +225,8 @@ return [
                 'intro' => 'Verbindungselemente aus Stahlblech, galvanisch verzinkt.',
                 'items' => [
                     ['title' => 'Pfostenträger', 'text' => 'U-förmige Träger für Holzpfosten und Holzbalken: mit oder ohne Stab, in 4 und 5 mm Dicke.', 'url' => '{page:papuci-de-reazem}', 'label' => 'Datenblatt', 'image' => 'papuc-de-reazem-tija.jpg'],
-                    ['title' => 'Winkelverbinder', 'text' => 'Teil mit zwei rechtwinkligen Schenkeln zur Verstärkung und zum Schutz von Eckverbindungen.', 'url' => '{page:coltar-metalic}', 'label' => 'Details', 'illus' => 'corner-bracket'],
+                    ['title' => 'Winkelverbinder', 'text' => 'Teil mit zwei rechtwinkligen Schenkeln zur Verstärkung und zum Schutz von Eckverbindungen.', 'url' => '{page:coltar-metalic}', 'label' => 'Details', 'image' => 'coltar-metalic.jpg'],
+                    ['title' => 'Befestigungsteile für PV-Module', 'text' => 'Dachhaken für Ziegeldächer, Befestigungen für Flachdächer und Halter für Blechdächer, gestanzt und verzinkt.', 'url' => '{page:fixari-fotovoltaice}', 'label' => 'Details', 'image' => 'fixare-fv-carlig-tigla.jpg'],
                 ],
             ]],
             ['cards', [
@@ -327,7 +341,7 @@ return [
             ['intro', [
                 'heading' => 'Einsatz',
                 'body' => "Der gelochte Winkelverbinder verbindet zwei rechtwinklig angeordnete Bauteile, meist im Holzbau: Balken, Sparren, Pfosten, Regale und Möbel. Die Löcher in beiden Schenkeln ermöglichen die Befestigung mit Nägeln oder Schrauben.\n\nAbmessungen, Dicke und Lochbild richten sich nach der Anwendung. Für eine eigene Serie senden Sie die Zeichnung oder die Grundmaße und den Jahresbedarf.",
-                'illus' => 'corner-bracket',
+                'image' => 'coltar-metalic.jpg',
                 'image_side' => 'right',
             ]],
             ['features', [
@@ -350,6 +364,34 @@ return [
         ],
     ],
 
+    'fixari-fotovoltaice' => [
+        'template' => 'standard',
+        'title' => 'Befestigungsteile für Photovoltaikmodule',
+        'nav' => 'PV-Befestigungen',
+        'lead' => 'Dachhaken für Ziegeldächer, Befestigungen für Flachdächer und Halter für Blechdächer, aus Stahl gestanzt und in der Gruppe galvanisch verzinkt.',
+        'meta_title' => 'Befestigungsteile für PV-Module | ARGENTO GROUP',
+        'meta_description' => 'Dachhaken für Ziegeldächer, Flachdachbefestigungen und Halter für Blechdächer für PV-Module, aus Stahl gestanzt und in der Gruppe galvanisch verzinkt.',
+        'sections' => [
+            ['text', [
+                'heading' => 'Was das Sortiment umfasst',
+                'body' => "- **Verstellbarer Dachhaken für Universalziegel**\n- **Fester Dachhaken für Universalziegel**\n- **Befestigungsteile für Flachdächer**\n- **Halter für Blechdächer**\n\nDie Teile werden aus Stahlband gestanzt und auf der Anlage der Gruppe galvanisch verzinkt. Maße, Dicke und Bohrungen richten sich nach dem Montagesystem und der Dachart. Für eine eigene Serie senden Sie uns die Zeichnung oder ein Referenzteil.",
+            ]],
+            ['gallery', [
+                'heading' => 'Beispiele aus der Fertigung',
+                'intro' => '',
+                'images' => ['fixare-fv-carlig-tigla.jpg', 'fixare-fv-carlig-profil.jpg', 'fixare-fv-prindere-panou.jpg', 'fixare-fv-prindere-profil.jpg'],
+            ]],
+            ['cta', [
+                'heading' => 'Befestigungsteile in Serie gesucht?',
+                'text' => 'Senden Sie die Zeichnung oder ein Referenzteil, den Werkstoff und die Jahresmenge.',
+                'button_label' => 'Zeichnung senden',
+                'button_url' => '{page:solicita-oferta}?proces=productie_piese&intrare=desen#formular',
+                'secondary_label' => 'Alle Teile',
+                'secondary_url' => '{page:piese}',
+            ]],
+        ],
+    ],
+
     'industrii' => [
         'template' => 'industries',
         'title' => 'Branchen',
@@ -367,6 +409,8 @@ return [
                     ['title' => 'Bauwesen', 'text' => 'Verbindungselemente aus verzinktem Blech für Holz- und Stahlkonstruktionen, etwa Pfostenträger und Winkelverbinder.', 'url' => '{page:piese}', 'label' => 'Teile und Anwendungen', 'illus' => 'icon-build'],
                     ['title' => 'Landmaschinen', 'text' => 'Gebogene oder tiefgezogene Blechteile und zerspante Teile, verzinkt für den Außeneinsatz.', 'url' => '{tech:productie_piese}', 'label' => 'Teilefertigung', 'illus' => 'icon-agri'],
                     ['title' => 'Elektrische Ausrüstungen', 'text' => 'Kontakte, Schellen, Halter und Gehäuse aus Blech, mit dichten Lochbildern und wiederholgenauen Maßen von Teil zu Teil.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Folgeverbundstanzen', 'illus' => 'icon-electric'],
+                    ['title' => 'Haushaltsgeräte', 'text' => 'Scharniere, Blenden, Halter und Blechgehäuse für Haushaltsgeräte, in Serie gestanzt und bei Bedarf verzinkt.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Folgeverbundstanzen', 'illus' => 'icon-press'],
+                    ['title' => 'Industrieanlagen und Petrochemie', 'text' => 'Gedrehte, gefräste und erodierte Teile für Maschinen, Anlagen und Industrieausrüstung, auch für die Petrochemie.', 'url' => '{tech:prelucrari_cnc}', 'label' => 'CNC-Bearbeitung', 'illus' => 'icon-die'],
                 ],
                 'note' => 'Dies sind die Branchen, an die wir uns vertrieblich richten, keine Kundenliste. Realisierte Projekte erscheinen auf der Seite [Projekte]({page:proiecte}), nur mit Zustimmung der Kunden.',
             ]],
@@ -531,6 +575,11 @@ return [
                     ['term' => 'Prägen (Sicken)', 'text' => 'Umformung mit geringer Tiefe für Versteifungssicken, Schriftzüge oder Markierungen.'],
                     ['term' => 'Falzen', 'text' => 'Verbinden zweier Bleche durch Umbiegungen parallel zur Kante.'],
                     ['term' => 'Hohlnieten / Durchzugnieten', 'text' => 'Fügen von Teilen durch Umformen von Ösen (Hohlnieten) oder des Kragens eines der Teile.'],
+                    ['term' => 'Schneidwerkzeug und Umformwerkzeug', 'text' => 'In der heutigen Praxis führt ein Schneidwerkzeug nur Schneidoperationen aus, ein Umformwerkzeug mindestens eine plastische Umformung. Beide arbeiten kalt auf der Presse und sind keine Spritzgieß- oder Gießformen.'],
+                    ['term' => 'Kalt- und Warmtiefziehen', 'text' => 'Kalt, ohne Erwärmung des Zuschnitts, für dünne Bleche. Warm, mit vorheriger Erwärmung, für große Dicken oder harte Werkstoffe und einfache Formen.'],
+                    ['term' => 'Nachschneiden', 'text' => 'Abschneiden des überschüssigen Werkstoffs an der Teilekontur, für das Endmaß und eine saubere Kante.'],
+                    ['term' => 'Laschenfügen', 'text' => 'Verbinden zweier Teile durch Umbiegen eines Teils über das andere oder durch gemeinsames Einschneiden.'],
+                    ['term' => 'Prägen', 'text' => 'Einprägen eines Profils oder Musters in die Teileoberfläche durch plastische Umformung zwischen Stempel und Matrize, wie bei Münzen und Medaillen.'],
                     ['term' => 'Probeserie', 'text' => 'Die ersten mit dem neuen Werkzeug gefertigten Teile. Sie gehen vor dem Serienstart zur Freigabe an den Kunden.'],
                     ['term' => 'Galvanische Verzinkung', 'text' => 'Abscheidung einer Zinkschicht auf dem Teil durch Elektrolyse, in einem Bad mit Zinksalzen.'],
                     ['term' => 'Passivierung', 'text' => 'Konversionsbehandlung nach dem Verzinken. Sie verlangsamt die Korrosion des Zinks und ergibt den endgültigen Farbton.'],

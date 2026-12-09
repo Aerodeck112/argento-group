@@ -63,6 +63,15 @@ return [
                     ['title' => 'ELGAROM', 'text' => 'La linea di zincatura elettrolitica del gruppo, a Târgu Mureș, con laboratorio chimico interno.', 'url' => '{page:elgarom}', 'label' => 'Profilo dell’azienda', 'illus' => 'icon-bath'],
                 ],
             ]],
+            ['cards', [
+                'heading' => 'Direzione',
+                'intro' => 'Crediamo che prodotti e servizi di qualità possano nascere solo da persone di qualità.',
+                'items' => [
+                    ['title' => 'Narcis Pop', 'text' => 'Amministratore delegato', 'image' => 'portret-narcis-pop.jpg'],
+                    ['title' => 'Horațiu Abrudan', 'text' => 'Direttore tecnico di produzione', 'image' => 'portret-horatiu-abrudan.jpg'],
+                    ['title' => 'Dorin Boțog', 'text' => 'Direttore vendite', 'image' => 'portret-dorin-botog.jpg'],
+                ],
+            ]],
             ['features', [
                 'heading' => 'Come lavoriamo con Lei',
                 'intro' => '',
@@ -100,6 +109,10 @@ return [
                 'heading' => '',
                 'company' => 'grup-simex',
                 'body' => "Grup Simex è l’azienda principale del gruppo. Qui si tranciano in serie i pezzi da nastro di lamiera, con stampi progressivi progettati e costruiti da FEPO, e si eseguono le lavorazioni meccaniche: tornitura, fresatura ed elettroerosione.\n\nGrup Simex detiene le certificazioni dei sistemi di gestione del gruppo; i dettagli sono nella pagina [Qualità e certificazioni]({page:calitate}). È anche il titolare del trattamento dei dati personali raccolti tramite questo sito.",
+            ]],
+            ['photo_band', [
+                'image' => 'cladire-grup-simex.jpg',
+                'caption' => 'Il capannone di produzione di Grup Simex',
             ]],
             ['cta', [
                 'heading' => 'Un pezzo da tranciare o da lavorare?',
@@ -147,7 +160,7 @@ return [
             ['company', [
                 'heading' => '',
                 'company' => 'elgarom',
-                'body' => "ELGAROM gestisce la linea di zincatura elettrolitica del gruppo. Il processo è debolmente acido: i pezzi grandi o sensibili agli urti vengono zincati a telaio, quelli piccoli alla rinfusa, a rotobarile. Seguono la passivazione e, per i pezzi piccoli e su richiesta, il top coat. I bagni vengono analizzati nel laboratorio chimico della linea.\n\nLa zincatura si può ordinare anche separatamente, per pezzi prodotti altrove: una richiesta di sola zincatura arriva direttamente a ELGAROM e non comporta l’ordine del pezzo.",
+                'body' => "ELGAROM gestisce la linea di zincatura elettrolitica del gruppo. Il processo è debolmente acido: i pezzi grandi o sensibili agli urti vengono zincati a telaio, quelli piccoli alla rinfusa, a rotobarile. Seguono la passivazione e, per i pezzi piccoli e su richiesta, il top coat. I bagni vengono analizzati nel laboratorio chimico della linea.\n\nLa zincatura si può ordinare anche separatamente, per pezzi prodotti altrove: una richiesta di sola zincatura arriva direttamente a ELGAROM e non comporta l’ordine del pezzo.\n\nLa linea è stata progettata e costruita insieme a partner europei. Le acque di risciacquo vengono trattate prima dello scarico, per rimuovere le sostanze chimiche dannose per l’ambiente.",
             ]],
             ['cta', [
                 'heading' => 'Ha pezzi da zincare?',
@@ -210,7 +223,8 @@ return [
                 'intro' => 'Elementi di fissaggio in lamiera d’acciaio, zincati elettroliticamente.',
                 'items' => [
                     ['title' => 'Supporti per pilastri', 'text' => 'Supporti a U per pilastri e travi in legno: con o senza tondino, spessori di 4 e 5 mm.', 'url' => '{page:papuci-de-reazem}', 'label' => 'Scheda tecnica', 'image' => 'papuc-de-reazem-tija.jpg'],
-                    ['title' => 'Angolare metallico', 'text' => 'Pezzo con due ali ad angolo retto, per rinforzare e proteggere le giunzioni d’angolo.', 'url' => '{page:coltar-metalic}', 'label' => 'Dettagli', 'illus' => 'corner-bracket'],
+                    ['title' => 'Angolare metallico', 'text' => 'Pezzo con due ali ad angolo retto, per rinforzare e proteggere le giunzioni d’angolo.', 'url' => '{page:coltar-metalic}', 'label' => 'Dettagli', 'image' => 'coltar-metalic.jpg'],
+                    ['title' => 'Staffaggi per pannelli fotovoltaici', 'text' => 'Ganci per tegole, fissaggi per tetti piani e staffe per coperture in lamiera, tranciati e zincati.', 'url' => '{page:fixari-fotovoltaice}', 'label' => 'Dettagli', 'image' => 'fixare-fv-carlig-tigla.jpg'],
                 ],
             ]],
             ['cards', [
@@ -325,7 +339,7 @@ return [
             ['intro', [
                 'heading' => 'Utilizzo',
                 'body' => "L’angolare metallico forato collega due elementi disposti ad angolo retto, soprattutto nelle costruzioni in legno: travi, puntoni, pilastri, scaffali e mobili. I fori su entrambe le ali permettono il fissaggio con chiodi o viti.\n\nDimensioni, spessore e disposizione dei fori si definiscono in base all’applicazione. Per una serie dedicata, ci invii il disegno o le quote principali e il volume annuo.",
-                'illus' => 'corner-bracket',
+                'image' => 'coltar-metalic.jpg',
                 'image_side' => 'right',
             ]],
             ['features', [
@@ -348,6 +362,34 @@ return [
         ],
     ],
 
+    'fixari-fotovoltaice' => [
+        'template' => 'standard',
+        'title' => 'Staffaggi per pannelli fotovoltaici',
+        'nav' => 'Staffaggi fotovoltaico',
+        'lead' => 'Ganci per tegole, fissaggi per tetti piani e staffe per coperture in lamiera, tranciati in acciaio e zincati elettroliticamente nel gruppo.',
+        'meta_title' => 'Staffaggi per pannelli fotovoltaici | ARGENTO GROUP',
+        'meta_description' => 'Ganci per tegole, fissaggi per tetti piani e staffe per coperture in lamiera per pannelli fotovoltaici, tranciati in acciaio e zincati elettroliticamente nel gruppo.',
+        'sections' => [
+            ['text', [
+                'heading' => 'Cosa comprende la gamma',
+                'body' => "- **Gancio regolabile per tegole universali**\n- **Gancio fisso per tegole universali**\n- **Fissaggi per tetti piani**\n- **Staffa per coperture in lamiera**\n\nI pezzi sono tranciati da nastro d’acciaio e zincati elettroliticamente sulla linea del gruppo. Dimensioni, spessore e fori si definiscono in base al sistema di montaggio e al tipo di tetto. Per una serie propria, inviateci il disegno o un pezzo di riferimento.",
+            ]],
+            ['gallery', [
+                'heading' => 'Esempi dalla produzione',
+                'intro' => '',
+                'images' => ['fixare-fv-carlig-tigla.jpg', 'fixare-fv-carlig-profil.jpg', 'fixare-fv-prindere-panou.jpg', 'fixare-fv-prindere-profil.jpg'],
+            ]],
+            ['cta', [
+                'heading' => 'Vi servono staffaggi in serie?',
+                'text' => 'Inviate il disegno o un pezzo di riferimento, il materiale e il volume annuo.',
+                'button_label' => 'Invia il disegno',
+                'button_url' => '{page:solicita-oferta}?proces=productie_piese&intrare=desen#formular',
+                'secondary_label' => 'Tutti i pezzi',
+                'secondary_url' => '{page:piese}',
+            ]],
+        ],
+    ],
+
     'industrii' => [
         'template' => 'industries',
         'title' => 'Settori',
@@ -365,6 +407,8 @@ return [
                     ['title' => 'Edilizia', 'text' => 'Elementi di fissaggio in lamiera zincata per strutture in legno e metallo, come i supporti per pilastri e gli angolari.', 'url' => '{page:piese}', 'label' => 'Pezzi e applicazioni', 'illus' => 'icon-build'],
                     ['title' => 'Macchine agricole', 'text' => 'Pezzi in lamiera piegati o imbutiti e pezzi lavorati per asportazione di truciolo, zincati per l’impiego all’esterno.', 'url' => '{tech:productie_piese}', 'label' => 'Produzione di componenti metallici', 'illus' => 'icon-agri'],
                     ['title' => 'Apparecchiature elettriche', 'text' => 'Contatti, fascette, supporti e involucri in lamiera, con fori ravvicinati e quote ripetibili da un pezzo all’altro.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Tranciatura con stampo progressivo', 'illus' => 'icon-electric'],
+                    ['title' => 'Elettrodomestici', 'text' => 'Cerniere, pannelli, supporti e carter in lamiera per elettrodomestici, tranciati in serie e zincati quando serve.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Tranciatura con stampo progressivo', 'illus' => 'icon-press'],
+                    ['title' => 'Impianti industriali e petrolchimico', 'text' => 'Pezzi torniti, fresati e lavorati per elettroerosione per macchine, impianti e attrezzature industriali, anche per il settore petrolchimico.', 'url' => '{tech:prelucrari_cnc}', 'label' => 'Lavorazioni CNC', 'illus' => 'icon-die'],
                 ],
                 'note' => 'Questi sono i settori a cui ci rivolgiamo commercialmente, non un elenco di clienti. I progetti realizzati compaiono nella pagina [Progetti]({page:proiecte}), solo con il consenso dei clienti.',
             ]],
@@ -529,6 +573,11 @@ return [
                     ['term' => 'Goffratura (nervatura)', 'text' => 'Deformazione di poca profondità per nervature di irrigidimento, scritte o marcature.'],
                     ['term' => 'Aggraffatura', 'text' => 'Unione di due lamiere mediante pieghe parallele al bordo.'],
                     ['term' => 'Rivettatura', 'text' => 'Unione dei pezzi mediante deformazione di rivetti o del colletto di uno dei pezzi.'],
+                    ['term' => 'Stampo di tranciatura e stampo di formatura', 'text' => 'Nella pratica attuale lo stampo di tranciatura esegue solo operazioni di taglio, quello di formatura almeno un’operazione di deformazione plastica. Entrambi lavorano a freddo, in pressa, e non sono stampi a iniezione o per fusione.'],
+                    ['term' => 'Imbutitura a freddo e a caldo', 'text' => 'A freddo, senza riscaldare il semilavorato, per lamiere sottili. A caldo, con riscaldamento preventivo, per grandi spessori o materiali duri e forme semplici.'],
+                    ['term' => 'Rasatura', 'text' => 'Taglio del sovrametallo lungo il contorno del pezzo, per la quota finale e un bordo pulito.'],
+                    ['term' => 'Giunzione a linguette', 'text' => 'Unione di due pezzi piegando uno sull’altro o incidendoli insieme.'],
+                    ['term' => 'Coniatura', 'text' => 'Impressione di un profilo o di un disegno sulla superficie del pezzo per deformazione plastica tra punzone e matrice, come per monete e medaglie.'],
                     ['term' => 'Lotto di prova (campionatura)', 'text' => 'I primi pezzi ottenuti con il nuovo stampo, inviati al cliente per approvazione prima della serie.'],
                     ['term' => 'Zincatura elettrolitica', 'text' => 'Deposito di uno strato di zinco sul pezzo mediante elettrolisi, in un bagno di sali di zinco.'],
                     ['term' => 'Passivazione', 'text' => 'Trattamento di conversione dopo la zincatura, che rallenta la corrosione dello zinco e conferisce il colore finale.'],

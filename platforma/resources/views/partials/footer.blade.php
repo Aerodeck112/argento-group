@@ -41,12 +41,16 @@
                         <li><a href="mailto:{{ $e['email'] }}" data-track="contact_click" data-track-label="email">{{ $e['email'] }}</a></li>
                     @endforeach
                     <li>{{ company_address() }}</li>
+                    @foreach (['facebook' => 'Facebook', 'linkedin' => 'LinkedIn'] as $net => $label)
+                        @if (setting('social.'.$net))<li><a href="{{ safe_url(setting('social.'.$net)) }}" rel="noopener me" target="_blank" data-track="contact_click" data-track-label="{{ $net }}">{{ $label }}</a></li>@endif
+                    @endforeach
                 </ul>
             </div>
         </div>
         <div class="footer__base">
             <span>© {{ date('Y') }} {{ setting('company.legal_name') ?: setting('company.name', 'ARGENTO GROUP') }}@if (setting('company.cui')), CUI {{ setting('company.cui') }}@endif</span>
             @if (\App\Support\TagConfig::needsConsent())<button type="button" data-consent-open>{{ __('Preferințe cookies') }}</button>@endif
+            <a href="https://anpc.ro/ce-este-sal/" rel="noopener" target="_blank" title="{{ __('Soluționarea alternativă a litigiilor') }}">ANPC – SAL</a>
             <span class="footer__credit" lang="en">POWERED BY VITIM</span>
         </div>
     </div>

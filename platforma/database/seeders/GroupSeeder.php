@@ -19,6 +19,18 @@ use Illuminate\Database\Seeder;
  */
 class GroupSeeder extends Seeder
 {
+
+    /** Sectoarele vizate (site-ul vechi: auto, agricol, petrochimic, construcții, electrocasnice, echipamente industriale). */
+    public const SECTOARE = 'Sectoare vizate: industria auto, construcții, mașini agricole, echipamente electrice, electrocasnice, echipamente industriale și petrochimie.';
+
+    /** Afirmații preluate de pe site-ul vechi la verificarea de paritate (09.12.2026): [cheie, enunț, fișier sursă, adresa veche]. */
+    public const CLAIMS_PARITATE = [
+        ['productie.sudura', 'Reperele pot fi completate prin debitare, îndoire și sudare, inclusiv sudură robotizată.', 'furnizor-de-piese-ambutisate-in-domeniul-auto.txt și index.txt', 'https://www.argento-group.com/furnizor-de-piese-ambutisate-in-domeniul-auto'],
+        ['zincare.parteneri-europeni', 'Linia de zincare a fost proiectată și construită împreună cu parteneri europeni.', 'index.txt', 'https://www.argento-group.com/'],
+        ['zincare.tratare-ape', 'Apele de spălare ale liniei de zincare se tratează înainte de deversare, pentru a extrage elementele chimice dăunătoare.', 'zincare-electrolitica.txt', 'https://www.argento-group.com/zincare-electrolitica'],
+        ['produs.fixari-fotovoltaice', 'Elemente de fixare pentru panouri fotovoltaice: cârlige fixe și ajustabile pentru țiglă universală, elemente pentru acoperiș plat și pentru tablă.', 'productie-piese-metalice-cnc.txt', 'https://www.argento-group.com/productie-piese-metalice-cnc'],
+        ['proiectare.consultanta', 'Consultanță de proiectare, modelare 3D și optimizarea procesului de ștanțare.', 'stantare-argento-group.txt', 'https://www.argento-group.com/stantare-argento-group'],
+    ];
     private const ARHIVA = 'arhiva/2026-12-08-captura-publica';
 
     /** Decizia beneficiarului: toate cererile ajung pe această adresă, indiferent de compania responsabilă. */
@@ -110,10 +122,13 @@ class GroupSeeder extends Seeder
         $claim('stantare.lot-proba', 'Fiecare reper nou trece printr-un lot de probă aprobat de client înainte de serie.', $old.'/texte/www.argento-group.com/stantare-argento-group.txt', 'https://www.argento-group.com/stantare-argento-group',
             notes: 'Pagina veche: „Pe baza lotului de probă, stabilim ultimele amănunte conform cerințelor tale.”');
         $claim('stantare.proiectare-interna', 'Ștanțele progresive sunt proiectate și produse în grup, de FEPO.', self::CONFIRMED.'; site-ul vechi fepo.ro și argento-group.com/stante-proiectare-productie', 'https://www.argento-group.com/stante-proiectare-productie');
-        $claim('stantare.sectoare-vizate', 'Sectoare vizate: industria auto, construcții, mașini agricole, echipamente electrice.', $old.'/texte/www.argento-group.com/index.txt', 'https://www.argento-group.com/',
+        $claim('stantare.sectoare-vizate', self::SECTOARE, $old.'/texte/www.argento-group.com/index.txt, grupsimex.txt și produse-stantate.txt', 'https://www.argento-group.com/',
             notes: 'Sectoare VIZATE, nu experiență demonstrată. Experiența se publică doar prin proiecte documentate, cu acordul clientului.');
         $claim('zincare.gabarit', 'Piesele zincate pe dispozitive pot avea până la 1950 × 1000 × 450 mm.', $old.'/texte/www.argento-group.com/zincare-electrolitica.txt; '.self::CONFIRMED.': rămâne valoarea de pe argento-group.com', 'https://www.argento-group.com/zincare-electrolitica', '1950 × 1000 × 450', 'mm',
             notes: 'elgarom.ro afișează încă 1900 × 1200 × 450 mm: de aliniat pe platforma Elgarom.');
+        foreach (self::CLAIMS_PARITATE as [$k, $st, $src, $u]) {
+            $claim($k, $st, $old.'/texte/www.argento-group.com/'.$src, $u);
+        }
         $claim('zincare.tambur', 'Încărcare maximă în tambur: 100 kg de piese.', $old.'/texte/www.argento-group.com/zincare-electrolitica.txt și elgarom.ro (aceeași valoare)', 'https://www.argento-group.com/zincare-electrolitica', '100', 'kg');
 
         // --- Tehnologii -----------------------------------------------------------------------------------

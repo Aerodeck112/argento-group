@@ -49,6 +49,10 @@ class StructuredData
         if (! empty($emails)) {
             $data['email'] = $emails[0]['email'];
         }
+        $same = array_values(array_filter([setting('social.facebook'), setting('social.linkedin')]));
+        if ($same) {
+            $data['sameAs'] = $same;
+        }
         if (setting('group.name')) {
             $data['parentOrganization'] = array_filter(['@type' => 'Organization', 'name' => setting('group.name'), 'url' => setting('group.url')]);
         }

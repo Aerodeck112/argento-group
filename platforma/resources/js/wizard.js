@@ -134,7 +134,13 @@ export function initWizard() {
       fileList.appendChild(li);
     });
   };
-  fileInput.addEventListener('change', renderFiles);
+  // Upload success for analytics: counts and extensions only, never file names.
+  const trackUpload = () => {
+    const files = [...fileInput.files];
+    if (!files.length || fileProblems().length) return;
+    track('file_upload', { file_count: String(files.length), file_types: [...new Set(files.map((f) => f.name.split('.').pop().toLowerCase()))].join(',') });
+  };
+  fileInput.addEventListener('change', () => { renderFiles(); trackUpload(); });
   ['dragenter', 'dragover'].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.add('is-over'); }));
   ['dragleave', 'drop'].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.remove('is-over'); }));
   drop.addEventListener('drop', (e) => {
@@ -142,6 +148,7 @@ export function initWizard() {
     [...fileInput.files, ...e.dataTransfer.files].forEach((f) => dt.items.add(f));
     fileInput.files = dt.files;
     renderFiles();
+    trackUpload();
   });
   drop.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fileInput.click(); } });
   drop.setAttribute('tabindex', '0');

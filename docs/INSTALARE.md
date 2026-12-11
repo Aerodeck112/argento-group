@@ -2,11 +2,13 @@
 
 Pachetul se construiește cu `php tools/release/release.php package --version=X.Y.Z` și rezultă `dist/argento-group-X.Y.Z-cpanel.zip`. Conține `install.php`, codul, `vendor/` și resursele compilate. Pe server nu sunt necesare Node.js, Composer, SSH, acces root sau procese permanente.
 
-Verificat pe 08.12.2026, pe o copie curată, cu PHP 8.3.6 și MariaDB 10.11:
-- pachetul 0.1.0 are 27 MB și 11.619 fișiere;
-- instalatorul creează 48 de tabele, administratorul și conținutul inițial;
-- după instalare, ambele fișiere `install.php` se șterg singure și se scrie `install.lock`;
-- paginile publice, panoul și `sitemap.xml` răspund 200.
+Verificat pe 11.12.2026, pe o bază goală, cu PHP 8.3.6 și MariaDB 10.11:
+- pachetul 0.2.0 are 30,2 MB și 11.673 de fișiere (SHA-256 `33ddbb4ad90180f62b2ff7f82d589a832440f829d0737dd5c4c8e454c9327964`);
+- instalarea durează aproximativ 50 de secunde. Instalatorul creează 48 de tabele, administratorul și conținutul inițial în 7 limbi (161 de pagini, 82 de redirecționări de la adresele vechi);
+- după instalare se șterg singure cheia și ambele fișiere `install.php`, iar `.env` are `APP_ENV=production` și `APP_DEBUG=false`;
+- toate cele 203 adrese din `sitemap.xml` răspund 200, la fel imaginile și panoul. Adresele vechi trec prin 301 la paginile noi sau primesc 410.
+
+Versiunea 0.2.0 adaugă, față de 0.1.0: paritatea cu site-ul vechi (cărțile de vizită `/narcis-pop` și `/dorin-botog`, link-urile Facebook și LinkedIn, ANPC, fotografiile rămase, logo-ul galben, redirecționările rămase).
 
 ## Cerințe
 
@@ -43,7 +45,7 @@ Astfel, codul, `.env` și fișierele private rămân în afara directorului web.
 5. **Formularul.** Completați:
    - adresa site-ului;
    - baza de date;
-   - administratorul (parolă de minimum 12 caractere, cu litere mari, mici și cifre);
+   - administratorul: nume, email și parola de două ori (minimum 12 caractere, cu litere mari, mici și cifre);
    - emailul pentru notificări. Implicit este contact@argentometal.ro, unde ajung toate cererile.
 6. **Instalarea.** Instalatorul:
    - creează `.env`, cu o cheie de criptare nouă și `APP_DEBUG=false`;
@@ -58,7 +60,7 @@ Astfel, codul, `.env` și fișierele private rămân în afara directorului web.
    * * * * * /opt/cpanel/ea-php83/root/usr/bin/php /home/UTILIZATOR/argento/artisan schedule:run >/dev/null 2>&1
    ```
    Folosiți calea completă a PHP 8.3. PHP-ul din cron poate fi altul decât cel al site-ului; pe CloudLinux calea este `/opt/alt/php83/usr/bin/php`.
-8. **Prima autentificare.** Intrați pe `https://domeniu/admin`. Scanați codul QR 2FA și salvați codurile de recuperare.
+8. **Prima autentificare.** Intrați pe `https://domeniu/admin`, care vă duce la `/admin/autentificare`. Scanați codul QR 2FA și salvați codurile de recuperare.
 9. **Configurări inițiale:**
    - SMTP, cu test;
    - prima versiune de tarife (aprobată de administrator);

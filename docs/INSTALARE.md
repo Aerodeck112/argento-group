@@ -3,12 +3,12 @@
 Pachetul se construiește cu `php tools/release/release.php package --version=X.Y.Z` și rezultă `dist/argento-group-X.Y.Z-cpanel.zip`. Conține `install.php`, codul, `vendor/` și resursele compilate. Pe server nu sunt necesare Node.js, Composer, SSH, acces root sau procese permanente.
 
 Verificat pe 11.12.2026, pe o bază goală, cu PHP 8.3.6 și MariaDB 10.11:
-- pachetul 0.2.0 are 30,2 MB și 11.673 de fișiere (SHA-256 `33ddbb4ad90180f62b2ff7f82d589a832440f829d0737dd5c4c8e454c9327964`);
+- pachetul 0.2.0 are 30,2 MB și 11.673 de fișiere. Versiunea curentă, 0.2.1, diferă doar prin favicon-ul ARGENTO GROUP (SHA-256 `f1b28f9163956a1cdaf05e1a0da9344657155510189d03a70efda19518fa60cc`);
 - instalarea durează aproximativ 50 de secunde. Instalatorul creează 48 de tabele, administratorul și conținutul inițial în 7 limbi (161 de pagini, 82 de redirecționări de la adresele vechi);
 - după instalare se șterg singure cheia și ambele fișiere `install.php`, iar `.env` are `APP_ENV=production` și `APP_DEBUG=false`;
 - toate cele 203 adrese din `sitemap.xml` răspund 200, la fel imaginile și panoul. Adresele vechi trec prin 301 la paginile noi sau primesc 410.
 
-Versiunea 0.2.0 adaugă, față de 0.1.0: paritatea cu site-ul vechi (cărțile de vizită `/narcis-pop` și `/dorin-botog`, link-urile Facebook și LinkedIn, ANPC, fotografiile rămase, logo-ul galben, redirecționările rămase).
+Versiunea 0.2.0 adaugă, față de 0.1.0: paritatea cu site-ul vechi (cărțile de vizită `/narcis-pop` și `/dorin-botog`, link-urile Facebook și LinkedIn, ANPC, fotografiile rămase, logo-ul galben, redirecționările rămase). Versiunea 0.2.1 înlocuiește favicon-ul moștenit de la platforma Elgarom cu berbecul ARGENTO pe cerc galben, cel de pe site-ul vechi.
 
 ## Cerințe
 

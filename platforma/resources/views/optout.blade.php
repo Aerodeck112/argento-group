@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="{{ app()->getLocale() }}">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>{{ __('Dezabonare') }} – ARGENTO GROUP</title>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>{{ __('Dezabonare') }} – ARGENTO GROUP</title><link rel="icon" href="{{ asset('favicon.ico') }}" sizes="any"><link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
 <style nonce="{{ csp_nonce() }}">body{margin:0;font-family:Montserrat,Arial,sans-serif;background:#0F1011;color:#fff;display:grid;place-items:center;min-height:100vh}main{max-width:34rem;padding:2rem}h1{font-family:'Bebas Neue',Arial,sans-serif;letter-spacing:.04em;font-size:2.4rem;margin:0 0 1rem;border-bottom:3px solid #FFC40E;padding-bottom:.4rem}button{background:#FFC40E;color:#0F1011;border:0;padding:.8rem 1.4rem;font-weight:700;cursor:pointer;font-size:1rem}p{line-height:1.6}</style></head>
 <body><main>
 <h1>ARGENTO GROUP</h1>

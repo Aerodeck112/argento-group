@@ -7,9 +7,9 @@ use App\Http\Controllers\TechnologyController;
 use App\Support\Locales;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/sitemap.xml', [SeoController::class, 'sitemap'])->name('sitemap');
-Route::get('/robots.txt', [SeoController::class, 'robots']);
-Route::get('/health', [SeoController::class, 'health'])->name('health');
+Route::get('/sitemap.xml', [SeoController::class, 'sitemap'])->withoutMiddleware(\App\Support\Stateless::MIDDLEWARE)->name('sitemap');
+Route::get('/robots.txt', [SeoController::class, 'robots'])->withoutMiddleware(\App\Support\Stateless::MIDDLEWARE);
+Route::get('/health', [SeoController::class, 'health'])->withoutMiddleware(\App\Support\Stateless::MIDDLEWARE)->name('health');
 // Panoul VITIM AI: comenzi semnate (POST /vitim/command, fără CSRF) și /llms.txt; inactive fără cod de conectare.
 \App\Support\Vitim::routes();
 Route::get('/documente/{document}/{slug?}', [SeoController::class, 'document'])->whereNumber('document')->name('document.download');

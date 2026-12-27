@@ -49,7 +49,7 @@
         </div>
         <div class="footer__base">
             <span>© {{ date('Y') }} {{ setting('company.legal_name') ?: setting('company.name', 'ARGENTO GROUP') }}@if (setting('company.cui')), CUI {{ setting('company.cui') }}@endif</span>
-            @if (\App\Support\TagConfig::needsConsent())<button type="button" data-consent-open>{{ __('Preferințe cookies') }}</button>@endif
+            @if (\App\Support\TagConfig::needsConsent())<button type="button" data-consent-open>{{ __('Preferințe cookie-uri') }}</button>@endif
             <a href="https://anpc.ro/ce-este-sal/" rel="noopener" target="_blank" title="{{ __('Soluționarea alternativă a litigiilor') }}">ANPC – SAL</a>
             <a class="footer__credit" lang="en" href="https://vitim.ro/servicii/site-uri-web" rel="noopener" target="_blank">POWERED BY VITIM</a>
         </div>

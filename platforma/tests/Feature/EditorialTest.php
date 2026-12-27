@@ -181,9 +181,9 @@ class EditorialTest extends TestCase
 
     public function test_admin_accepts_subpages_but_not_under_routed_segments(): void
     {
-        $u = User::forceCreate(['name' => 'Admin Test', 'email' => 'a@test.ro', 'password' => bcrypt('x'), 'role' => 'admin', 'is_active' => true,
+        $u = User::forceCreate(['password_changed_at' => now(), 'name' => 'Admin Test', 'email' => 'a@test.ro', 'password' => bcrypt('x'), 'role' => 'admin', 'is_active' => true,
             'two_factor_secret' => 'JBSWY3DPEHPK3PXP', 'two_factor_confirmed_at' => now()]);
-        $admin = $this->actingAs($u)->withSession(['admin.2fa_passed' => true, 'admin.last_seen' => time(), 'admin.confirmed_at' => time()]);
+        $admin = $this->actingAs($u)->withSession(['admin.2fa_passed' => $u->id, 'admin.last_seen' => time(), 'admin.confirmed_at' => time()]);
 
         $admin->post(route('admin.pages.store'), ['title' => 'Ghid nou', 'slug' => 'resurse-tehnice/ghid-nou', 'template' => 'standard'])->assertSessionHasNoErrors();
         $this->assertTrue(Page::where('slug', 'resurse-tehnice/ghid-nou')->exists());

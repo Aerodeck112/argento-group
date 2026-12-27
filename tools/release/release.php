@@ -67,6 +67,8 @@ const EXCLUDE = [
     '#^public/media/(?!\.htaccess$).+#', '#^public/hot$#', '#^bootstrap/cache/.+\.php$#', '#^database/.+\.sqlite$#',
     '#^\.git#', '#^\.npmrc$#', '#^\.styleci\.yml$#', '#^\.idea#', '#^\.vscode#', '#^\.editorconfig$#', '#^\.gitattributes$#', '#^README\.md$#', '#^CHANGELOG\.md$#',
     '#^package(-lock)?\.json$#', '#^vite\.config\.js$#', '#^resources/(js|css)/#',
+    // chei și credențiale nu intră niciodată într-un pachet, oriunde s-ar afla
+    '#(^|/)[^/]+\.(secret|pem|key|p12|pfx)$#i', '#(^|/)auth\.json$#', '#(^|/)\.env(\.|$)#', '#(^|/)(error_log|php_errorlog)$#', '#^storage/app/[^/]+\.json$#',
 ];
 /**
  * Paths an update must never contain (user data, secrets, installer).

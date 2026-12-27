@@ -145,7 +145,11 @@ if (! function_exists('safe_url')) {
         if ($url === '') {
             return $fallback;
         }
-        if (preg_match('#^(https?://|mailto:|tel:|/|\#)#i', $url) && ! str_starts_with($url, '//')) {
+        // „//evil.com” și „/\\evil.com” sunt adrese externe pentru browser; caracterele de control se refuză
+        if (preg_match('/[\x00-\x1F\x7F]/', $url) || preg_match('#^/[/\\\\]#', $url)) {
+            return $fallback;
+        }
+        if (preg_match('#^(https?://|mailto:|tel:|/|\#)#i', $url)) {
             return $url;
         }
 

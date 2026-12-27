@@ -25,7 +25,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
 
         // Own account
         Route::get('cont', [Admin\UsersController::class, 'account'])->name('account');
-        Route::post('cont/parola', [Admin\UsersController::class, 'password'])->name('account.password');
+        Route::post('cont/parola', [Admin\UsersController::class, 'password'])->middleware('throttle:5,15')->name('account.password');
         Route::post('cont/sesiuni', [Admin\UsersController::class, 'accountRevoke'])->name('account.revoke');
         Route::post('cont/coduri', [Admin\UsersController::class, 'recoveryCodes'])->middleware('admin.recent')->name('account.codes');
         Route::post('cont/2fa', [Admin\UsersController::class, 'reconfigure2fa'])->middleware('admin.recent')->name('account.2fa');
@@ -89,10 +89,10 @@ Route::prefix('admin')->name('admin.')->group(function () {
         // Generic resources (permission checked per resource inside the controller)
         Route::get('continut/{key}', [Admin\ResourceController::class, 'index'])->name('res.index');
         Route::get('continut/{key}/nou', [Admin\ResourceController::class, 'create'])->name('res.create');
-        Route::post('continut/{key}', [Admin\ResourceController::class, 'store'])->name('res.store');
+        Route::post('continut/{key}', [Admin\ResourceController::class, 'store'])->middleware('admin.recent:rfq_routes,companies,users')->name('res.store');
         Route::get('continut/{key}/{id}', [Admin\ResourceController::class, 'edit'])->whereNumber('id')->name('res.edit');
-        Route::put('continut/{key}/{id}', [Admin\ResourceController::class, 'update'])->whereNumber('id')->name('res.update');
-        Route::delete('continut/{key}/{id}', [Admin\ResourceController::class, 'destroy'])->whereNumber('id')->name('res.destroy');
+        Route::put('continut/{key}/{id}', [Admin\ResourceController::class, 'update'])->whereNumber('id')->middleware('admin.recent:rfq_routes,companies,users')->name('res.update');
+        Route::delete('continut/{key}/{id}', [Admin\ResourceController::class, 'destroy'])->whereNumber('id')->middleware('admin.recent:rfq_routes,companies,users')->name('res.destroy');
         Route::post('continut/{key}/{id}/muta', [Admin\ResourceController::class, 'move'])->whereNumber('id')->name('res.move');
 
         // Media
@@ -103,11 +103,11 @@ Route::prefix('admin')->name('admin.')->group(function () {
             Route::post('media/{media}/regenereaza', [Admin\MediaController::class, 'regenerate'])->name('media.regenerate');
             Route::delete('media/{media}', [Admin\MediaController::class, 'destroy'])->name('media.destroy');
         });
-        Route::get('media/json', [Admin\MediaController::class, 'json'])->name('media.json');
+        Route::get('media/json', [Admin\MediaController::class, 'json'])->name('media.json'); // selectorul de imagini din toate formularele (imaginile sunt publice)
 
         // Settings groups (permission per group inside the controller)
         Route::get('setari/{key}', [Admin\SettingsController::class, 'edit'])->name('settings.edit');
-        Route::put('setari/{key}', [Admin\SettingsController::class, 'update'])->name('settings.update');
+        Route::put('setari/{key}', [Admin\SettingsController::class, 'update'])->middleware('admin.recent:smtp,prospecting,cookies')->name('settings.update');
         Route::post('smtp/test', [Admin\SettingsController::class, 'smtpTest'])->name('smtp.test');
         Route::post('smtp/reincearca/{id?}', [Admin\SettingsController::class, 'outboxRetry'])->name('outbox.retry');
 
@@ -150,7 +150,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::middleware('admin.can:security')->group(function () {
             Route::get('securitate', [Admin\SecurityController::class, 'index'])->name('security.index');
             Route::post('securitate', [Admin\SecurityController::class, 'update'])->middleware('admin.recent')->name('security.update');
-            Route::post('securitate/sesiuni/{id}', [Admin\SecurityController::class, 'revoke'])->name('security.revoke');
+            Route::post('securitate/sesiuni/{ref}', [Admin\SecurityController::class, 'revoke'])->name('security.revoke');
         });
         Route::get('jurnal', [Admin\AuditController::class, 'index'])->middleware('admin.can:audit')->name('audit.index');
 
@@ -177,7 +177,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
         // Google & marketing
         Route::middleware('admin.can:google')->group(function () {
             Route::get('google', [Admin\GoogleController::class, 'index'])->name('google.index');
-            Route::put('google', [Admin\GoogleController::class, 'update'])->name('google.update');
+            Route::put('google', [Admin\GoogleController::class, 'update'])->middleware('admin.recent')->name('google.update');
             Route::post('google/oauth', [Admin\GoogleController::class, 'connect'])->middleware('admin.recent')->name('google.connect');
             Route::get('google/oauth/callback', [Admin\GoogleController::class, 'callback'])->name('google.callback');
             Route::post('google/deconectare', [Admin\GoogleController::class, 'disconnect'])->name('google.disconnect');
@@ -188,7 +188,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
         // AI assistant
         Route::middleware('admin.can:ai')->group(function () {
             Route::get('asistent', [Admin\AiController::class, 'index'])->name('ai.index');
-            Route::put('asistent', [Admin\AiController::class, 'update'])->name('ai.update');
+            Route::put('asistent', [Admin\AiController::class, 'update'])->middleware('admin.recent')->name('ai.update');
             Route::post('asistent/test', [Admin\AiController::class, 'test'])->name('ai.test');
             Route::get('asistent/conversatii/{conversation}', [Admin\AiController::class, 'show'])->name('ai.show');
             Route::delete('asistent/conversatii/{conversation}', [Admin\AiController::class, 'destroy'])->name('ai.destroy');

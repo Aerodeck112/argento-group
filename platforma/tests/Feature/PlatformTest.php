@@ -107,26 +107,26 @@ class PlatformTest extends TestCase
     public function test_admin_requires_login_and_two_factor(): void
     {
         $this->get('/admin')->assertRedirect(route('admin.login'));
-        $u = User::forceCreate(['name' => 'A', 'email' => 'a@test.ro', 'password' => bcrypt('Parola-Test-2026'), 'role' => 'admin', 'is_active' => true]);
+        $u = User::forceCreate(['password_changed_at' => now(), 'name' => 'A', 'email' => 'a@test.ro', 'password' => bcrypt('Parola-Test-2026'), 'role' => 'admin', 'is_active' => true]);
         $this->actingAs($u)->get('/admin')->assertRedirect(route('admin.2fa.setup'));
         $u->forceFill(['two_factor_secret' => 'JBSWY3DPEHPK3PXP', 'two_factor_confirmed_at' => now()])->save();
         $this->actingAs($u)->get('/admin')->assertRedirect(route('admin.2fa.challenge'));
-        $this->actingAs($u)->withSession(['admin.2fa_passed' => true, 'admin.last_seen' => time()])->get('/admin')->assertOk();
+        $this->actingAs($u)->withSession(['admin.2fa_passed' => $u->id, 'admin.last_seen' => time()])->get('/admin')->assertOk();
     }
 
     public function test_role_permissions_are_enforced_server_side(): void
     {
-        $editor = User::forceCreate(['name' => 'E', 'email' => 'e@test.ro', 'password' => bcrypt('x'), 'role' => 'marketing', 'is_active' => true, 'two_factor_secret' => 'JBSWY3DPEHPK3PXP', 'two_factor_confirmed_at' => now()]);
-        $s = ['admin.2fa_passed' => true, 'admin.last_seen' => time(), 'admin.confirmed_at' => time()];
-        $this->actingAs($editor)->withSession($s)->get('/admin/utilizatori')->assertForbidden();
-        $this->actingAs($editor)->withSession($s)->get('/admin/actualizari')->assertForbidden();
-        $this->actingAs($editor)->withSession($s)->get('/admin/setari/smtp')->assertForbidden();
-        $this->actingAs($editor)->withSession($s)->get('/admin/pagini')->assertOk();
-        $this->actingAs($editor)->withSession($s)->get('/admin/continut/claims')->assertForbidden(); // aprobarea afirmațiilor nu e la marketing
-        $this->actingAs($editor)->withSession($s)->get('/admin/continut/rfq_routes')->assertForbidden();
-        $sales = User::forceCreate(['name' => 'S', 'email' => 's@test.ro', 'password' => bcrypt('x'), 'role' => 'sales', 'is_active' => true, 'two_factor_secret' => 'JBSWY3DPEHPK3PXP', 'two_factor_confirmed_at' => now()]);
-        $this->actingAs($sales)->withSession($s)->get('/admin/pagini')->assertForbidden();
-        $this->actingAs($sales)->withSession($s)->get('/admin/cereri')->assertOk();
+        $editor = User::forceCreate(['password_changed_at' => now(), 'name' => 'E', 'email' => 'e@test.ro', 'password' => bcrypt('x'), 'role' => 'marketing', 'is_active' => true, 'two_factor_secret' => 'JBSWY3DPEHPK3PXP', 'two_factor_confirmed_at' => now()]);
+        $s = fn (User $u) => ['admin.2fa_passed' => $u->id, 'admin.last_seen' => time(), 'admin.confirmed_at' => time()];
+        $this->actingAs($editor)->withSession($s($editor))->get('/admin/utilizatori')->assertForbidden();
+        $this->actingAs($editor)->withSession($s($editor))->get('/admin/actualizari')->assertForbidden();
+        $this->actingAs($editor)->withSession($s($editor))->get('/admin/setari/smtp')->assertForbidden();
+        $this->actingAs($editor)->withSession($s($editor))->get('/admin/pagini')->assertOk();
+        $this->actingAs($editor)->withSession($s($editor))->get('/admin/continut/claims')->assertForbidden(); // aprobarea afirmațiilor nu e la marketing
+        $this->actingAs($editor)->withSession($s($editor))->get('/admin/continut/rfq_routes')->assertForbidden();
+        $sales = User::forceCreate(['password_changed_at' => now(), 'name' => 'S', 'email' => 's@test.ro', 'password' => bcrypt('x'), 'role' => 'sales', 'is_active' => true, 'two_factor_secret' => 'JBSWY3DPEHPK3PXP', 'two_factor_confirmed_at' => now()]);
+        $this->actingAs($sales)->withSession($s($sales))->get('/admin/pagini')->assertForbidden();
+        $this->actingAs($sales)->withSession($s($sales))->get('/admin/cereri')->assertOk();
     }
 
     public function test_quote_files_are_not_public(): void

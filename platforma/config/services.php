@@ -33,6 +33,8 @@ return [
     'vitim' => [
         'code' => env('VITIM_CONNECTION_CODE'),
         'remote_fixes' => env('VITIM_REMOTE_FIXES', true),
+        // Cererile din formulare ajung și în panoul VITIM (mențiune în politica de confidențialitate, 28.12.2026).
+        'leads' => env('VITIM_LEADS', true),
         // Căi publice pe care HTML-ul nu se atinge (pe lângă cele excluse de conector): confirmarea cererii în
         // fiecare limbă și dezabonarea afișează date ale unei persoane; au deja „noindex”, aici sunt excluse explicit.
         'except' => [

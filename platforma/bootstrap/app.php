@@ -12,8 +12,8 @@ return Application::configure(basePath: dirname(__DIR__))
         commands: __DIR__.'/../routes/console.php',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        // cPanel hosts are often behind a reverse proxy / CDN that terminates TLS.
-        $middleware->trustProxies(at: env('TRUSTED_PROXIES', '*'));
+        // Proxy-urile de încredere se stabilesc în AppServiceProvider (config argento.trusted_proxies), după ce
+        // .env e încărcat: aici env() nu e încă disponibil.
         $middleware->web(append: [SecurityHeaders::class, \App\Support\Vitim::class]);
         $middleware->alias([
             'admin.auth' => \App\Http\Middleware\AdminAuthenticate::class,

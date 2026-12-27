@@ -33,7 +33,7 @@ return [
         'local' => [
             'driver' => 'local',
             'root' => storage_path('app/private'),
-            'serve' => true,
+            'serve' => false, // nicio rută /storage/{path} peste fișierele private
             'throw' => false,
             'report' => false,
         ],

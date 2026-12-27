@@ -99,7 +99,7 @@ class SeoController extends Controller
     public function health(Request $request)
     {
         $token = (string) @file_get_contents(storage_path('app/private/health.token'));
-        if ($token !== '' && hash_equals(trim($token), (string) $request->query('token'))) {
+        if ($token !== '' && is_string($t = $request->query('token')) && hash_equals(trim($token), $t)) {
             $checks = ['db' => false, 'storage' => is_writable(storage_path('framework')), 'version' => config('argento.version')];
             try {
                 \DB::select('select 1');

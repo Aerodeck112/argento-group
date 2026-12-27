@@ -577,7 +577,7 @@ return [
                     ['term' => 'Reliefare', 'text' => 'Deformare de mică adâncime pentru nervuri de rigidizare, inscripții sau marcaje.'],
                     ['term' => 'Fălțuire', 'text' => 'Îmbinarea a două table prin îndoiri paralele cu muchia.'],
                     ['term' => 'Capsare', 'text' => 'Îmbinarea pieselor prin deformarea unor capse sau a gulerului uneia dintre piese.'],
-                    ['term' => 'Ștanță și matriță', 'text' => 'În practica actuală, ștanța execută numai operații de tăiere, iar matrița cel puțin o operație de deformare plastică. Ambele lucrează la rece, pe presă, și nu sunt matrițe de injecție sau de turnare.'],
+                    ['term' => 'Ștanță și matriță', 'text' => 'În ARGENTO GROUP, „ștanță” denumește unealta montată pe presă care taie și deformează tabla la rece, de exemplu ștanța progresivă. În manuale se face uneori distincția: ștanța execută numai tăieri, iar matrița are cel puțin o operație de deformare plastică. Ambele lucrează la rece, pe presă, și nu se confundă cu matrițele de injecție sau de turnare.'],
                     ['term' => 'Ambutisare la rece și la cald', 'text' => 'La rece, fără încălzirea semifabricatului, pentru table subțiri. La cald, cu încălzire prealabilă, pentru grosimi mari sau materiale dure și forme simple.'],
                     ['term' => 'Calibrare prin tăiere', 'text' => 'Tăierea surplusului de material de pe conturul piesei, pentru cota finală și o muchie curată.'],
                     ['term' => 'Agrafare', 'text' => 'Îmbinarea a două piese prin îndoirea uneia dintre ele peste cealaltă sau prin crestarea lor simultană.'],

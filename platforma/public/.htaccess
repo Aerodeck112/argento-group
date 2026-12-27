@@ -1,3 +1,14 @@
+# BEGIN ARGENTO SECURITY (generat la actualizare; nu editați între marcaje)
+Options -Indexes
+# Jurnale, arhive, copii și configurări: niciodată din browser
+<FilesMatch "(?i)(^(error_log|php_errorlog|php\.ini|\.user\.ini|web\.config)$|\.(log|sql|sqlite|zip|tar|gz|tgz|7z|rar|bak|old|orig|save|swp|env|ini|lock|sh|phar)$)">
+    Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+    Header always unset X-Powered-By
+    Header unset X-Powered-By
+</IfModule>
+# END ARGENTO SECURITY
 <IfModule mod_rewrite.c>
     <IfModule mod_negotiation.c>
         Options -MultiViews -Indexes

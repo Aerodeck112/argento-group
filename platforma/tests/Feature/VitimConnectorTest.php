@@ -107,7 +107,7 @@ class VitimConnectorTest extends TestCase
 
         // administrarea și paginile văzute de un utilizator autentificat rămân neatinse
         $this->assertSame($this->stripTokens($adminBefore), $this->stripTokens($this->get('/admin/autentificare')->getContent()));
-        $user = User::forceCreate(['name' => 'Admin Test', 'email' => 'vitim-test@local.test', 'password' => bcrypt('x'), 'role' => 'admin', 'is_active' => true]);
+        $user = User::forceCreate(['password_changed_at' => now(), 'name' => 'Admin Test', 'email' => 'vitim-test@local.test', 'password' => bcrypt('x'), 'role' => 'admin', 'is_active' => true]);
         $withFixes = $this->actingAs($user)->get('/')->getContent();
 
         // llms.txt se servește din datele trimise de panou
@@ -131,6 +131,34 @@ class VitimConnectorTest extends TestCase
                 && $request->hasHeader('X-Vitim-Signature')
                 && $data['command_url'] === rtrim(config('app.url'), '/').'/vitim/command'
                 && ! array_intersect(array_keys($data), ['email', 'phone', 'name', 'message']);
+        });
+    }
+
+    public function test_quote_reaches_the_panel_without_files_and_only_when_connected(): void
+    {
+        $quote = \App\Models\QuoteRequest::forceCreate([
+            'kind' => 'oferta', 'reference' => 'AG-TEST-1', 'name' => 'Ion Test', 'email' => 'ion@example.test', 'phone' => '+40 700 000 000',
+            'company' => 'Firma Test', 'process' => 'stantare_progresiva', 'description' => 'Colțar din DC01, 2 mm.',
+            'marketing_consent' => false, 'privacy_accepted_at' => now(), 'locale' => 'ro', 'status' => 'noua',
+        ]);
+        Http::fake(['https://ai.vitim.test/*' => Http::response(['ok' => true])]);
+
+        \App\Http\Controllers\QuoteController::toVitim($quote); // fără cod: nimic
+        Http::assertNothingSent();
+
+        $this->connect();
+        config(['services.vitim.leads' => false]);
+        \App\Http\Controllers\QuoteController::toVitim($quote);
+        Http::assertNothingSent();
+
+        config(['services.vitim.leads' => true]);
+        \App\Http\Controllers\QuoteController::toVitim($quote);
+        Http::assertSent(function ($request) {
+            $d = json_decode($request->body(), true);
+
+            return $request->url() === 'https://ai.vitim.test/connector/v1/lead' && $request->hasHeader('X-Vitim-Signature')
+                && $d['email'] === 'ion@example.test' && $d['intent'] === 'quote_request' && $d['ref'] === 'AG-TEST-1'
+                && str_contains($d['message'], 'Ștanțare progresivă') && ! str_contains($request->body(), 'files');
         });
     }
 

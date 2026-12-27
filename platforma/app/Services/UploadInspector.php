@@ -43,7 +43,7 @@ class UploadInspector
             'webp' => $mime === 'image/webp' && @getimagesize($path) !== false,
             'dwg' => (bool) preg_match('/^AC10\d\d/', $head),
             'step', 'stp' => str_contains($head, 'ISO-10303-21'),
-            'igs', 'iges' => strlen($head) > 72,
+            'igs', 'iges' => (bool) preg_match('/^[^\r\n]{72}S[ 0-9]{7}\r?\n/', $head), // linii de 80 de coloane, secțiunea Start (S) în coloana 73
             'dxf' => (bool) preg_match('/^\s*0\s*\r?\n\s*SECTION/i', $head) || str_starts_with($head, 'AutoCAD Binary DXF'),
             default => false,
         };

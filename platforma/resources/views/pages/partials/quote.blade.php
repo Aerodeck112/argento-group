@@ -13,8 +13,9 @@
     foreach (array_keys($bag->messages()) as $k) { $errStep = $stepOf[preg_replace('/\.\d+$/', '.*', $k)] ?? 5; break; }
     $startStep = $bag->any() ? $errStep : 1;
     // Preselecție din paginile tehnologice: ?proces=stantare_progresiva&intrare=desen
-    $preProcess = array_key_exists((string) request('proces'), QuoteRequest::PROCESSES) ? request('proces') : 'nu_stiu';
-    $preEntry = array_key_exists((string) request('intrare'), QuoteRequest::ENTRIES) ? request('intrare') : null;
+    $q = fn ($k) => is_string($v = request()->query($k)) ? $v : '';
+    $preProcess = array_key_exists($q('proces'), QuoteRequest::PROCESSES) ? $q('proces') : 'nu_stiu';
+    $preEntry = array_key_exists($q('intrare'), QuoteRequest::ENTRIES) ? $q('intrare') : null;
     $entry = old('entry', $preEntry);
     $countries = collect(config('argento.delivery_countries'))->mapWithKeys(fn ($c) => [$c => country_name($c)])->sort(fn ($a, $b) => strcoll($a, $b))->all();
     $idem = old('_idem') ?: (string) \Illuminate\Support\Str::uuid();

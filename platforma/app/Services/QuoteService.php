@@ -137,13 +137,13 @@ class QuoteService
         return $route;
     }
 
-    /** Destinatarii interni: responsabilul și adresa rutei, plus companiile implicate; altfel destinatarii generali. */
+    /**
+     * Destinatarii interni: MEREU destinatarii generali (contact@, decizia beneficiarului: toate cererile ajung acolo),
+     * plus responsabilul și adresa rutei și companiile implicate. O rută modificată nu poate devia cererile în tăcere.
+     */
     private function teamRecipients(QuoteRequest $quote, ?RfqRoute $route): array
     {
-        $to = array_filter([$route?->user?->email, $route?->notify_email]);
-        if (! $to) {
-            $to = (array) setting('notifications.recipients', []);
-        }
+        $to = array_merge((array) setting('notifications.recipients', []), array_filter([$route?->user?->email, $route?->notify_email]));
         foreach ($quote->companies()->wherePivot('role', 'implicat')->get() as $c) {
             if ($c->rfq_email) {
                 $to[] = $c->rfq_email;
@@ -166,6 +166,13 @@ class QuoteService
                 ]);
             }
         }
+        // Confirmarea pleacă la adresa scrisă de vizitator: cel mult 3 pe zi către aceeași adresă, ca formularul să nu
+        // poată fi folosit pentru a trimite mesaje în numele ARGENTO GROUP către oricine.
+        $rk = 'confirm-to:'.hash('sha256', strtolower((string) $quote->email));
+        if (\Illuminate\Support\Facades\RateLimiter::tooManyAttempts($rk, 3)) {
+            return;
+        }
+        \Illuminate\Support\Facades\RateLimiter::hit($rk, 86400);
         MailOutbox::create([
             'template' => 'client_confirmation', 'to_email' => $quote->email, 'to_name' => $quote->name,
             'subject' => __($quote->kind === 'contact' ? 'Am primit mesajul dumneavoastră' : 'Am primit cererea de ofertă', [], $quote->locale).' – '.$quote->reference,

@@ -34,13 +34,13 @@ class HubTest extends TestCase
 
     private function user(string $role, ?array $scope = null, string $email = 'u@test.ro'): User
     {
-        return User::forceCreate(['name' => ucfirst($role).' Test', 'email' => $email, 'password' => bcrypt('x'), 'role' => $role, 'is_active' => true,
+        return User::forceCreate(['password_changed_at' => now(), 'name' => ucfirst($role).' Test', 'email' => $email, 'password' => bcrypt('x'), 'role' => $role, 'is_active' => true,
             'company_scope' => $scope, 'two_factor_secret' => 'JBSWY3DPEHPK3PXP', 'two_factor_confirmed_at' => now()]);
     }
 
     private function admin(User $u): self
     {
-        return $this->actingAs($u)->withSession(['admin.2fa_passed' => true, 'admin.last_seen' => time(), 'admin.confirmed_at' => time()]);
+        return $this->actingAs($u)->withSession(['admin.2fa_passed' => $u->id, 'admin.last_seen' => time(), 'admin.confirmed_at' => time()]);
     }
 
     private function step(string $name = 'consola.step'): UploadedFile

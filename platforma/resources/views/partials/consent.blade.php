@@ -3,7 +3,7 @@
 @if (\App\Support\TagConfig::needsConsent())
 <section class="consent" role="dialog" aria-modal="false" aria-labelledby="consent-title" data-consent hidden>
     <h2 id="consent-title">{{ __('Cookie-uri pe acest site') }}</h2>
-    <p>{{ __('Folosim cookie-uri strict necesare pentru funcționarea site-ului. Cu acordul dumneavoastră, folosim și cookie-uri de statistică și marketing (Google). Detalii în') }} <a href="{{ page_url('politica-cookies') }}">{{ __('Politica de cookies') }}</a>.</p>
+    <p>{{ __('Folosim cookie-uri strict necesare pentru funcționarea site-ului. Cu acordul dumneavoastră, folosim și cookie-uri de statistică și marketing (Google). Detalii în') }} <a href="{{ page_url('politica-cookies') }}">{{ __('Politica privind cookie-urile') }}</a>.</p>
     <form data-consent-form>
         <div class="consent__opts" data-consent-opts hidden>
             <label class="check"><input type="checkbox" checked disabled> <span><strong>{{ __('Strict necesare') }}</strong> {{ __('– sesiune, securitatea formularelor, memorarea acestei alegeri.') }}</span></label>

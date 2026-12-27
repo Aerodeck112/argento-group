@@ -189,7 +189,7 @@ final class Vitim
                 if (self::$ownLlms || is_file(public_path('llms.txt'))) {
                     continue; // site-ul are deja unul, al lui
                 }
-                $state['llms'] = self::llmsText($company);
+                $state['llms'] = self::llmsText(self::clean($company));
             }
             if (in_array($fix, ['schema', 'llms'], true) && empty($company['name'])) {
                 continue;

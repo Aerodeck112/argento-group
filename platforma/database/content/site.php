@@ -33,9 +33,9 @@ $ro = [
         'lead' => 'Pentru un reper anume, formularul de cerere de ofertă este calea cea mai rapidă către inginerul potrivit. Pentru orice altceva, ne găsiți aici.',
         'meta_title' => 'Contact – Târgu Mureș, România | ARGENTO GROUP', 'meta_description' => 'Contactați ARGENTO GROUP din Târgu Mureș: telefon, e-mail și adresă. Pentru o ofertă, trimiteți desenul piesei prin formularul de cerere.',
         'form_h' => 'Trimiteți un mesaj', 'form_intro' => 'Răspundem în zilele lucrătoare.'],
-    'menu' => ['quote' => 'Cerere de ofertă', 'contact' => 'Contact', 'privacy' => 'Politica de confidențialitate', 'cookies' => 'Politica de cookies'],
+    'menu' => ['quote' => 'Cerere de ofertă', 'contact' => 'Contact', 'privacy' => 'Politica de confidențialitate', 'cookies' => 'Politica privind cookie-urile'],
     'privacy' => ['slug' => 'politica-de-confidentialitate', 'title' => 'Politica de confidențialitate', 'meta_description' => 'Cum prelucrează GRUP SIMEX SRL datele transmise prin site-ul ARGENTO GROUP: scopuri, temei legal, durata păstrării și drepturile dumneavoastră.'],
-    'cookies' => ['slug' => 'politica-cookies', 'title' => 'Politica de cookies', 'meta_description' => 'Ce cookie-uri folosește site-ul ARGENTO GROUP, la ce servesc, cât timp se păstrează și cum vă schimbați oricând alegerea.'],
+    'cookies' => ['slug' => 'politica-cookies', 'title' => 'Politica privind cookie-urile', 'meta_description' => 'Ce cookie-uri folosește site-ul ARGENTO GROUP, la ce servesc, cât timp se păstrează și cum vă schimbați oricând alegerea.'],
 ];
 
 $en = [

@@ -122,6 +122,7 @@ class BackupService
         if (! str_contains($sql, 'CREATE TABLE') || ! str_contains($sql, '-- ARGENTO dump end')) {
             throw new RuntimeException('Dump-ul bazei de date este incomplet.');
         }
+        $this->sqlStatements($sql);
         $zip->close();
         $backup->update(['verified_at' => now()]);
 
@@ -168,19 +169,70 @@ class BackupService
         return $tables;
     }
 
+    /**
+     * Doar instrucțiunile pe care le scrie dumpDatabase. O arhivă încărcată din afară nu poate rula altceva
+     * (GRANT, triggere, proceduri, fișiere pe disc, alte baze de date).
+     */
+    public const SQL_ALLOWED = [
+        '/^SET (NAMES utf8mb4|FOREIGN_KEY_CHECKS=[01])$/',
+        '/^DROP TABLE IF EXISTS `[a-z0-9_]{1,64}`$/',
+        '/^CREATE TABLE (IF NOT EXISTS )?`[a-z0-9_]{1,64}` \(/',
+        '/^INSERT INTO `[a-z0-9_]{1,64}` \(`[a-z0-9_]{1,64}`(,`[a-z0-9_]{1,64}`)*\) VALUES \(/',
+    ];
+
+    /** Instrucțiunile din dump, fiecare pe o linie; aruncă excepție la prima care nu e din lista permisă. */
+    public function sqlStatements(string $sql): array
+    {
+        $out = [];
+        foreach (preg_split('/;\r?\n/', $sql) as $stmt) {
+            $stmt = trim(preg_replace('/\A(?:[ \t]*--[^\n]*\n)+/', '', ltrim($stmt)."\n")); // comentariile de la început de linie
+            if ($stmt === '' || (str_starts_with($stmt, '--') && ! str_contains($stmt, "\n"))) {
+                continue;
+            }
+            $ok = false;
+            foreach (self::SQL_ALLOWED as $re) {
+                $ok = $ok || preg_match($re, $stmt) === 1;
+            }
+            // CREATE TABLE: fără clauze care ating fișiere sau alte motoare de stocare
+            if ($ok && str_starts_with($stmt, 'CREATE') && preg_match('/\b(DATA|INDEX) DIRECTORY\b|ENGINE=(?!InnoDB|MyISAM|Aria|MEMORY)\w+|\bCONNECTION\s*=|\bSELECT\b/i', preg_replace("/'(?:[^'\\\\]|\\\\.)*'/", "''", $stmt))) {
+                $ok = false;
+            }
+            if (! $ok) {
+                throw new RuntimeException('Dump-ul conține o instrucțiune nepermisă: '.Str::limit($stmt, 80));
+            }
+            $out[] = $stmt;
+        }
+
+        return $out;
+    }
+
     /** Executes a dump produced by dumpDatabase (one statement per line). */
     public function importSql(string $sql): void
     {
+        $statements = $this->sqlStatements($sql); // validare completă înainte de prima modificare
         $pdo = DB::connection()->getPdo();
         $pdo->exec('SET FOREIGN_KEY_CHECKS=0');
-        foreach (preg_split('/;\r?\n/', $sql) as $stmt) {
-            $stmt = trim($stmt);
-            if ($stmt === '' || str_starts_with($stmt, '--')) {
-                continue;
-            }
-            $pdo->exec($stmt);
+        foreach ($statements as $stmt) {
+            // prepare nativ (fără emulare): o singură instrucțiune pe apel, deci „…VALUES (1); GRANT …” nu trece
+            $pdo->prepare($stmt)->execute();
         }
         $pdo->exec('SET FOREIGN_KEY_CHECKS=1');
+    }
+
+    /**
+     * Fișierele care pot fi restaurate: imaginile și documentele din media, fișierele private ale aplicației; niciodată
+     * fișiere ascunse (.htaccess), scripturi sau extensii duble („poza.php.jpg”).
+     */
+    public function restorable(string $rel): bool
+    {
+        if (! $this->safeRelative($rel) || preg_match('#(^|/)\.#', $rel) || preg_match('/\.(php\d?|phtml|phar|pht|inc|cgi|pl|py|sh|htaccess|user\.ini)(\.|$)/i', $rel)) {
+            return false;
+        }
+        if (str_starts_with($rel, 'public/media/')) {
+            return (bool) preg_match('/\.(jpe?g|png|webp|avif|gif|pdf)$/i', $rel);
+        }
+
+        return str_starts_with($rel, 'storage/app/private/') && ! str_starts_with($rel, 'storage/app/private/backups/');
     }
 
     /**
@@ -196,14 +248,16 @@ class BackupService
         $zip->open($backup->absolutePath());
         $manifest = json_decode($zip->getFromName('manifest.json'), true);
         Artisan::call('down', ['--retry' => 30]);
+        $sql = (string) $zip->getFromName('database.sql');
+        $this->sqlStatements($sql); // o arhivă cu instrucțiuni nepermise se refuză înainte de mentenanță
         try {
-            $this->importSql($zip->getFromName('database.sql'));
+            $this->importSql($sql);
             foreach (array_keys($manifest['files']) as $name) {
                 if (! str_starts_with($name, 'files/')) {
                     continue;
                 }
                 $rel = substr($name, 6);
-                if (! $this->safeRelative($rel) || ! (str_starts_with($rel, 'public/media/') || str_starts_with($rel, 'storage/app/private/'))) {
+                if (! $this->restorable($rel)) {
                     continue;
                 }
                 $dest = base_path($rel);
@@ -276,11 +330,44 @@ class BackupService
         }
     }
 
+    /** Păstrează cele mai noi $keep arhive din fiecare tip (complete, înainte de actualizare, de restaurare, încărcate). */
     public function prune(int $keep = 10): void
     {
-        foreach (Backup::where('type', 'complet')->latest()->skip($keep)->take(100)->get() as $b) {
-            @unlink($b->absolutePath());
-            $b->delete();
+        foreach (Backup::query()->distinct()->pluck('type') as $type) {
+            foreach (Backup::where('type', $type)->latest()->skip(max(1, $keep))->take(100)->get() as $b) {
+                @unlink($b->absolutePath());
+                $b->delete();
+            }
         }
+    }
+
+    /**
+     * Copie pentru descărcare, fără APP_KEY în manifest: o arhivă descărcată și pierdută nu dă acces la secretele
+     * criptate. Pentru mutarea pe alt server se copiază și APP_KEY din .env-ul vechi (vezi docs/SECURITATE.md).
+     */
+    public function downloadCopy(Backup $backup): string
+    {
+        $tmp = storage_path('app/private/tmp');
+        if (! is_dir($tmp)) {
+            mkdir($tmp, 0750, true);
+        }
+        foreach (glob($tmp.'/descarcare-*.zip') ?: [] as $old) {
+            if (filemtime($old) < time() - 3600) {
+                @unlink($old);
+            }
+        }
+        $copy = $tmp.'/descarcare-'.bin2hex(random_bytes(6)).'.zip';
+        copy($backup->absolutePath(), $copy);
+        $zip = new ZipArchive;
+        if ($zip->open($copy) === true) {
+            $manifest = json_decode((string) $zip->getFromName('manifest.json'), true);
+            if (is_array($manifest) && array_key_exists('app_key', $manifest)) {
+                unset($manifest['app_key']);
+                $zip->addFromString('manifest.json', json_encode($manifest, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE));
+            }
+            $zip->close();
+        }
+
+        return $copy;
     }
 }

@@ -16,7 +16,7 @@
 return [
     'ro' => [
         'privacy' => <<<'MD'
-Ultima actualizare: 8 decembrie 2026.
+Ultima actualizare: 28 decembrie 2026.
 
 Această politică explică ce date cu caracter personal prelucrăm când folosiți site-ul ARGENTO GROUP, de ce le prelucrăm, cât timp le păstrăm și ce drepturi aveți conform Regulamentului (UE) 2016/679 („GDPR”).
 
@@ -31,7 +31,7 @@ Pentru orice întrebare despre datele cu caracter personal, ne puteți scrie la 
 - **Cereri de ofertă și mesaje:** nume, companie, email, telefon, țara de livrare, limba site-ului, descrierea reperului, datele tehnice completate și fișierele încărcate (desene, modele 3D, fotografii).
 - **Corespondența ulterioară:** mesajele schimbate cu inginerii și cu departamentul de vânzări despre cererea dumneavoastră.
 - **Date tehnice:** adresa IP, păstrată doar sub formă pseudonimizată (amprentă criptografică) pentru protecția împotriva abuzurilor, și tipul browserului.
-- **Statistici și marketing:** numai dacă vă exprimați acordul în bannerul privind cookie-urile (vezi Politica de cookies).
+- **Statistici și marketing:** numai dacă vă exprimați acordul în bannerul privind cookie-urile (vezi Politica privind cookie-urile).
 - **Asistentul virtual:** dacă asistentul este afișat pe site și îl folosiți, mesajele scrise acolo.
 
 Nu vă cerem date sensibile. Vă rugăm să nu le includeți în mesaje sau fișiere.
@@ -56,7 +56,7 @@ Desenele, modelele 3D și celelalte fișiere sunt păstrate pe serverul nostru, 
 ## Cui transmitem datele
 
 - **Companiile din grup:** cererea ajunge la compania care execută procesul cerut (GRUP SIMEX SRL, FEPO sau ELGAROM). Dacă reperul necesită mai multe procese, de exemplu ștanțare și zincare, cererea este accesibilă și celorlalte companii implicate, numai pentru partea care le revine.
-- **Furnizorii noștri:** furnizorul de găzduire a site-ului și a bazei de date și furnizorul serviciului de email. Aceștia acționează ca persoane împuternicite: prelucrează datele numai conform instrucțiunilor noastre, pe bază de contract.
+- **Furnizorii noștri:** furnizorul de găzduire a site-ului și a bazei de date și furnizorul serviciului de email. Aceștia acționează ca persoane împuternicite: prelucrează datele numai conform instrucțiunilor noastre, pe bază de contract. Cererile de ofertă și mesajele din formulare sunt înregistrate și în platforma de gestionare a clienților furnizată de VITIM (ai.vitim.ro), care acționează tot ca persoană împuternicită; fișierele tehnice nu se transmit acolo.
 - **Google** (Google Ireland Limited), numai dacă acceptați cookie-urile de statistică sau de marketing.
 - **Anthropic** (furnizorul modelului de limbaj), numai dacă asistentul virtual este activ și îl folosiți.
 - **Autoritățile publice**, numai când legea ne obligă.
@@ -79,11 +79,11 @@ Google și Anthropic pot prelucra date în Statele Unite ale Americii. Transferu
 
 ## Drepturile dumneavoastră
 
-Aveți dreptul de acces, dreptul la rectificare, la ștergerea datelor, la restricționarea prelucrării și la portabilitatea datelor, precum și dreptul de a vă opune prelucrării bazate pe interes legitim. Vă puteți retrage oricând consimțământul, fără a afecta legalitatea prelucrării efectuate înainte de retragere.
+Aveți dreptul de acces, dreptul la rectificare, la ștergerea datelor, la restricționarea prelucrării și la portabilitatea datelor, precum și dreptul de a vă opune prelucrării bazate pe interes legitim. Vă puteți retrage oricând consimțământul, fără a afecta legalitatea prelucrării efectuate înainte de retragere. Vă puteți opune oricând prelucrării datelor în scopuri de marketing direct; după opoziție, nu le mai prelucrăm în acest scop.
 
-Scrieți-ne la {{dpo}}. Răspundem în cel mult o lună. Pentru a vă proteja datele, este posibil să vă cerem să confirmați că cererea vine de la dumneavoastră.
+Scrieți-ne la {{dpo}}. Răspundem în cel mult o lună. Pentru a vă proteja datele, este posibil să vă cerem să confirmați că cererea vine de la dumneavoastră. Dacă cererea este complexă sau primim multe cereri, termenul se poate prelungi cu încă două luni; în acest caz, vă anunțăm în prima lună și vă explicăm motivul.
 
-Puteți depune plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, sau la autoritatea de supraveghere din statul membru în care locuiți ori lucrați.
+Puteți depune plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, sau la autoritatea de supraveghere din statul membru în care locuiți ori lucrați sau în care a avut loc presupusa încălcare.
 
 ## Securitate
 
@@ -128,14 +128,14 @@ Dacă le acceptați, Google Ads măsoară dacă o campanie a generat o cerere.
 
 ## Cum vă schimbați alegerea
 
-Folosiți linkul „Preferințe cookies” din subsolul fiecărei pagini. Dacă retrageți acordul, ștergem cookie-urile Google de pe acest domeniu. Le puteți șterge oricând și din setările browserului.
+Folosiți linkul „Preferințe cookie-uri” din subsolul fiecărei pagini. Dacă retrageți acordul, ștergem cookie-urile Google de pe acest domeniu. Le puteți șterge oricând și din setările browserului.
 
 Pentru informații generale despre prelucrarea datelor, consultați Politica de confidențialitate sau scrieți-ne la {{dpo}}.
 MD,
     ],
     'en' => [
         'privacy' => <<<'MD'
-Last updated: 8 December 2026.
+Last updated: 28 December 2026.
 
 This policy explains what personal data we process when you use the ARGENTO GROUP website, why we process it, how long we keep it and what rights you have.
 
@@ -175,7 +175,7 @@ Drawings, 3D models and other files are stored on our server, outside the public
 ## Who we share data with
 
 - **Group companies:** the request goes to the company that performs the requested process (GRUP SIMEX SRL, FEPO or ELGAROM). If the part requires several processes, for example stamping and zinc plating, the request is also seen by the other companies involved, only for their part.
-- **Our service providers:** hosting of the website and database, and the email service. They process the data only on our instructions, under a contract.
+- **Our service providers:** hosting of the website and database, and the email service. They process the data only on our instructions, under a contract. Quote requests and form messages are also recorded in the customer management platform provided by VITIM (ai.vitim.ro), which likewise acts as a processor; technical files are not sent there.
 - **Google** (Google Ireland Limited), only if you accept statistics or marketing cookies.
 - **Anthropic** (the provider of the language model), only if the virtual assistant is active and you use it.
 - **Authorities**, only when the law requires us to.
@@ -198,11 +198,11 @@ Google and Anthropic may process data in the United States. Transfers are based 
 
 ## Your rights
 
-You have the right of access, rectification, erasure, restriction of processing and data portability, and the right to object to processing based on legitimate interests. You can withdraw your consent at any time, without affecting the processing carried out before the withdrawal.
+You have the right of access, rectification, erasure, restriction of processing and data portability, and the right to object to processing based on legitimate interests. You can withdraw your consent at any time, without affecting the processing carried out before the withdrawal. You can object at any time to the processing of your data for direct marketing; once you object, we no longer process it for that purpose.
 
-Write to us at {{dpo}}. We reply within one month at the latest. To protect your data, we may ask you to confirm that the request comes from you.
+Write to us at {{dpo}}. We reply within one month at the latest. To protect your data, we may ask you to confirm that the request comes from you. If the request is complex or we receive many requests, this period may be extended by two further months; in that case we will inform you within the first month and explain why.
 
-You can lodge a complaint with the Romanian data protection authority (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, or with the supervisory authority in the state where you live or work.
+You can lodge a complaint with the Romanian data protection authority (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, or with the supervisory authority in the state where you live or work or where the alleged infringement took place.
 
 ## Security
 
@@ -254,7 +254,7 @@ MD,
     ],
     'de' => [
         'privacy' => <<<'MD'
-Stand: 8. Dezember 2026.
+Stand: 28. Dezember 2026.
 
 Diese Datenschutzerklärung erläutert, welche personenbezogenen Daten wir verarbeiten, wenn Sie die Website von ARGENTO GROUP nutzen, warum wir sie verarbeiten, wie lange wir sie speichern und welche Rechte Sie haben.
 
@@ -294,7 +294,7 @@ Zeichnungen, 3D-Modelle und sonstige Dateien werden auf unserem Server außerhal
 ## An wen wir Daten weitergeben
 
 - **Unternehmen der Gruppe:** Die Anfrage geht an das Unternehmen, das das angefragte Verfahren ausführt (GRUP SIMEX SRL, FEPO oder ELGAROM). Erfordert das Teil mehrere Verfahren, zum Beispiel Stanzen und Verzinken, sehen auch die anderen beteiligten Unternehmen die Anfrage, jedoch nur für ihren Teil.
-- **Unsere Dienstleister:** Hosting der Website und der Datenbank, E-Mail-Dienst. Sie verarbeiten die Daten ausschließlich nach unseren Weisungen auf vertraglicher Grundlage.
+- **Unsere Dienstleister:** Hosting der Website und der Datenbank, E-Mail-Dienst. Sie verarbeiten die Daten ausschließlich nach unseren Weisungen auf vertraglicher Grundlage. Angebotsanfragen und Formularnachrichten werden außerdem in der Kundenverwaltungsplattform von VITIM (ai.vitim.ro) erfasst, die ebenfalls als Auftragsverarbeiter tätig ist; technische Dateien werden dorthin nicht übermittelt.
 - **Google** (Google Ireland Limited), nur wenn Sie Statistik- oder Marketing-Cookies akzeptieren.
 - **Anthropic** (Anbieter des Sprachmodells), nur wenn der virtuelle Assistent aktiv ist und Sie ihn nutzen.
 - **Behörden**, nur wenn wir gesetzlich dazu verpflichtet sind.
@@ -317,11 +317,11 @@ Google und Anthropic können Daten in den Vereinigten Staaten verarbeiten. Die �
 
 ## Ihre Rechte
 
-Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit sowie das Recht auf Widerspruch gegen eine auf berechtigtem Interesse beruhende Verarbeitung. Sie können Ihre Einwilligung jederzeit widerrufen, ohne dass die vor dem Widerruf erfolgte Verarbeitung davon berührt wird.
+Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit sowie das Recht auf Widerspruch gegen eine auf berechtigtem Interesse beruhende Verarbeitung. Sie können Ihre Einwilligung jederzeit widerrufen, ohne dass die vor dem Widerruf erfolgte Verarbeitung davon berührt wird. Sie können der Verarbeitung Ihrer Daten zum Zweck der Direktwerbung jederzeit widersprechen; nach Ihrem Widerspruch verarbeiten wir sie nicht mehr zu diesem Zweck.
 
-Schreiben Sie uns an {{dpo}}. Wir antworten innerhalb von höchstens einem Monat. Zum Schutz Ihrer Daten bitten wir Sie gegebenenfalls zu bestätigen, dass die Anfrage von Ihnen stammt.
+Schreiben Sie uns an {{dpo}}. Wir antworten innerhalb von höchstens einem Monat. Zum Schutz Ihrer Daten bitten wir Sie gegebenenfalls zu bestätigen, dass die Anfrage von Ihnen stammt. Ist die Anfrage komplex oder erhalten wir viele Anfragen, kann sich diese Frist um weitere zwei Monate verlängern; in diesem Fall informieren wir Sie innerhalb des ersten Monats und nennen die Gründe.
 
-Sie können Beschwerde bei der rumänischen Datenschutzaufsichtsbehörde (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, oder bei der Aufsichtsbehörde des Staates einlegen, in dem Sie wohnen oder arbeiten.
+Sie können Beschwerde bei der rumänischen Datenschutzaufsichtsbehörde (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, oder bei der Aufsichtsbehörde des Staates einlegen, in dem Sie wohnen oder arbeiten oder in dem der mutmaßliche Verstoß stattgefunden hat.
 
 ## Sicherheit
 
@@ -373,7 +373,7 @@ MD,
     ],
     'hu' => [
         'privacy' => <<<'MD'
-Utolsó frissítés: 2026. december 8.
+Utolsó frissítés: 2026. december 28.
 
 Ez a tájékoztató elmagyarázza, milyen személyes adatokat kezelünk, amikor Ön az ARGENTO GROUP weboldalát használja, miért kezeljük ezeket, mennyi ideig őrizzük meg őket, és milyen jogok illetik meg Önt.
 
@@ -413,7 +413,7 @@ A rajzokat, a 3D-modelleket és az egyéb fájlokat a szerverünkön, a nyilván
 ## Kinek továbbítjuk az adatokat
 
 - **A csoport vállalatai:** az ajánlatkérés ahhoz a vállalathoz kerül, amely a kívánt eljárást végzi (GRUP SIMEX SRL, FEPO vagy ELGAROM). Ha az alkatrészhez több eljárás szükséges, például sajtolás és horganyzás, az ajánlatkérést a többi érintett vállalat is látja, de csak a saját részére vonatkozóan.
-- **Szolgáltatóink:** a weboldal és az adatbázis tárhelyszolgáltatása, valamint az e-mail-szolgáltatás. Ők az adatokat kizárólag a mi utasításaink szerint, szerződés alapján kezelik.
+- **Szolgáltatóink:** a weboldal és az adatbázis tárhelyszolgáltatása, valamint az e-mail-szolgáltatás. Ők az adatokat kizárólag a mi utasításaink szerint, szerződés alapján kezelik. Az ajánlatkéréseket és az űrlapokon küldött üzeneteket a VITIM (ai.vitim.ro) által biztosított ügyfélkezelő platformon is rögzítjük, amely szintén adatfeldolgozóként jár el; a műszaki fájlokat nem továbbítjuk oda.
 - **Google** (Google Ireland Limited), csak ha Ön elfogadja a statisztikai vagy marketingcélú cookie-kat.
 - **Anthropic** (a nyelvi modell szolgáltatója), csak ha a virtuális asszisztens aktív, és Ön használja.
 - **Hatóságok**, csak ha jogszabály kötelez minket erre.
@@ -436,11 +436,11 @@ A Google és az Anthropic az Egyesült Államokban is kezelhet adatokat. Az adat
 
 ## Az Ön jogai
 
-Önt megilleti a hozzáférés, a helyesbítés, a törlés, az adatkezelés korlátozása és az adathordozhatóság joga, valamint a jogos érdeken alapuló adatkezeléssel szembeni tiltakozás joga. Hozzájárulását bármikor visszavonhatja; ez nem érinti a visszavonás előtt végzett adatkezelést.
+Önt megilleti a hozzáférés, a helyesbítés, a törlés, az adatkezelés korlátozása és az adathordozhatóság joga, valamint a jogos érdeken alapuló adatkezeléssel szembeni tiltakozás joga. Hozzájárulását bármikor visszavonhatja; ez nem érinti a visszavonás előtt végzett adatkezelést. A közvetlen üzletszerzés céljából végzett adatkezelés ellen bármikor tiltakozhat; tiltakozása után adatait erre a célra már nem kezeljük.
 
-Írjon nekünk ide: {{dpo}}. Legkésőbb egy hónapon belül válaszolunk. Adatai védelme érdekében előfordulhat, hogy megkérjük, erősítse meg, hogy a kérelem Öntől származik.
+Írjon nekünk ide: {{dpo}}. Legkésőbb egy hónapon belül válaszolunk. Adatai védelme érdekében előfordulhat, hogy megkérjük, erősítse meg, hogy a kérelem Öntől származik. Ha a kérelem összetett, vagy sok kérelmet kapunk, ez a határidő további két hónappal meghosszabbodhat; erről az első hónapon belül, az ok megjelölésével tájékoztatjuk.
 
-Panaszt nyújthat be a román adatvédelmi hatóságnál (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, vagy annak az államnak a felügyeleti hatóságánál, ahol Ön lakik vagy dolgozik.
+Panaszt nyújthat be a román adatvédelmi hatóságnál (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, vagy annak az államnak a felügyeleti hatóságánál, ahol Ön lakik vagy dolgozik, illetve ahol az állítólagos jogsértés történt.
 
 ## Biztonság
 
@@ -492,7 +492,7 @@ MD,
     ],
     'bg' => [
         'privacy' => <<<'MD'
-Последна актуализация: 8 декември 2026 г.
+Последна актуализация: 28 декември 2026 г.
 
 Тази политика обяснява какви лични данни обработваме, когато използвате уебсайта на ARGENTO GROUP, защо ги обработваме, колко време ги съхраняваме и какви права имате.
 
@@ -532,7 +532,7 @@ MD,
 ## На кого предоставяме данните
 
 - **Дружествата от групата:** запитването се изпраща до дружеството, което изпълнява заявения процес (GRUP SIMEX SRL, FEPO или ELGAROM). Ако детайлът изисква няколко процеса, например щанцоване и поцинковане, запитването се вижда и от другите участващи дружества, само за тяхната част.
-- **Нашите доставчици:** хостинг на сайта и на базата данни, имейл услуга. Те обработват данните само по наши указания, въз основа на договор.
+- **Нашите доставчици:** хостинг на сайта и на базата данни, имейл услуга. Те обработват данните само по наши указания, въз основа на договор. Запитванията за оферта и съобщенията от формулярите се записват и в платформата за управление на клиенти, предоставяна от VITIM (ai.vitim.ro), която също действа като обработващ лични данни; техническите файлове не се изпращат там.
 - **Google** (Google Ireland Limited), само ако приемете бисквитките за статистика или маркетинг.
 - **Anthropic** (доставчикът на езиковия модел), само ако виртуалният асистент е активен и го използвате.
 - **Държавни органи**, само когато законът ни задължава.
@@ -555,11 +555,11 @@ Google и Anthropic могат да обработват данни в Съед�
 
 ## Вашите права
 
-Имате право на достъп, на коригиране, на изтриване, на ограничаване на обработването, на преносимост на данните и право на възражение срещу обработване, основано на легитимен интерес. Можете по всяко време да оттеглите съгласието си, без това да засяга обработването, извършено преди оттеглянето.
+Имате право на достъп, на коригиране, на изтриване, на ограничаване на обработването, на преносимост на данните и право на възражение срещу обработване, основано на легитимен интерес. Можете по всяко време да оттеглите съгласието си, без това да засяга обработването, извършено преди оттеглянето. Можете по всяко време да възразите срещу обработването на данните Ви за целите на директния маркетинг; след възражението вече не ги обработваме за тази цел.
 
-Пишете ни на {{dpo}}. Отговаряме в срок до един месец. За да защитим данните Ви, може да Ви помолим да потвърдите, че искането е от Вас.
+Пишете ни на {{dpo}}. Отговаряме в срок до един месец. За да защитим данните Ви, може да Ви помолим да потвърдите, че искането е от Вас. Ако искането е сложно или получаваме много искания, срокът може да бъде удължен с още два месеца; в такъв случай ще Ви уведомим в рамките на първия месец и ще посочим причината.
 
-Можете да подадете жалба до румънския орган за защита на данните (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, или до надзорния орган в държавата, в която живеете или работите.
+Можете да подадете жалба до румънския орган за защита на данните (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, или до надзорния орган в държавата, в която живеете или работите или в която е извършено предполагаемото нарушение.
 
 ## Сигурност
 
@@ -611,7 +611,7 @@ MD,
     ],
     'it' => [
         'privacy' => <<<'MD'
-Ultimo aggiornamento: 8 dicembre 2026.
+Ultimo aggiornamento: 28 dicembre 2026.
 
 La presente informativa spiega quali dati personali trattiamo quando utilizza il sito ARGENTO GROUP, perché li trattiamo, per quanto tempo li conserviamo e quali diritti Le spettano.
 
@@ -651,7 +651,7 @@ I disegni, i modelli 3D e gli altri file sono conservati sul nostro server, al d
 ## A chi comunichiamo i dati
 
 - **Società del gruppo:** la richiesta arriva alla società che esegue la lavorazione richiesta (GRUP SIMEX SRL, FEPO o ELGAROM). Se il pezzo richiede più lavorazioni, ad esempio tranciatura e zincatura, la richiesta è visibile anche alle altre società coinvolte, solo per la parte di loro competenza.
-- **I nostri fornitori:** hosting del sito e del database, servizio email. Trattano i dati solo secondo le nostre istruzioni, sulla base di un contratto.
+- **I nostri fornitori:** hosting del sito e del database, servizio email. Trattano i dati solo secondo le nostre istruzioni, sulla base di un contratto. Le richieste di offerta e i messaggi dei moduli sono registrati anche nella piattaforma di gestione dei clienti fornita da VITIM (ai.vitim.ro), che agisce anch'essa come responsabile del trattamento; i file tecnici non vi sono trasmessi.
 - **Google** (Google Ireland Limited), solo se accetta i cookie statistici o di marketing.
 - **Anthropic** (fornitore del modello linguistico), solo se l'assistente virtuale è attivo e Lei lo utilizza.
 - **Autorità**, solo quando la legge ce lo impone.
@@ -674,11 +674,11 @@ Google e Anthropic possono trattare dati negli Stati Uniti. I trasferimenti avve
 
 ## I Suoi diritti
 
-Ha il diritto di accesso, di rettifica, di cancellazione, di limitazione del trattamento, alla portabilità dei dati e di opposizione al trattamento basato sul legittimo interesse. Può revocare il consenso in qualsiasi momento, senza pregiudicare il trattamento effettuato prima della revoca.
+Ha il diritto di accesso, di rettifica, di cancellazione, di limitazione del trattamento, alla portabilità dei dati e di opposizione al trattamento basato sul legittimo interesse. Può revocare il consenso in qualsiasi momento, senza pregiudicare il trattamento effettuato prima della revoca. Può opporsi in qualsiasi momento al trattamento dei Suoi dati per finalità di marketing diretto; dopo l'opposizione non li trattiamo più per tale finalità.
 
-Ci scriva all'indirizzo {{dpo}}. Rispondiamo entro un mese al massimo. Per proteggere i Suoi dati, potremmo chiederLe di confermare che la richiesta proviene da Lei.
+Ci scriva all'indirizzo {{dpo}}. Rispondiamo entro un mese al massimo. Per proteggere i Suoi dati, potremmo chiederLe di confermare che la richiesta proviene da Lei. Se la richiesta è complessa o riceviamo molte richieste, il termine può essere prorogato di altri due mesi; in tal caso La informiamo entro il primo mese indicandone il motivo.
 
-Può proporre reclamo all'autorità rumena per la protezione dei dati (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, oppure all'autorità di controllo dello Stato in cui vive o lavora.
+Può proporre reclamo all'autorità rumena per la protezione dei dati (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, oppure all'autorità di controllo dello Stato in cui vive o lavora oppure in cui si è verificata la presunta violazione.
 
 ## Sicurezza
 
@@ -730,7 +730,7 @@ MD,
     ],
     'fr' => [
         'privacy' => <<<'MD'
-Dernière mise à jour : 8 décembre 2026.
+Dernière mise à jour : 28 décembre 2026.
 
 La présente politique explique quelles données personnelles nous traitons lorsque vous utilisez le site ARGENTO GROUP, pourquoi nous les traitons, combien de temps nous les conservons et quels sont vos droits.
 
@@ -770,7 +770,7 @@ Les plans, modèles 3D et autres fichiers sont conservés sur notre serveur, en 
 ## À qui nous transmettons les données
 
 - **Sociétés du groupe :** la demande est transmise à la société qui réalise le procédé demandé (GRUP SIMEX SRL, FEPO ou ELGAROM). Si la pièce nécessite plusieurs procédés, par exemple le découpage et le zingage, la demande est également visible par les autres sociétés concernées, uniquement pour leur partie.
-- **Nos prestataires :** hébergement du site et de la base de données, service de messagerie. Ils traitent les données uniquement sur nos instructions, sur la base d'un contrat.
+- **Nos prestataires :** hébergement du site et de la base de données, service de messagerie. Ils traitent les données uniquement sur nos instructions, sur la base d'un contrat. Les demandes de devis et les messages des formulaires sont également enregistrés dans la plateforme de gestion des clients fournie par VITIM (ai.vitim.ro), qui agit elle aussi en tant que sous-traitant ; les fichiers techniques n'y sont pas transmis.
 - **Google** (Google Ireland Limited), uniquement si vous acceptez les cookies de statistiques ou de marketing.
 - **Anthropic** (fournisseur du modèle de langage), uniquement si l'assistant virtuel est actif et que vous l'utilisez.
 - **Autorités**, uniquement lorsque la loi nous y oblige.
@@ -793,11 +793,11 @@ Google et Anthropic peuvent traiter des données aux États-Unis. Les transferts
 
 ## Vos droits
 
-Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation du traitement et de portabilité des données, ainsi que d'un droit d'opposition au traitement fondé sur l'intérêt légitime. Vous pouvez retirer votre consentement à tout moment, sans que cela affecte le traitement effectué avant le retrait.
+Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation du traitement et de portabilité des données, ainsi que d'un droit d'opposition au traitement fondé sur l'intérêt légitime. Vous pouvez retirer votre consentement à tout moment, sans que cela affecte le traitement effectué avant le retrait. Vous pouvez vous opposer à tout moment au traitement de vos données à des fins de prospection commerciale ; après votre opposition, nous ne les traitons plus à cette fin.
 
-Écrivez-nous à {{dpo}}. Nous répondons dans un délai maximal d'un mois. Afin de protéger vos données, nous pourrons vous demander de confirmer que la demande émane bien de vous.
+Écrivez-nous à {{dpo}}. Nous répondons dans un délai maximal d'un mois. Afin de protéger vos données, nous pourrons vous demander de confirmer que la demande émane bien de vous. Si la demande est complexe ou si nous recevons de nombreuses demandes, ce délai peut être prolongé de deux mois ; dans ce cas, nous vous en informons au cours du premier mois en indiquant le motif.
 
-Vous pouvez introduire une réclamation auprès de l'autorité roumaine de protection des données (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, ou auprès de l'autorité de contrôle de l'État dans lequel vous résidez ou travaillez.
+Vous pouvez introduire une réclamation auprès de l'autorité roumaine de protection des données (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal – ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, ou auprès de l'autorité de contrôle de l'État dans lequel vous résidez ou travaillez, ou dans lequel la violation alléguée a eu lieu.
 
 ## Sécurité
 

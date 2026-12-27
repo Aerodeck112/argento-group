@@ -8,6 +8,7 @@ use App\Services\Ai\AssistantLimit;
 use App\Services\Ai\AssistantUnavailable;
 use App\Support\FormGuard;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Str;
 
@@ -42,8 +43,8 @@ class AssistantController extends Controller
 
     public function message(Request $request, Assistant $assistant)
     {
-        if (\App\Support\Locales::isEnabled((string) $request->input('locale'))) {
-            app()->setLocale((string) $request->input('locale'));
+        if (is_string($loc = $request->input('locale')) && \App\Support\Locales::isEnabled($loc)) {
+            app()->setLocale($loc);
         }
         if (! Assistant::publicStatus()['enabled']) {
             return $this->fallback('Asistentul AI nu este disponibil acum.');
@@ -55,9 +56,25 @@ class AssistantController extends Controller
         if (RateLimiter::tooManyAttempts($key, (int) setting('ai.max_requests_per_ip_hour', 30))) {
             return $this->fallback('Ați trimis multe mesaje într-un timp scurt. Încercați din nou mai târziu.', 429);
         }
+        // Plafon global pe minut (indiferent de adresă) și cel mult câteva răspunsuri în lucru simultan: cererile trimise
+        // în paralel nu pot depăși bugetul zilnic și nu pot ocupa toate procesele PHP ale găzduirii.
+        if (RateLimiter::tooManyAttempts('ai:global', (int) setting('ai.max_requests_per_minute', 20))) {
+            return $this->fallback('Asistentul primește acum multe întrebări. Încercați din nou peste un minut.', 429);
+        }
+        $slot = null;
+        foreach (range(1, (int) config('argento.ai.max_concurrent', 3)) as $i) {
+            if (($lock = Cache::lock('ai:slot:'.$i, (int) config('argento.ai.timeout', 25) + 10))->get()) {
+                $slot = $lock;
+                break;
+            }
+        }
+        if (! $slot) {
+            return $this->fallback('Asistentul primește acum multe întrebări. Încercați din nou peste un minut.', 429);
+        }
         RateLimiter::hit($key, 3600);
-        $conv = $this->conversation($request, true);
+        RateLimiter::hit('ai:global', 60);
         try {
+            $conv = $this->conversation($request, true);
             $r = $assistant->reply($conv, trim($data['message']));
         } catch (AssistantLimit $e) {
             return $this->fallback($e->getMessage(), 429);
@@ -65,6 +82,8 @@ class AssistantController extends Controller
             logger()->warning('Asistent AI indisponibil', ['motiv' => $e->getMessage(), 'cauza' => $e->getPrevious()?->getMessage()]);
 
             return $this->fallback('Asistentul AI nu poate răspunde acum.');
+        } finally {
+            $slot->release();
         }
 
         return response()->json($r);

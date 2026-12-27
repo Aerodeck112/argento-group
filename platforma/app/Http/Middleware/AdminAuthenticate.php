@@ -31,8 +31,21 @@ class AdminAuthenticate
         if (! $user->hasTwoFactor()) {
             return redirect()->route('admin.2fa.setup');
         }
-        if (! $request->session()->get('admin.2fa_passed')) {
+        if ($request->session()->get('admin.2fa_passed') !== $user->id) {
             return redirect()->route('admin.2fa.challenge');
+        }
+        // Durată maximă a unei sesiuni, oricât de activă: după 12 ore se cere din nou parola și codul 2FA.
+        $loginAt = (int) $request->session()->get('admin.login_at', time());
+        if (time() - $loginAt > 12 * 3600) {
+            Auth::logout();
+            $request->session()->invalidate();
+            $request->session()->regenerateToken();
+
+            return redirect()->route('admin.login')->withErrors(['email' => 'Sesiunea a depășit 12 ore. Autentificați-vă din nou.']);
+        }
+        // Parola temporară primită de la administrator se schimbă la prima autentificare.
+        if ($user->password_changed_at === null && ! $request->routeIs('admin.account', 'admin.account.password', 'admin.2fa.codes', 'admin.logout')) {
+            return redirect()->route('admin.account')->with('warning', 'Schimbați parola temporară înainte de a continua.');
         }
         // Idle timeout for the admin area.
         $last = (int) $request->session()->get('admin.last_seen', time());

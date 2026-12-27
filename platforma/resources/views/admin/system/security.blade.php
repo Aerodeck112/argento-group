@@ -16,7 +16,7 @@
 <div class="table-wrap"><table class="t"><thead><tr><th>Utilizator</th><th>Ultima activitate</th><th>IP</th><th>Browser</th><th></th></tr></thead><tbody>
 @foreach ($sessions as $s)
 <tr><td>{{ $users[$s->user_id]->name ?? '#'.$s->user_id }}</td><td class="small">{{ \Carbon\Carbon::createFromTimestamp($s->last_activity)->diffForHumans() }}</td><td class="small">{{ $s->ip_address }}</td><td class="small">{{ \Illuminate\Support\Str::limit($s->user_agent, 70) }}</td>
-<td>@if ($s->id !== session()->getId())<form method="post" action="{{ route('admin.security.revoke', $s->id) }}">@csrf<button class="link-btn link-btn--danger small" type="submit">Închide</button></form>@else<span class="tag tag--info">curentă</span>@endif</td></tr>
+<td>@if ($s->id !== session()->getId())<form method="post" action="{{ route('admin.security.revoke', hash_hmac('sha256', $s->id, config('app.key'))) }}">@csrf<button class="link-btn link-btn--danger small" type="submit">Închide</button></form>@else<span class="tag tag--info">curentă</span>@endif</td></tr>
 @endforeach
 </tbody></table></div></div>
 <div class="panel"><h2>Încercări eșuate recente</h2>

@@ -106,7 +106,7 @@ class SettingGroups
                 ['name' => 'seo.default_description', 'i18n' => true, 'label' => 'Descriere implicită', 'type' => 'textarea', 'max' => 170],
                 ['name' => 'seo.default_og_image_id', 'label' => 'Imagine implicită pentru distribuire', 'type' => 'media'],
             ]],
-            'cookies' => ['label' => 'Cookies și consimțământ', 'perm' => 'google', 'fields' => [
+            'cookies' => ['label' => 'Cookie-uri și consimțământ', 'perm' => 'google', 'fields' => [
                 ['name' => 'cookies.consent_mode', 'label' => 'Mod de consimțământ', 'type' => 'select', 'options' => [
                     'basic' => 'De bază – nicio etichetă Google înainte de acord (recomandat)',
                     'advanced' => 'Avansat – etichetele se încarcă cu Consent Mode „denied” (pinguri fără cookie-uri)',

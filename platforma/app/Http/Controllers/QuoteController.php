@@ -8,6 +8,8 @@ use App\Services\QuoteService;
 use App\Services\UploadInspector;
 use App\Support\FormGuard;
 use Illuminate\Http\Request;
+use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Facades\Validator;
 
@@ -19,7 +21,7 @@ class QuoteController extends Controller
 
     private function useLocale(Request $request): void
     {
-        $loc = (string) $request->input('_locale');
+        $loc = is_string($l = $request->input('_locale')) ? $l : '';
         if (\App\Support\Locales::isEnabled($loc)) {
             app()->setLocale($loc);
         }
@@ -34,7 +36,7 @@ class QuoteController extends Controller
 
         // Idempotență: același formular trimis de două ori (dublu clic, reîncărcare, „înapoi” și retrimitere)
         // nu creează o a doua cerere, ci duce la confirmarea celei existente.
-        $idem = (string) $request->input('_idem');
+        $idem = is_string($i = $request->input('_idem')) ? $i : '';
         $idem = preg_match('/^[A-Za-z0-9\-]{20,64}$/', $idem) ? $idem : null;
         if ($idem && ($existing = QuoteRequest::where('idempotency_key', $idem)->first())) {
             return $this->confirmed($request, $existing);
@@ -98,7 +100,8 @@ class QuoteController extends Controller
             'privacy.accepted' => __('Pentru a trimite cererea, confirmați că ați citit Politica de confidențialitate.'),
         ]);
 
-        $files = array_values(array_filter((array) $request->file('files', [])));
+        // Doar fișiere încărcate reale; un singur fișier trimis fără [] sau un câmp text cu același nume se ignoră.
+        $files = array_values(array_filter(Arr::wrap($request->file('files', [])), fn ($f) => $f instanceof UploadedFile));
         $v->after(function ($validator) use ($files, $exts) {
             foreach ($files as $i => $f) {
                 if ($p = $this->inspector->problem($f, $exts)) {
@@ -108,7 +111,15 @@ class QuoteController extends Controller
         });
 
         if ($v->fails()) {
-            $stash = array_merge($stash, $this->quotes->stash($sid, array_filter($files, fn ($f) => ! $this->inspector->problem($f, $exts) && $f->getSize() <= $maxKb * 1024)));
+            // Fișierele bune se păstrează pentru retrimitere, dar cu plafon: cel mult câte locuri mai sunt în cerere și
+            // cel mult 12 păstrări pe oră de la aceeași adresă. Altfel, formularul invalid ar putea umple discul.
+            $room = max(0, config('argento.uploads.quote_max_files') - count($stash));
+            $stashKey = 'quote-stash:'.FormGuard::ipHash($request);
+            $keep = array_slice(array_filter($files, fn ($f) => ! $this->inspector->problem($f, $exts) && $f->getSize() <= $maxKb * 1024), 0, $room);
+            if ($keep && ! RateLimiter::tooManyAttempts($stashKey, 12)) {
+                RateLimiter::hit($stashKey, 3600);
+                $stash = array_merge($stash, $this->quotes->stash($sid, $keep));
+            }
             $request->session()->put('quote_stash', array_slice($stash, 0, config('argento.uploads.quote_max_files')));
 
             return $back()->withErrors($v, 'oferta');
@@ -162,8 +173,37 @@ class QuoteController extends Controller
         }
         $this->quotes->clearStash($sid);
         defer(fn () => app(Outbox::class)->sendFor('quote', $quote->id));
+        defer(fn () => self::toVitim($quote));
 
         return $this->confirmed($request, $quote);
+    }
+
+    /**
+     * Cererea ajunge și în panoul VITIM AI (persoană împuternicită, menționată în politica de confidențialitate).
+     * Se trimit doar datele de contact și un rezumat; fișierele tehnice nu pleacă din site. Fără codul de conectare
+     * pe server sau cu VITIM_LEADS=false nu se trimite nimic; o eroare nu afectează cererea, deja salvată.
+     */
+    public static function toVitim(QuoteRequest $quote): void
+    {
+        if (! config('services.vitim.leads', true) || ! \App\Support\Vitim::connected()) {
+            return;
+        }
+        try {
+            $process = QuoteRequest::PROCESSES[$quote->process] ?? null;
+            $summary = trim(implode("\n", array_filter([
+                $quote->company ? 'Companie: '.$quote->company : null,
+                $process ? 'Proces: '.$process : null,
+                $quote->annual_volume ? 'Volum anual: '.$quote->annual_volume : null,
+                \Illuminate\Support\Str::limit((string) $quote->description, 1500),
+            ])));
+            \App\Support\Vitim::lead([
+                'name' => $quote->name, 'email' => $quote->email, 'phone' => $quote->phone,
+                'message' => $summary, 'intent' => $quote->kind === 'oferta' ? 'quote_request' : 'other',
+                'marketing_consent' => (bool) $quote->marketing_consent, 'ref' => $quote->reference,
+            ]);
+        } catch (\Throwable $e) {
+            report($e);
+        }
     }
 
     private function confirmed(Request $request, QuoteRequest $quote)
@@ -213,6 +253,7 @@ class QuoteController extends Controller
             return $back()->withErrors(['message' => __('Mesajul nu a putut fi salvat și NU a fost trimis. Încercați din nou sau sunați-ne.')], 'mesaj');
         }
         defer(fn () => app(Outbox::class)->sendFor('quote', $quote->id));
+        defer(fn () => self::toVitim($quote));
 
         return redirect()->to(lroute('quote.sent'))->with('quote_ref', $quote->reference)->with('quote_kind', 'contact');
     }

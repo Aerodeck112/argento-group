@@ -22,11 +22,12 @@ class FormGuard
     /** Returns null when the request looks human, or a user-facing reason otherwise. */
     public static function check(Request $request, string ...$textFields): ?string
     {
-        if (trim((string) $request->input('website')) !== '') {
+        $str = fn (string $k) => is_string($v = $request->input($k)) ? $v : (is_null($v) ? '' : "\0"); // o listă în loc de text nu e un om
+        if (trim($str('website')) !== '') {
             return __('Trimiterea a fost blocată de filtrul anti-spam. Dacă sunteți o persoană, reîncărcați pagina și încercați din nou.');
         }
         try {
-            $t = (int) Crypt::decryptString((string) $request->input('_t'));
+            $t = (int) Crypt::decryptString($str('_t'));
         } catch (\Throwable) {
             return __('Formularul a expirat. Reîncărcați pagina și trimiteți din nou (datele completate au fost păstrate).');
         }
@@ -38,7 +39,7 @@ class FormGuard
             return __('Formularul a expirat. Trimiteți din nou (datele completate au fost păstrate).');
         }
         foreach ($textFields as $f) {
-            $text = (string) $request->input($f);
+            $text = $str($f);
             if (preg_match_all('#https?://#i', $text) > 3 || preg_match('/\[url=|<a\s+href/i', $text)) {
                 return __('Mesajul conține prea multe linkuri. Eliminați linkurile și încercați din nou.');
             }

@@ -1,3 +1,12 @@
+# BEGIN ARGENTO SECURITY (generat la actualizare; nu editați între marcaje)
+# Nimic cu extensie de script, nici „imagine.php.jpg”; fișierele se afișează izolat, fără scripturi
+<FilesMatch "(?i)\.(php\d?|phtml|phar|inc|pl|py|cgi|sh|htaccess|svg|html?)(\.|$)">
+    Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+    Header set Content-Security-Policy "default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; sandbox"
+</IfModule>
+# END ARGENTO SECURITY
 # Fișierele media sunt imagini reencodate; nimic de aici nu se execută.
 Options -Indexes -ExecCGI
 <IfModule mod_php.c>

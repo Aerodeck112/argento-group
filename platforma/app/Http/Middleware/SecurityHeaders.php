@@ -46,12 +46,15 @@ class SecurityHeaders
         $h->set('X-Content-Type-Options', 'nosniff');
         $h->set('X-Frame-Options', 'DENY');
         $h->set('Referrer-Policy', 'strict-origin-when-cross-origin');
-        $h->set('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()');
+        $h->set('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()');
         $h->set('Cross-Origin-Opener-Policy', 'same-origin');
         if ($request->isSecure()) {
             $h->set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
         }
         $h->remove('X-Powered-By');
+        if (! headers_sent()) {
+            header_remove('X-Powered-By'); // antetul e pus de PHP, nu de Symfony
+        }
         if ($request->is('admin', 'admin/*')) {
             $h->set('Cache-Control', 'no-store, private');
             $h->set('X-Robots-Tag', 'noindex, nofollow');

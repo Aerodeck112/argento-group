@@ -19,7 +19,7 @@ class Fetcher
     {
         $cfg = config('argento.prospecting');
         for ($hop = 0; $hop < 4; $hop++) {
-            if (! $this->guard->allows($url)) {
+            if (! ($target = $this->guard->target($url))) {
                 return null;
             }
             if (! $this->robotsAllow($url)) {
@@ -27,7 +27,7 @@ class Fetcher
             }
             $this->throttle($url);
             try {
-                $res = Http::withOptions(['allow_redirects' => false, 'stream' => false])
+                $res = Http::withOptions(HostGuard::pin($target, (int) $cfg['max_page_bytes'] + 65536))
                     ->withHeaders(['User-Agent' => $cfg['user_agent'], 'Accept' => 'text/html,application/xhtml+xml'])
                     ->timeout($cfg['timeout'])->connectTimeout(5)->get($url);
             } catch (\Throwable) {
@@ -87,11 +87,12 @@ class Fetcher
         $p = parse_url($url);
         $origin = $p['scheme'].'://'.$p['host'];
         $rules = Cache::remember('robots:'.$origin, 3600, function () use ($origin) {
-            if (! $this->guard->allows($origin.'/robots.txt')) {
+            if (! ($target = $this->guard->target($origin.'/robots.txt'))) {
                 return [];
             }
             try {
-                $r = Http::withHeaders(['User-Agent' => config('argento.prospecting.user_agent')])->timeout(8)->get($origin.'/robots.txt');
+                // fără redirecționări (ar putea duce spre o adresă internă) și cel mult 512 KB
+                $r = Http::withOptions(HostGuard::pin($target, 524288))->withHeaders(['User-Agent' => config('argento.prospecting.user_agent')])->timeout(8)->connectTimeout(5)->get($origin.'/robots.txt');
             } catch (\Throwable) {
                 return [];
             }

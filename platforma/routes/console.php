@@ -97,6 +97,14 @@ Artisan::command('argento:updates', function (Installer $installer) {
     if ($rec = $installer->runQueued()) {
         $this->info("Actualizarea {$rec->version_from} → {$rec->version_to}: {$rec->status}");
     }
+    // Regulile de securitate din .htaccess (inclusiv HTTPS, după ce APP_URL devine https); scrie doar dacă s-a schimbat ceva.
+    if (app()->isProduction()) {
+        foreach (\App\Support\HtaccessGuard::apply() as $file => $state) {
+            if ($state === 'actualizat') {
+                $this->info('Reguli de securitate actualizate în '.str_replace(base_path().'/', '', $file));
+            }
+        }
+    }
     // după o actualizare finalizată din panou (pagină web), cache-urile se regenerează aici
     if (app()->isProduction() && ! is_file(base_path('bootstrap/cache/config.php'))) {
         $this->call('optimize');

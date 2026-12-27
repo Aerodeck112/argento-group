@@ -55,7 +55,7 @@ class BackupController extends Controller
         abort_unless(is_file($backup->absolutePath()), 404);
         AuditLog::record('backup.descarcat', $backup);
 
-        return response()->download($backup->absolutePath(), $backup->filename, ['Content-Type' => 'application/zip']);
+        return response()->download($this->svc->downloadCopy($backup), $backup->filename, ['Content-Type' => 'application/zip'])->deleteFileAfterSend();
     }
 
     public function upload(Request $request)

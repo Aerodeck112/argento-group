@@ -19,6 +19,13 @@ header('Referrer-Policy: no-referrer');
 header("Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'");
 header('Cache-Control: no-store');
 
+// Un .env cu APP_KEY înseamnă o platformă instalată, chiar dacă install.lock a fost șters din greșeală: instalatorul nu
+// mai pornește (altfel ar putea suprascrie baza de date și contul de administrator).
+if (! is_file($ROOT.'/install.lock') && is_file($ROOT.'/.env') && preg_match('/^APP_KEY=base64:\S+/m', (string) @file_get_contents($ROOT.'/.env'))) {
+    http_response_code(403);
+    page('Instalator blocat', '<p>Fișierul <code>.env</code> conține deja o cheie de aplicație, deci platforma a fost (cel puțin parțial) instalată. Instalatorul nu repornește peste o instalare existentă.</p><p>Dacă o instalare a eșuat și vreți să o reluați de la zero: ștergeți tabelele create (phpMyAdmin) și fișierul <code>.env</code> din cPanel → File Manager, apoi reîncărcați pagina.</p>');
+    exit;
+}
 if (is_file($ROOT.'/install.lock')) {
     http_response_code(403);
     page('Instalarea a fost finalizată', '<p>Platforma este deja instalată. Instalatorul este blocat de fișierul <code>install.lock</code>.</p><p>Din motive de securitate, ștergeți <code>install.php</code> și <code>public/install.php</code> din cPanel → File Manager, dacă mai există.</p><p><a href="/admin">Mergi la administrare</a></p>');
@@ -239,6 +246,11 @@ if ($step === 'install' && ! $errors) {
             file_put_contents($ROOT.'/storage/app/private/health.token', bin2hex(random_bytes(24)));
             App\Models\AuditLog::record('instalare.finalizata', $user, ['versiune' => config('argento.version')], $user->id);
 
+            try {
+                App\Support\HtaccessGuard::apply();
+                $log[] = 'Regulile de securitate din .htaccess au fost aplicate.';
+            } catch (Throwable) {
+            }
             Illuminate\Support\Facades\Artisan::call('optimize');
             $log[] = 'Cache-urile de configurare, rute și vederi au fost generate.';
 

@@ -122,6 +122,20 @@ class Installer
      * lifts a maintenance mode left by an interrupted attempt and records the update in the history.
      * Runs from cron (`argento:updates`) and when an administrator opens the Updates page.
      */
+    /** Regulile de securitate din .htaccess (actualizările nu înlocuiesc aceste fișiere); vezi HtaccessGuard. */
+    private function hardenHtaccess(): void
+    {
+        if (app()->runningUnitTests()) {
+            return;
+        }
+        try {
+            $r = \App\Support\HtaccessGuard::apply();
+            $this->log('Reguli de securitate .htaccess: '.implode(', ', array_map(fn ($f, $s) => str_replace(base_path().'/', '', $f).' '.$s, array_keys($r), $r)).'.');
+        } catch (\Throwable $e) {
+            $this->log('Regulile .htaccess nu au putut fi scrise: '.$e->getMessage());
+        }
+    }
+
     public function finishManualUpdate(): ?SystemUpdate
     {
         $onDisk = preg_match("/'version' => '([^']+)'/", (string) @file_get_contents(config_path('argento.php')), $m) ? $m[1] : null;
@@ -161,6 +175,7 @@ class Installer
             } else {
                 $this->log('Nicio migrație nouă.');
             }
+            $this->hardenHtaccess();
             if (is_file(storage_path('framework/down'))) {
                 Artisan::call('up');
                 $this->log('Modul mentenanță rămas de la o încercare întreruptă a fost oprit.');
@@ -329,6 +344,8 @@ class Installer
             @unlink(base_path('bootstrap/cache/config.php'));
             @unlink(base_path('bootstrap/cache/routes-v7.php'));
             Artisan::call('view:clear');
+
+            $this->hardenHtaccess();
 
             // 6. health
             $this->healthCheck($manifest['version']);

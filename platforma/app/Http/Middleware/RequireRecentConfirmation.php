@@ -12,8 +12,15 @@ use Symfony\Component\HttpFoundation\Response;
  */
 class RequireRecentConfirmation
 {
-    public function handle(Request $request, Closure $next): Response
+    /**
+     * Cu parametri (admin.recent:smtp,prospecting), confirmarea se cere doar când parametrul de rută „key” este
+     * unul dintre ei: de exemplu doar pentru setările SMTP sau pentru rutele de cereri, nu pentru orice conținut.
+     */
+    public function handle(Request $request, Closure $next, string ...$only): Response
     {
+        if ($only && ! in_array((string) $request->route('key'), $only, true)) {
+            return $next($request);
+        }
         $at = (int) $request->session()->get('admin.confirmed_at', 0);
         if (time() - $at > 600) {
             if (! $request->isMethod('GET')) {

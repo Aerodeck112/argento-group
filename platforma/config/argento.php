@@ -6,6 +6,17 @@ return [
 
     'default_locale' => 'ro',
 
+    // Cine poate trimite antetele X-Forwarded-For/Proto: „local” (implicit: doar proxy-ul serverului, 127.0.0.1),
+    // „cloudflare” (site-ul e în spatele Cloudflare), „none” sau o listă de IP-uri/rețele separate prin virgulă.
+    'trusted_proxies' => env('TRUSTED_PROXIES', 'local'),
+    // Intervalele publicate de Cloudflare (https://www.cloudflare.com/ips/), folosite doar cu TRUSTED_PROXIES=cloudflare.
+    'cloudflare_ips' => [
+        '173.245.48.0/20', '103.21.244.0/22', '103.22.200.0/22', '103.31.4.0/22', '141.101.64.0/18', '108.162.192.0/18',
+        '190.93.240.0/20', '188.114.96.0/20', '197.234.240.0/22', '198.41.128.0/17', '162.158.0.0/15', '104.16.0.0/13',
+        '104.24.0.0/14', '172.64.0.0/13', '131.0.72.0/22',
+        '2400:cb00::/32', '2606:4700::/32', '2803:f800::/32', '2405:b500::/32', '2405:8100::/32', '2a06:98c0::/29', '2c0f:f248::/32',
+    ],
+
     // Available languages. Which ones are visible is set in the admin (setting locales.enabled).
     // 'segments' are the translated URL parts for routes that are not CMS pages.
     'locales' => [
@@ -52,7 +63,8 @@ return [
             'claude-haiku-5-5' => ['label' => 'Claude Haiku 5.5 (cel mai ieftin)', 'in' => 0.10, 'out' => 0.50, 'cache_read' => 0.01],
         ],
         'max_input_chars' => 1500,
-        'timeout' => 45,
+        'timeout' => 25,      // secunde; un răspuns lung nu ține un proces PHP ocupat la nesfârșit
+        'max_concurrent' => 3, // răspunsuri generate simultan pe tot site-ul
     ],
 
     // Țări de livrare oferite în formular (ISO 3166-1 alpha-2); lista e independentă de limba paginii.

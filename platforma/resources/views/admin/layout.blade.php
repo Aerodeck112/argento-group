@@ -37,7 +37,7 @@
             ['admin.settings.edit:seo', 'SEO', 'seo', null],
             ['admin.res.index:redirects', 'Redirect-uri', 'seo', null],
             ['admin.google.index', 'Google și marketing', 'google', null],
-            ['admin.settings.edit:cookies', 'Cookies și consimțământ', 'google', null],
+            ['admin.settings.edit:cookies', 'Cookie-uri și consimțământ', 'google', null],
         ],
         'Asistent AI' => [
             ['admin.ai.index', 'Setări și statistici', 'ai', null],

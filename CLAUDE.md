@@ -44,3 +44,10 @@ Atenție: Simex SA din Șimleu Silvaniei (mobilier) nu are legătură cu grupul.
 - Limbi: RO (fără prefix), EN, HU, DE, BG, IT, FR.
 - Rezultatele cercetării: `docs/research/`. Harta de migrare: `docs/migrare/harta-migrare.csv`.
 - Subsol: „POWERED BY VITIM”.
+
+## Sarcină deschisă: conectarea cu panoul VITIM AI
+
+La următoarea versiune a proiectului, leagă conectorul `platforma/app/Support/Vitim.php` de aplicație, după pașii din
+`docs/INTEGRARE-VITIM-AI.md`: configurare, rută, middleware, semnal orar, un test, apoi pachetul de actualizare.
+Fișierul este deja în depozit și nu face nimic până atunci. Respectă regulile despre datele personale din acel
+document. După lansare, șterge această secțiune.

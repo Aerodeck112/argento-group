@@ -10,6 +10,8 @@ use Illuminate\Support\Facades\Route;
 Route::get('/sitemap.xml', [SeoController::class, 'sitemap'])->name('sitemap');
 Route::get('/robots.txt', [SeoController::class, 'robots']);
 Route::get('/health', [SeoController::class, 'health'])->name('health');
+// Panoul VITIM AI: comenzi semnate (POST /vitim/command, fără CSRF) și /llms.txt; inactive fără cod de conectare.
+\App\Support\Vitim::routes();
 Route::get('/documente/{document}/{slug?}', [SeoController::class, 'document'])->whereNumber('document')->name('document.download');
 
 // Form endpoints are shared by all languages; the form sends its language in _locale.

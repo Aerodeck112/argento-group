@@ -87,8 +87,28 @@ Artisan::command('argento:outreach', function (\App\Services\Prospecting\Outreac
     $this->info("Trimise: {$n['trimis']}, simulate: {$n['simulat']}, excluse la verificare: {$n['exclus']}");
 })->purpose('Procesează mesajele de campanie programate (cu verificarea eligibilității chiar înainte de trimitere)');
 
+Artisan::command('argento:updates', function (Installer $installer) {
+    if ($done = $installer->finishManualUpdate()) {
+        $this->info("Actualizare manuală {$done->version_from} → {$done->version_to}: {$done->status}");
+    }
+    if ($n = $installer->sweep()) {
+        $this->warn("Încercări întrerupte închise: {$n}");
+    }
+    if ($rec = $installer->runQueued()) {
+        $this->info("Actualizarea {$rec->version_from} → {$rec->version_to}: {$rec->status}");
+    }
+    // după o actualizare finalizată din panou (pagină web), cache-urile se regenerează aici
+    if (app()->isProduction() && ! is_file(base_path('bootstrap/cache/config.php'))) {
+        $this->call('optimize');
+    }
+})->purpose('Instalează actualizarea programată din panou și închide încercările oprite de server');
+
 Schedule::command('argento:mail')->everyMinute()->withoutOverlapping();
 Schedule::command('argento:prospect')->everyMinute()->withoutOverlapping(10);
 Schedule::command('argento:outreach')->everyFiveMinutes()->withoutOverlapping(10);
 Schedule::command('argento:prune')->dailyAt('03:10');
 Schedule::command('argento:backup')->dailyAt('02:40')->withoutOverlapping();
+// Actualizările confirmate în panou rulează de aici, fără limita de timp a paginii web.
+Schedule::command('argento:updates')->everyMinute()->withoutOverlapping(120);
+// Semnalul orar către panoul VITIM AI; nu face nimic fără cod de conectare.
+Schedule::call(fn () => \App\Support\Vitim::heartbeat())->hourly()->name('vitim-semnal')->withoutOverlapping(5);

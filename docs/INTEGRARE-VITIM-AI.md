@@ -1,7 +1,41 @@
-# Conectarea cu panoul VITIM AI — de instalat la următoarea versiune
+# Conectarea cu panoul VITIM AI
 
-Stare: **fișierul conectorului este în depozit, dar nu este legat de aplicație**. Până nu se fac pașii de mai jos,
-nu face nimic și nu schimbă nimic în ARGENTO GROUP.
+Stare (27.12.2026): **legat de aplicație în versiunea 0.2.3**. Conectorul e inactiv până când echipa VITIM pune codul
+de conectare pe server.
+
+## Ce e activ în 0.2.3
+
+- `config/services.php` → `vitim` (cod, remedieri de la distanță, căi excluse); `.env.example` are variabilele goale.
+- `routes/web.php`: `Vitim::routes()`. Proiectul nu avea `/llms.txt`, deci ruta conectorului e folosită.
+- `bootstrap/app.php`: middleware-ul conectorului în grupul `web`, după `SecurityHeaders`.
+- Scheduler: `vitim-semnal`, orar. Semnalul nu conține date personale.
+- După fiecare actualizare (din panou sau din cPanel), o intrare în jurnalul „Lucrări VITIM” (`Vitim::worklog`).
+- Pachetul conține fișierul `VERSION`, raportat de semnal.
+- În Administrare → Actualizări apare starea: „Conector VITIM AI 2.0.1: conectat / neconfigurat”.
+- Teste: `tests/Feature/VitimConnectorTest.php`:
+  - fără cod, conectorul nu face nimic;
+  - comanda semnată trece fără CSRF și o singură dată;
+  - comanda nesemnată primește 401;
+  - remedierile se pot opri;
+  - etichetele existente nu se dublează;
+  - administrarea și paginile utilizatorilor autentificați rămân neatinse;
+  - semnalul e semnat și nu conține date personale.
+
+## Ce nu e activ, intenționat
+
+- **Asistentul de chat** (`Vitim::widget()`) nu este inclus: site-ul are asistentul propriu, iar CSP-ul ar trebui lărgit.
+- **Cererile din formulare** (`Vitim::lead()`) nu sunt trimise: întâi trebuie aprobată o mențiune în politica de
+  confidențialitate, în cele 7 limbi. Operatorul e GRUP SIMEX SRL.
+
+## Activarea pe server (echipa VITIM)
+
+1. În `.env`, pe server: `VITIM_CONNECTION_CODE=VITIM1-…`. Codul nu intră niciodată în depozit.
+2. Ștergeți `bootstrap/cache/config.php`: configurarea e în cache și altfel codul nu e citit. Cron-ul o regenerează
+   la următoarea rulare.
+3. Verificați în Administrare → Actualizări: „Conector VITIM AI 2.0.1: conectat”.
+
+Paginile ARGENTO GROUP au deja titlu, descriere, canonical, Open Graph, limbă și date structurate. Remedierile SEO nu
+adaugă nimic pe ele; s-a verificat pe pagina principală, pe tehnologii, pe cărțile de vizită și în EN.
 
 Conectorul `platforma/app/Support/Vitim.php` (versiunea 2.0.1) leagă platforma, în două sensuri, de panoul VITIM AI
 (ai.vitim.ro):
@@ -14,7 +48,7 @@ Conectorul `platforma/app/Support/Vitim.php` (versiunea 2.0.1) leagă platforma,
 Instalarea de referință, cu teste, este în depozitul `Aerodeck112/sevaliamedica` (`docs/integrari/VITIM-AI.md`,
 `tests/Feature/Core/VitimConnectorTest.php`). Sursa conectorului: `Aerodeck112/vitim`, `connectors/laravel/`.
 
-## Pași (în `platforma/`)
+## Pași de referință (făcuți în 0.2.3, în `platforma/`)
 
 1. `config/services.php`:
 
@@ -56,4 +90,4 @@ Instalarea de referință, cu teste, este în depozitul `Aerodeck112/sevaliamedi
   oprește de tot comenzile de la distanță.
 - Fără `VITIM_CONNECTION_CODE`, conectorul nu face nimic.
 
-După instalare și lansare, șterge sarcina deschisă din `CLAUDE.md` și schimbă starea de la începutul acestui fișier.
+După ce echipa VITIM pune codul pe server și confirmă conectarea, șterge sarcina deschisă din `CLAUDE.md`.

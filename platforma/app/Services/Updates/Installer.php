@@ -21,6 +21,11 @@ use ZipArchive;
  *  5. tracked migrations (Laravel migrations table)
  *  6. health checks (HTTP /health with token + in-process DB check)
  *  7. on any failure: files and database restored from step 2, then maintenance mode is lifted
+ *
+ * On shared hosting the web request that confirms an update may be cut off by the server's time limit. When cron
+ * is running, the panel therefore only queues the package (status "programat") and `argento:updates` installs it
+ * from the command line, without that limit. An attempt whose process was killed is recognised by its released
+ * lock and closed ("intrerupt" or "esuat_critic"), so it never blocks the next one.
  */
 class Installer
 {
@@ -47,26 +52,214 @@ class Installer
         $this->record?->update(['log' => implode("\n", $this->log)]);
     }
 
-    public function install(string $zipPath, ?int $userId): SystemUpdate
+    /** @return resource|null the held lock, or null while another installation is running */
+    private function lock()
+    {
+        $lock = fopen(self::workDir().'/install.lock', 'c');
+        if (! $lock || ! flock($lock, LOCK_EX | LOCK_NB)) {
+            return null;
+        }
+
+        return $lock;
+    }
+
+    /**
+     * Closes attempts left "în curs" by a process the server killed (time limit, restart). Called only while holding
+     * the lock: a live installation holds it, so every "în curs" record seen here belongs to a dead process.
+     */
+    private function closeInterrupted(): int
+    {
+        $n = 0;
+        foreach (SystemUpdate::where('status', 'in_curs')->get() as $u) {
+            $touched = str_contains((string) $u->log, 'Mod mentenanță activ');
+            $note = $touched
+                ? 'Procesul a fost oprit de server după ce începuse înlocuirea fișierelor. Instalați din nou același pachet (rescrie toate fișierele) sau restaurați backup-ul de dinainte (docs/ACTUALIZARI.md).'
+                : 'Procesul a fost oprit de server înainte de orice modificare (de exemplu la limita de timp a paginii). Site-ul a rămas neschimbat; actualizarea se poate porni din nou.';
+            $u->update(['status' => $touched ? 'esuat_critic' : 'intrerupt', 'finished_at' => now(),
+                'log' => trim($u->log."\n[".now()->format('H:i:s').'] '.$note)]);
+            $n++;
+        }
+        foreach (glob(self::workDir().'/staging-*', GLOB_ONLYDIR) ?: [] as $dir) {
+            $this->rrmdir($dir);
+        }
+
+        return $n;
+    }
+
+    /**
+     * Reloads config/*.php from disk in this process (it still holds the previous version's configuration).
+     * With a cached configuration Laravel never loaded .env, so env() would fall back to the defaults (SQLite):
+     * the cache file is removed first and .env is loaded before the files are read again.
+     */
+    private function reloadConfig(): void
+    {
+        @unlink(base_path('bootstrap/cache/config.php'));
+        // LoadEnvironmentVariables would skip this: the application remembers it booted from the cached configuration.
+        \Dotenv\Dotenv::create(\Illuminate\Support\Env::getRepository(), app()->environmentPath(), app()->environmentFile())->safeLoad();
+        foreach (glob(config_path('*.php')) ?: [] as $cfg) {
+            config([basename($cfg, '.php') => require $cfg]);
+        }
+    }
+
+    /** Run from cron: closes interrupted attempts even when no new update follows. */
+    public function sweep(): int
+    {
+        $lock = $this->lock();
+        if (! $lock) {
+            return 0;
+        }
+        try {
+            return $this->closeInterrupted();
+        } finally {
+            flock($lock, LOCK_UN);
+            fclose($lock);
+        }
+    }
+
+    /**
+     * Finishes an update copied by hand (cPanel → File Manager → Extract): the files on disk carry a newer version than
+     * the cached configuration. Clears and rebuilds the caches, runs pending migrations after a database backup,
+     * lifts a maintenance mode left by an interrupted attempt and records the update in the history.
+     * Runs from cron (`argento:updates`) and when an administrator opens the Updates page.
+     */
+    public function finishManualUpdate(): ?SystemUpdate
+    {
+        $onDisk = preg_match("/'version' => '([^']+)'/", (string) @file_get_contents(config_path('argento.php')), $m) ? $m[1] : null;
+        $loaded = (string) config('argento.version');
+        if ($onDisk === null || $onDisk === $loaded) {
+            return null;
+        }
+        $lock = $this->lock();
+        if (! $lock) {
+            return null; // a panel installation is running and finishes the job itself
+        }
+        try {
+            $this->closeInterrupted();
+            $this->record = SystemUpdate::create([
+                'version_from' => $loaded, 'version_to' => $onDisk, 'package_sha256' => hash_file('sha256', config_path('argento.php')),
+                'status' => 'in_curs', 'changelog' => 'Actualizare copiată manual din cPanel.', 'started_at' => now(),
+            ]);
+            $this->log('Fișierele versiunii '.$onDisk.' au fost copiate manual (cPanel); configurarea din cache era '.$loaded.'.');
+            foreach (['config.php', 'routes-v7.php', 'events.php'] as $cache) {
+                @unlink(base_path('bootstrap/cache/'.$cache));
+            }
+            Artisan::call('view:clear');
+            $this->reloadConfig();
+            $this->log('Cache-urile de configurare, rute și vederi au fost golite.');
+
+            $migrator = app('migrator');
+            $pending = array_diff(array_keys($migrator->getMigrationFiles(database_path('migrations'))), $migrator->getRepository()->getRan());
+            if ($pending !== []) {
+                $backup = $this->backups->create('pre_actualizare', null, 'Înainte de migrațiile versiunii '.$onDisk);
+                $this->record->update(['backup_id' => $backup->id]);
+                $this->log('Backup verificat înainte de migrații: '.$backup->filename.'.');
+                $code = Artisan::call('migrate', ['--force' => true]);
+                $this->log('Migrații: '.trim(Artisan::output()));
+                if ($code !== 0) {
+                    throw new RuntimeException('Migrațiile au eșuat; baza de date se poate restaura din '.$backup->filename.'.');
+                }
+            } else {
+                $this->log('Nicio migrație nouă.');
+            }
+            if (is_file(storage_path('framework/down'))) {
+                Artisan::call('up');
+                $this->log('Modul mentenanță rămas de la o încercare întreruptă a fost oprit.');
+            }
+            if (app()->runningInConsole() && ! app()->runningUnitTests()) {
+                Artisan::call('optimize');
+                $this->log('Cache-urile au fost regenerate.');
+            }
+            $this->record->update(['status' => 'instalat', 'finished_at' => now()]);
+            $this->log('Actualizare instalată: '.$loaded.' → '.$onDisk.'.');
+            \App\Support\Vitim::worklog('actualizare', 'ARGENTO GROUP actualizat la versiunea '.$onDisk);
+        } catch (\Throwable $e) {
+            report($e);
+            $this->log('EROARE: '.$e->getMessage());
+            $this->record?->update(['status' => 'esuat_critic', 'finished_at' => now()]);
+        } finally {
+            flock($lock, LOCK_UN);
+            fclose($lock);
+        }
+
+        return $this->record?->fresh();
+    }
+
+    /** Queues a verified package for `argento:updates` (cron, command line, no web time limit). */
+    public function queue(string $zipPath, ?int $userId): SystemUpdate
+    {
+        $from = config('argento.version');
+        $manifest = $this->verifier->verify($zipPath, $from);
+        $rec = SystemUpdate::create([
+            'version_from' => $from, 'version_to' => $manifest['version'], 'package_sha256' => $manifest['_sha256'],
+            'status' => 'programat', 'changelog' => $manifest['changelog'] ?? null, 'user_id' => $userId, 'started_at' => now(),
+            'log' => '['.now()->format('H:i:s').'] Programată: pornește la următoarea rulare a cron-ului (cel mult un minut) și rulează fără limita de timp a paginii web.',
+        ]);
+        $target = self::workDir().'/programat-'.$rec->id.'.zip';
+        if (! @rename($zipPath, $target) && ! copy($zipPath, $target)) {
+            $rec->delete();
+            throw new RuntimeException('Pachetul nu a putut fi pregătit pentru instalare (permisiuni în storage/).');
+        }
+
+        return $rec;
+    }
+
+    /** Installs the oldest queued package, if any. Returns its record, or null when nothing was run. */
+    public function runQueued(): ?SystemUpdate
+    {
+        $rec = SystemUpdate::where('status', 'programat')->orderBy('id')->first();
+        if (! $rec) {
+            return null;
+        }
+        $path = self::workDir().'/programat-'.$rec->id.'.zip';
+        if (! is_file($path)) {
+            $rec->update(['status' => 'respins', 'finished_at' => now(), 'log' => trim($rec->log."\n[".now()->format('H:i:s').'] Pachetul programat nu mai există pe server.')]);
+
+            return $rec;
+        }
+        try {
+            $this->install($path, $rec->user_id, $rec);
+        } catch (UpdateBusy) {
+            return null; // another installation holds the lock: try again at the next run
+        } catch (\Throwable $e) {
+            report($e);
+            $rec->refresh();
+            if ($rec->status === 'programat') { // refused before anything changed (signature, version, requirements)
+                $rec->update(['status' => 'respins', 'finished_at' => now(), 'log' => trim($rec->log."\n[".now()->format('H:i:s').'] Respinsă: '.$e->getMessage())]);
+            }
+        }
+        @unlink($path);
+
+        return $rec->fresh();
+    }
+
+    public function install(string $zipPath, ?int $userId, ?SystemUpdate $queued = null): SystemUpdate
     {
         @set_time_limit(0);
         @ignore_user_abort(true);
-        $lockFile = self::workDir().'/install.lock';
-        $lock = fopen($lockFile, 'c');
-        if (! $lock || ! flock($lock, LOCK_EX | LOCK_NB)) {
-            throw new RuntimeException('O altă actualizare este în curs. Așteptați finalizarea ei.');
+        $lock = $this->lock();
+        if (! $lock) {
+            throw new UpdateBusy('O altă actualizare este în curs. Așteptați finalizarea ei.');
         }
-        if (SystemUpdate::where('status', 'in_curs')->where('started_at', '>', now()->subMinutes(30))->exists()) {
+        try {
+            $this->closeInterrupted();
+            $from = config('argento.version');
+            $manifest = $this->verifier->verify($zipPath, $from); // verify again right before installing
+        } catch (\Throwable $e) {
             flock($lock, LOCK_UN);
-            throw new RuntimeException('O altă actualizare figurează ca fiind în curs.');
+            fclose($lock);
+            throw $e;
         }
-
-        $from = config('argento.version');
-        $manifest = $this->verifier->verify($zipPath, $from); // verify again right before installing
-        $this->record = SystemUpdate::create([
+        $fields = [
             'version_from' => $from, 'version_to' => $manifest['version'], 'package_sha256' => $manifest['_sha256'],
             'status' => 'in_curs', 'changelog' => $manifest['changelog'] ?? null, 'user_id' => $userId, 'started_at' => now(),
-        ]);
+        ];
+        if ($queued) {
+            $this->log = array_values(array_filter(explode("\n", (string) $queued->log)));
+            $queued->update($fields);
+            $this->record = $queued;
+        } else {
+            $this->record = SystemUpdate::create($fields);
+        }
         $this->log('Pachet verificat: semnătură '.$manifest['_key_id'].', '.count($manifest['files']).' fișiere, '.count($manifest['delete'] ?? []).' ștergeri.');
 
         $staging = self::workDir().'/staging-'.$this->record->id;
@@ -123,9 +316,7 @@ class Installer
                 @opcache_reset();
             }
             // This process still holds the previous version's configuration; migrations must see the new one.
-            foreach (glob(config_path('*.php')) ?: [] as $cfg) {
-                config([basename($cfg, '.php') => require $cfg]);
-            }
+            $this->reloadConfig();
             $this->log('Fișiere aplicate.');
 
             // 5. migrations
@@ -144,6 +335,8 @@ class Installer
             Artisan::call('up');
             $this->record->update(['status' => 'instalat', 'finished_at' => now()]);
             $this->log('Actualizare instalată: '.$from.' → '.$manifest['version'].'.');
+            // Jurnalul de lucrări din panoul VITIM AI; nu face nimic dacă site-ul nu e conectat.
+            \App\Support\Vitim::worklog('actualizare', 'ARGENTO GROUP actualizat la versiunea '.$manifest['version'], $manifest['changelog'] ?? null);
         } catch (\Throwable $e) {
             $this->log('EROARE: '.$e->getMessage());
             if ($applied || $backup) {

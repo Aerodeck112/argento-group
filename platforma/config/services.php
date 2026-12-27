@@ -28,6 +28,20 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    // Conectorul panoului VITIM AI (app/Support/Vitim.php). Fără cod de conectare nu face nimic.
+    // Codul conține secretul site-ului: se pune doar în .env pe server, de echipa VITIM, niciodată în depozit.
+    'vitim' => [
+        'code' => env('VITIM_CONNECTION_CODE'),
+        'remote_fixes' => env('VITIM_REMOTE_FIXES', true),
+        // Căi publice pe care HTML-ul nu se atinge (pe lângă cele excluse de conector): confirmarea cererii în
+        // fiecare limbă și dezabonarea afișează date ale unei persoane; au deja „noindex”, aici sunt excluse explicit.
+        'except' => [
+            'solicita-oferta/*', 'en/request-sent', 'de/anfrage-gesendet', 'hu/ajanlatkeres-elkuldve',
+            'bg/zapitvane-izprateno', 'it/richiesta-inviata', 'fr/demande-envoyee',
+            'dezabonare/*', 'asistent/*', 'documente/*', 'health',
+        ],
+    ],
+
     'slack' => [
         'notifications' => [
             'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),

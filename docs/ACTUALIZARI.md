@@ -24,11 +24,30 @@ Respingerile verificate în teste:
 - pachet semnat cu o cheie necunoscută;
 - versiune incompatibilă.
 
+## Actualizare din cPanel, fără panou (de la 0.2.3)
+
+Arhiva `argento-group-X.Y.Z-actualizare-cpanel.zip` se face cu `php tools/release/release.php cpanel-update --version=X.Y.Z`. Conține aceleași fișiere ca pachetul semnat, fără manifest și fără semnătură. Nu conține `.env`, `storage/`, `public/media/`, `bootstrap/cache/`, fișierele `.htaccess`, `.user.ini` sau `php.ini` și nici `install.php`.
+
+1. cPanel → File Manager → folderul aplicației, cel care conține `artisan`. În varianta B de instalare acesta e `public_html`.
+2. Upload, apoi Extract peste fișierele existente, cu suprascriere.
+3. Gata: în cel mult un minut cron-ul (`argento:updates`) observă că fișierele au o versiune mai nouă decât configurarea din cache. Fără cron, același lucru se întâmplă la deschiderea paginii Administrare → Actualizări. Aplicația:
+   - golește cache-urile;
+   - rulează migrațiile noi, cu backup al bazei de date înainte;
+   - oprește un mod mentenanță rămas de la o încercare întreruptă;
+   - închide încercările agățate;
+   - regenerează cache-urile;
+   - scrie actualizarea în Istoric.
+
+Site-ul răspunde normal și între dezarhivare și finalizare. Rutele noi (de exemplu cea a conectorului VITIM) funcționează după finalizare.
+
 ## Instalarea (Administrare → Actualizări)
 
 1. Încărcați pachetul. Dacă e mai mare decât limita de upload, urcați-l prin File Manager în `storage/app/private/updates/incoming/` și alegeți-l din listă.
 2. Pagina de revizuire afișează changelog-ul, numărul de fișiere modificate, noi și șterse, cerințele și spațiul liber.
 3. Confirmați cu parola și un cod 2FA **nou**.
+   - De la 0.2.3, dacă cron-ul rulează, confirmarea doar **programează** actualizarea, iar cron-ul o instalează din linia de comandă, fără limita de timp a paginii web. Pe hosting partajat, pagina web poate fi întreruptă după 1–5 minute. Reîncărcați pagina pentru jurnal.
+   - Fără cron, actualizarea rulează în pagină, ca înainte.
+   - O încercare al cărei proces a fost oprit de server se închide singură: „întreruptă, nimic schimbat” dacă s-a oprit înainte de înlocuirea fișierelor, altfel „eșuat, necesită intervenție”. Nu mai blochează următoarea actualizare.
 4. Platforma execută automat:
    1. blocare exclusivă (o singură instalare simultan);
    2. **backup verificat** al bazei de date și al fiecărui fișier care va fi suprascris sau șters;
@@ -105,7 +124,7 @@ php tools/release/release.php verify dist/argento-group-update-1.1.0.zip
 ```
 
 Reguli:
-- Păstrați lista de fișiere a fiecărei versiuni publicate: din ea se calculează fișierele de șters la următoarea actualizare. Listele se păstrează în depozit, în `tools/release/versiuni/files-<versiune>.json`, pentru că `dist/` nu intră în git. La următoarea actualizare: `--previous=tools/release/versiuni/files-0.2.2.json`.
+- Păstrați lista de fișiere a fiecărei versiuni publicate: din ea se calculează fișierele de șters la următoarea actualizare. Listele se păstrează în depozit, în `tools/release/versiuni/files-<versiune>.json`, pentru că `dist/` nu intră în git. La următoarea actualizare: `--previous=tools/release/versiuni/files-0.2.3.json`.
 - Migrațiile noi se adaugă în `platforma/database/migrations/` și nu se modifică după publicare.
 - Cheia privată se păstrează offline: manager de parole, stick criptat. Dacă este compromisă, publicați imediat o actualizare semnată care înlocuiește cheia publică.
 
@@ -123,6 +142,14 @@ Versiunile 0.2.0 și 0.2.1 au fost livrate fără cheie publică, deci panoul lo
 3. în Administrare → Actualizări încărcați `argento-group-update-0.2.2.zip`.
 
 De la 0.2.2 încolo, toate actualizările se fac doar din panou.
+
+## Verificare făcută (27.12.2026, versiunea 0.2.3, copie locală)
+
+Situația de pe server, reprodusă: 0.2.1 instalat, cu configurare și rute în cache, plus o încercare 0.2.2 rămasă „în curs”, cu folder de staging.
+- Dezarhivarea arhivei cPanel 0.2.3 peste instalare: `.env` neatins, `install.php` absent. Site-ul răspunde 200 și înainte de cron.
+- `argento:updates` (cron): „Actualizare manuală 0.2.1 → 0.2.3: instalat”. Încercarea 0.2.2 e închisă ca „întreruptă”, staging-ul șters, cache-urile regenerate cu MySQL. Toate cele 203 adrese din sitemap răspund 200, iar `POST /vitim/command` nesemnat primește 401.
+- Eroare găsită și reparată: după golirea cache-ului, configurarea era recitită fără `.env` și cădea pe SQLite. Problema afecta și actualizarea din panou pe orice server cu configurare în cache: migrațiile ar fi eșuat, cu restaurare automată.
+- Actualizare din panou programată (cheie de test, doar în copia locală): „programată”, apoi cron → 0.2.3 → 0.2.4 „instalat”, cu backup și `/health` OK. Cheia de test a fost ștearsă.
 
 ## Verificare făcută (27.12.2026, cheia argento-release-2026, copie locală)
 

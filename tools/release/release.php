@@ -14,6 +14,9 @@
  *       --key=/cale/catre/cheie.secret --changelog=CHANGELOG-1.1.0.md [--key-id=argento-release-2026]
  *       Construiește un pachet de actualizare semnat: manifest.json + manifest.sig + files/.
  *
+ *   php tools/release/release.php cpanel-update --version=X.Y.Z
+ *       Actualizare de dezarhivat din cPanel peste un site instalat (fără semnătură; aplicația o finalizează singură).
+ *
  *   php tools/release/release.php verify <pachet.zip>
  *       Verifică semnătura și hash-urile cu cheile publice din config/argento.php.
  *
@@ -97,6 +100,8 @@ function build(string $src, string $buildDir, string $version, bool $skip): void
     $setVersion = function () use ($buildDir, $version) {
         $cfg = $buildDir.'/config/argento.php';
         file_put_contents($cfg, preg_replace("/'version' => '[^']+'/", "'version' => '".$version."'", file_get_contents($cfg), 1));
+        // citit de conectorul VITIM AI (semnalul orar raportează versiunea aplicației)
+        file_put_contents($buildDir.'/VERSION', $version."\n");
     };
     if ($skip && is_dir($buildDir)) { say('Folosesc build-ul existent.'); $setVersion(); return; }
     run('npm run build', $src);
@@ -168,6 +173,24 @@ switch ($cmd) {
         foreach ($files as $rel) { if (! excluded($rel, NOT_IN_UPDATE)) { $list[$rel] = hash_file('sha256', $buildDir.'/'.$rel); } }
         file_put_contents($dist.'/files-'.$v.'.json', json_encode($list, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));
         say('Pachet: '.$zip.' ('.number_format(filesize($zip) / 1048576, 1).' MB, '.count($files).' fișiere)');
+        say('SHA-256: '.hash_file('sha256', $zip));
+        break;
+
+    case 'cpanel-update':
+        // Actualizare copiată manual: aceleași fișiere ca pachetul semnat, fără manifest. Se dezarhivează din
+        // cPanel → File Manager peste aplicație; aplicația termină singură (cache, migrații) prin cron sau din panou.
+        $v = $opts['version'] ?? die_('--version lipsește');
+        build($src, $buildDir, $v, isset($opts['skip-build']));
+        $list = [];
+        foreach (files_of($buildDir) as $rel) { if (! excluded($rel, NOT_IN_UPDATE)) { $list[$rel] = hash_file('sha256', $buildDir.'/'.$rel); } }
+        $zip = $dist.'/argento-group-'.$v.'-actualizare-cpanel.zip';
+        @unlink($zip);
+        $z = new ZipArchive();
+        if ($z->open($zip, ZipArchive::CREATE) !== true) { die_('Nu pot crea '.$zip); }
+        foreach (array_keys($list) as $rel) { $z->addFile($buildDir.'/'.$rel, $rel); $z->setExternalAttributesName($rel, ZipArchive::OPSYS_UNIX, 0100644 << 16); }
+        $z->close();
+        file_put_contents($dist.'/files-'.$v.'.json', json_encode($list, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES));
+        say('Actualizare cPanel: '.$zip.' ('.number_format(filesize($zip) / 1048576, 1).' MB, '.count($list).' fișiere; fără .env, storage/, public/media/, .htaccess, install.php)');
         say('SHA-256: '.hash_file('sha256', $zip));
         break;
 

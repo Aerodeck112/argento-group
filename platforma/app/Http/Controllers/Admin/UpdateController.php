@@ -27,12 +27,19 @@ class UpdateController extends Controller
         return $d;
     }
 
-    public function index()
+    public function index(Installer $installer)
     {
+        // O actualizare copiată manual din cPanel se finalizează aici, dacă cron-ul nu a făcut-o deja.
+        if ($done = $installer->finishManualUpdate()) {
+            return redirect()->route('admin.updates.index')->with($done->status === 'instalat' ? 'status' : 'error',
+                $done->status === 'instalat' ? 'Actualizarea manuală la versiunea '.$done->version_to.' a fost finalizată.' : 'Finalizarea actualizării manuale a eșuat; vedeți jurnalul.');
+        }
+        $installer->sweep();
         $incoming = array_map('basename', glob($this->incomingDir().'/*.zip') ?: []);
 
         return view('admin.system.updates', [
             'history' => SystemUpdate::with('user')->latest()->limit(30)->get(),
+            'vitim' => \App\Support\Vitim::connected(),
             'keys' => collect(config('argento.updates.public_keys'))->map(fn ($k) => substr(hash('sha256', base64_decode($k)), 0, 16)),
             'incoming' => $incoming,
             'maxUpload' => ini_get('upload_max_filesize'),
@@ -120,6 +127,22 @@ class UpdateController extends Controller
         }
         if (! hash_equals($p['sha'], hash_file('sha256', $p['path']))) {
             return back()->with('error', 'Pachetul s-a modificat după verificare. Încărcați-l din nou.');
+        }
+        // Cu cron activ, actualizarea rulează din linia de comandă: pagina web nu mai poate fi întreruptă de limita de timp a hostingului.
+        $cron = cache('mail-outbox:last-run');
+        if ($cron && now()->timestamp - $cron < 300) {
+            try {
+                $rec = $installer->queue($p['path'], $user->id);
+            } catch (\Throwable $e) {
+                report($e);
+                $request->session()->forget('update.pending');
+
+                return redirect()->route('admin.updates.index')->with('error', $e->getMessage());
+            }
+            $request->session()->forget('update.pending');
+            AuditLog::record('actualizare.programata', $rec, ['versiune' => $rec->version_to]);
+
+            return redirect()->route('admin.updates.index')->with('status', 'Actualizarea la versiunea '.$rec->version_to.' a fost programată. Pornește în cel mult un minut, prin cron, și durează câteva minute. Reîncărcați pagina ca să vedeți jurnalul.');
         }
         AuditLog::record('actualizare.pornita', null, ['versiune' => $p['version']]);
         try {

@@ -47,7 +47,9 @@ Atenție: Simex SA din Șimleu Silvaniei (mobilier) nu are legătură cu grupul.
 
 ## Sarcină deschisă: conectarea cu panoul VITIM AI
 
-La următoarea versiune a proiectului, leagă conectorul `platforma/app/Support/Vitim.php` de aplicație, după pașii din
-`docs/INTEGRARE-VITIM-AI.md`: configurare, rută, middleware, semnal orar, un test, apoi pachetul de actualizare.
-Fișierul este deja în depozit și nu face nimic până atunci. Respectă regulile despre datele personale din acel
-document. După lansare, șterge această secțiune.
+Conectorul `platforma/app/Support/Vitim.php` e legat de aplicație în versiunea 0.2.3 (vezi `docs/INTEGRARE-VITIM-AI.md`).
+Rămân de făcut:
+- echipa VITIM pune codul de conectare în `.env` pe server;
+- `Vitim::lead()` și asistentul de chat se activează doar după aprobarea mențiunii din politica de confidențialitate.
+
+După ce conectarea e confirmată pe server, șterge această secțiune.

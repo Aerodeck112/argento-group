@@ -8,7 +8,7 @@ Versiunea curentă: **0.2.2** (21,9 MB, 10.728 fișiere, SHA-256 `a97ddc94c0b880
 - toate cele 203 adrese din `sitemap.xml` răspund 200, la fel imaginile și panoul;
 - cheia publică de semnare `argento-release-2026` e inclusă, deci actualizările ulterioare se fac din Administrare → Actualizări (vezi `docs/ACTUALIZARI.md`).
 
-Un site instalat deja cu 0.2.0 sau 0.2.1 nu se reinstalează. Se activează o dată cheia de semnare, apoi se actualizează din panou la 0.2.2 (`docs/ACTUALIZARI.md`, „Activarea cheii”).
+Un site deja instalat se actualizează la 0.2.3 cu arhiva pentru cPanel (`docs/ACTUALIZARI.md`, „Actualizare din cPanel”). Mai jos, despre activarea cheii pentru panou: un site instalat deja cu 0.2.0 sau 0.2.1 nu se reinstalează. Se activează o dată cheia de semnare, apoi se actualizează din panou la 0.2.2 (`docs/ACTUALIZARI.md`, „Activarea cheii”).
 
 ## Cerințe
 
@@ -76,6 +76,8 @@ Astfel, codul, `.env` și fișierele private rămân în afara directorului web.
 | Mesajele de campanie programate, verificate din nou înainte de trimitere (`argento:outreach`) | la 5 minute |
 | Backup complet verificat (`argento:backup`) | zilnic, 02:40 |
 | Retenție: conversații AI, fișiere temporare, jurnal de audit (`argento:prune`) | zilnic, 03:10 |
+| Actualizări programate din panou și finalizarea celor copiate din cPanel (`argento:updates`) | la fiecare minut |
+| Semnalul către panoul VITIM AI (`vitim-semnal`; nu face nimic fără cod de conectare) | orar |
 
 Fără cron, site-ul și formularele funcționează. Totuși, emailurile eșuate se reîncearcă doar la vizitele în panou, căutările avansează doar manual („Rulează un lot”), iar backup-urile automate nu rulează.
 

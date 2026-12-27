@@ -16,11 +16,13 @@
 <div class="table-wrap"><table class="t"><thead><tr><th>Data</th><th>Versiune</th><th>Stare</th><th>De către</th><th>Jurnal</th></tr></thead><tbody>
 @foreach ($history as $h)
 <tr><td class="small">{{ $h->started_at?->format('d.m.Y H:i') }}</td><td>{{ $h->version_from }} → {{ $h->version_to }}</td>
-<td><span class="tag {{ $h->status === 'instalat' ? 'tag--ok' : ($h->status === 'in_curs' ? 'tag--warn' : 'tag--err') }}">{{ ['instalat' => 'instalat', 'esuat_restaurat' => 'eșuat, restaurat', 'esuat_critic' => 'eșuat, necesită intervenție', 'in_curs' => 'în curs'][$h->status] ?? $h->status }}</span></td>
+<td><span class="tag {{ $h->status === 'instalat' ? 'tag--ok' : (in_array($h->status, ['in_curs', 'programat', 'intrerupt', 'respins'], true) ? 'tag--warn' : 'tag--err') }}">{{ ['instalat' => 'instalat', 'esuat_restaurat' => 'eșuat, restaurat', 'esuat_critic' => 'eșuat, necesită intervenție', 'in_curs' => 'în curs', 'programat' => 'programată', 'intrerupt' => 'întreruptă, nimic schimbat', 'respins' => 'respinsă'][$h->status] ?? $h->status }}</span></td>
 <td class="small">{{ $h->user?->name }}</td><td><details><summary class="small">Vezi</summary><div class="log">{{ $h->log }}</div>@if ($h->changelog)<div class="small pre" style="margin-top:.5rem">{{ $h->changelog }}</div>@endif</details></td></tr>
 @endforeach
 </tbody></table></div>@endif
 </div>
+@if ($history->contains(fn ($h) => in_array($h->status, ['programat', 'in_curs'], true)))<div class="panel panel--warn"><p class="small">O actualizare este programată sau în desfășurare. Rulează prin cron, fără limita de timp a paginii; reîncărcați pagina peste un minut pentru jurnal. O încercare oprită de server se închide singură la următoarea rulare a cron-ului.</p></div>@endif
 <div class="panel"><h2>Chei de semnare acceptate</h2><ul class="small">@foreach ($keys as $id => $fp)<li><code>{{ $id }}</code> – amprentă {{ $fp }}</li>@endforeach</ul>
+<p class="small">Conector VITIM AI {{ \App\Support\Vitim::VERSION }}: {{ $vitim ? 'conectat' : 'neconfigurat (codul de conectare se pune în .env de echipa VITIM)' }}.</p>
 <p class="small muted">Cheile publice fac parte din cod (config/argento.php) și pot fi schimbate doar printr-o actualizare semnată cu o cheie deja acceptată. Procedura de recuperare dacă panoul nu mai pornește: docs/ACTUALIZARI.md.</p></div>
 @endsection

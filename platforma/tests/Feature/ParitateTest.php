@@ -77,7 +77,7 @@ class ParitateTest extends TestCase
         $this->get(page_url('resurse'))->assertSee('Stampare')->assertSee('Agrafare')->assertSee('Ambutisare la rece și la cald');
         $this->get(page_url('coltar-metalic'))->assertSee('coltar-metalic', false);
         $tech = fn (string $p) => Technology::byProcess($p)->url();
-        $this->get($tech('productie_piese'))->assertSee('sudură robotizată')->assertSee('Din producția noastră');
+        $this->get($tech('productie_piese'))->assertSee('sudare robotizată')->assertSee('Din producția noastră');
         $this->get($tech('proiectare_stante'))->assertSee('Ștanțe executate în grup')->assertSee('consultanță de proiectare');
         $this->get($tech('zincare_electrolitica'))->assertSee('Linia de zincare în imagini');
         $this->get('/de/'.Locales::all()['de']['segments']['technologies'].'/'.Technology::byProcess('productie_piese')->tr('slug', 'de'))->assertSee('Roboterschweißen');

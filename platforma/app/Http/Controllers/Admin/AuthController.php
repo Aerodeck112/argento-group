@@ -24,7 +24,7 @@ class AuthController extends Controller
     private function tooMany(string $key, int $max): ?string
     {
         if (RateLimiter::tooManyAttempts($key, $max)) {
-            return 'Prea multe încercări. Încercați din nou peste '.ceil(RateLimiter::availableIn($key) / 60).' minute.';
+            return 'Prea multe încercări. Încercați din nou peste '.ceil(RateLimiter::availableIn($key) / 60).' min.';
         }
 
         return null;
@@ -104,7 +104,7 @@ class AuthController extends Controller
         $user->forceFill(['last_login_at' => now(), 'last_login_ip' => $request->ip()])->save();
         AuditLog::record($recovery !== '' ? 'autentificare.cod_recuperare' : 'autentificare.reusita', $user, ['coduri_ramase' => $this->tf->remainingRecoveryCodes($user)]);
         if ($recovery !== '' && $this->tf->remainingRecoveryCodes($user) <= 2) {
-            session()->flash('warning', 'Mai aveți '.$this->tf->remainingRecoveryCodes($user).' coduri de recuperare. Generați coduri noi din Contul meu.');
+            session()->flash('warning', 'Coduri de recuperare rămase: '.$this->tf->remainingRecoveryCodes($user).'. Generați coduri noi din „Contul meu”.');
         }
 
         return redirect()->intended(route('admin.dashboard'));

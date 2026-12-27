@@ -52,7 +52,7 @@
                 <div class="entries" role="radiogroup" aria-label="{{ __('Punctul de plecare') }}" {!! $e('entry') !!}>
                     <label class="entry"><input type="radio" name="entry" value="desen" required @checked($entry === 'desen')>
                         <span class="entry__t">{{ __('Am un desen') }}</span>
-                        <span class="entry__d">{{ __('Desen cotat (PDF), model 3D (STEP) sau contur (DXF).') }}</span></label>
+                        <span class="entry__d">{{ __('Desen de execuție (PDF), model 3D (STEP) sau contur 2D (DXF).') }}</span></label>
                     <label class="entry"><input type="radio" name="entry" value="proiectare" required @checked($entry === 'proiectare')>
                         <span class="entry__t">{{ __('Am nevoie de proiectare') }}</span>
                         <span class="entry__d">{{ __('O idee, o piesă veche sau o funcție de îndeplinit.') }}</span></label>
@@ -82,7 +82,7 @@
                     <p class="hint" id="q-desc-h">{{ __('Ce este piesa, unde se montează, ce trebuie să reziste, ce standarde se aplică.') }}</p>
                     <textarea class="textarea" id="q-desc" name="description" required minlength="10" maxlength="6000" aria-describedby="q-desc-h" {!! $e('description') !!}>{{ old('description') }}</textarea>{!! $err('description') !!}
                 </div>
-                <div class="field"><label for="q-app">{{ __('Aplicația') }} <span class="opt">{{ __('(opțional)') }}</span></label><input class="input" id="q-app" name="application" maxlength="190" placeholder="{{ __('ex. suport pentru panouri, industria auto') }}" value="{{ old('application') }}"></div>
+                <div class="field"><label for="q-app">{{ __('Destinația piesei') }} <span class="opt">{{ __('(opțional)') }}</span></label><input class="input" id="q-app" name="application" maxlength="190" placeholder="{{ __('ex. suport pentru panouri, industria auto') }}" value="{{ old('application') }}"></div>
             </fieldset>
 
             <fieldset class="wizard__step @if ($startStep === 2) is-active @endif" data-step="2">

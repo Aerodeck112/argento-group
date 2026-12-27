@@ -9,7 +9,7 @@ class JsStrings
         'Am precompletat câmpurile cu informațiile din conversația cu asistentul AI. Verificați-le înainte de trimitere.',
         'Puteți atașa cel mult :n fișiere.', ':name: tipul fișierului nu este acceptat.', ':name depășește :mb MB.',
         'Elimină', 'Elimină :name', 'Fișiere', 'Tipul pieselor', 'Descriere', 'Se trimite…', 'Închide', 'Harta – locația', 'Cursa :n – reperul urmărit: :op', 'Pornește', 'Oprește', 'Punctul de plecare',
-        'Tip piese', 'Material', 'Execuție', 'Cantitate', 'Greutate', 'Dimensiuni', 'Termen',
+        'Material', 'Execuție', 'Cantitate', 'Greutate', 'Dimensiuni', 'Termen',
         'Propunere pentru formularul de ofertă', 'Completează formularul cu aceste date',
         'Nimic nu se trimite până nu verificați și trimiteți formularul. Datele de contact le completați dumneavoastră.',
         'Asistentul scrie…', 'Asistentul nu poate răspunde acum.', 'Mai puteți trimite :n mesaje în această conversație.',

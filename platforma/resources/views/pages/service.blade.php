@@ -11,7 +11,7 @@
             </div>
             <aside class="service-aside">
                 <h2>{{ __('Solicitați o ofertă') }}</h2>
-                <p class="muted small">{{ __('Descrieți piesa și încărcați un desen sau o fotografie. Câmpurile necunoscute pot rămâne goale.') }}</p>
+                <p class="muted small">{{ __('Descrieți piesa și încărcați un desen sau o fotografie. Câmpurile pentru care nu aveți date pot rămâne necompletate.') }}</p>
                 <a class="btn" href="{{ page_url('solicita-oferta') }}" data-track="cta_click" data-track-label="serviciu_oferta">{{ __('Solicită ofertă') }}</a>
                 <dl class="contact__list" style="margin-top:1.5rem">
                     @foreach (setting('company.phones', []) as $p)

@@ -92,6 +92,6 @@ class AiController extends Controller
         $n = AiConversation::query()->delete();
         AuditLog::record('ai.toate_sterse', null, ['numar' => $n]);
 
-        return back()->with('status', $n.' conversații au fost șterse.');
+        return back()->with('status', 'Conversații șterse: '.$n.'.');
     }
 }

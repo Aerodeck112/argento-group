@@ -72,7 +72,7 @@ class CampaignsController extends Controller
         }
         AuditLog::record('campanie.mesaje_redactate', $campaign, ['mesaje' => $made]);
 
-        return redirect()->route('admin.campaigns.show', $campaign)->with('status', "Au fost redactate $made propuneri.".($skipped ? ' Fără mesaj: '.implode('; ', $skipped).'.' : ''));
+        return redirect()->route('admin.campaigns.show', $campaign)->with('status', "Propuneri redactate: $made.".($skipped ? ' Fără mesaj: '.implode('; ', $skipped).'.' : ''));
     }
 
     public function updateMessage(Request $request, Campaign $campaign, CampaignMessage $message)
@@ -103,7 +103,7 @@ class CampaignsController extends Controller
         $n = $campaign->messages()->where('status', 'aprobat')->update(['status' => 'programat', 'scheduled_at' => $d['at']]);
         AuditLog::record('campanie.programata', $campaign, ['mesaje' => $n, 'la' => $d['at']]);
 
-        return back()->with('status', "$n mesaje aprobate au fost programate. Eligibilitatea se verifică din nou chiar înainte de fiecare trimitere.");
+        return back()->with('status', "Mesaje aprobate programate: $n. Eligibilitatea se verifică din nou chiar înainte de fiecare trimitere.");
     }
 
     public function approve(Request $request, Campaign $campaign)

@@ -128,7 +128,7 @@ class QuotesController extends Controller
     {
         $rows = $this->filtered($request)->get();
         AuditLog::record('cerere.export', null, ['randuri' => $rows->count(), 'filtre' => $request->query()]);
-        $cols = ['reference' => 'Număr', 'created_at' => 'Data', 'kind' => 'Tip', 'status' => 'Stare', 'name' => 'Nume', 'company' => 'Companie', 'email' => 'Email', 'phone' => 'Telefon', 'city' => 'Localitate', 'part_type' => 'Tip piese', 'material' => 'Material', 'process' => 'Execuție', 'quantity' => 'Cantitate', 'weight' => 'Greutate', 'dimensions' => 'Dimensiuni', 'deadline' => 'Termen', 'description' => 'Descriere', 'marketing_consent' => 'Acord marketing', 'source' => 'Sursa', 'assignee' => 'Responsabil', 'files_count' => 'Fișiere'];
+        $cols = ['reference' => 'Număr', 'created_at' => 'Data', 'kind' => 'Tip', 'status' => 'Stare', 'name' => 'Nume', 'company' => 'Companie', 'email' => 'Email', 'phone' => 'Telefon', 'city' => 'Localitate', 'part_type' => 'Tipul pieselor', 'material' => 'Material', 'process' => 'Execuție', 'quantity' => 'Cantitate', 'weight' => 'Greutate', 'dimensions' => 'Dimensiuni', 'deadline' => 'Termen', 'description' => 'Descriere', 'marketing_consent' => 'Acord marketing', 'source' => 'Sursa', 'assignee' => 'Responsabil', 'files_count' => 'Fișiere'];
         $esc = function ($v) {
             $v = (string) $v;
             // Neutralise spreadsheet formulas (CSV injection).

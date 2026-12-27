@@ -179,7 +179,7 @@ class Outbox
                 ? view('emails.outreach', ['body' => \App\Services\Prospecting\Outreach::render($cm), 'lang' => $cm->language])->render()
                 : throw new \RuntimeException('Mesajul campaniei nu mai există.'),
             'test' => view('emails.test')->render(),
-            default => throw new \RuntimeException('Șablon email necunoscut: '.$m->template),
+            default => throw new \RuntimeException('Șablon de email necunoscut: '.$m->template),
         };
     }
 }

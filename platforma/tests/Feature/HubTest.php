@@ -289,7 +289,7 @@ class HubTest extends TestCase
                 ->assertSee('role="img" aria-label="'.e(__('Ilustrație: frezare CNC – freza parcurge buzunarul piesei după traiectoria programată')).'"', false);
             $this->get($edm)->assertOk()
                 ->assertSee('illus--edm-sinker', false)
-                ->assertSee('aria-label="'.e(__('Ilustrație: electroeroziune cu electrod – electrodul pătrunde în piesă, în lichid dielectric')).'"', false);
+                ->assertSee('aria-label="'.e(__('Ilustrație: electroeroziune prin pătrundere – electrodul pătrunde în piesă, în lichid dielectric')).'"', false);
         }
         app()->setLocale('ro');
     }

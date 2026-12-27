@@ -53,7 +53,7 @@ class SecurityController extends Controller
         $c[] = ['Instalator blocat', is_file(base_path('install.lock')) || ! is_file(base_path('install.php')), is_file(base_path('install.php')) ? 'install.php există – este blocat de install.lock; puteți șterge fișierul.' : 'install.php a fost eliminat.'];
         $c[] = ['Administratori cu 2FA', User::where('is_active', true)->get()->every->hasTwoFactor(), 'Toate conturile active trebuie să aibă 2FA; cele fără 2FA nu pot accesa panoul.'];
         $c[] = ['PHP suportat', version_compare(PHP_VERSION, '8.3.0', '>='), 'PHP '.PHP_VERSION];
-        foreach (['/.env' => 'Fișierul .env', '/storage/logs/' => 'Jurnalele', '/vendor/composer/installed.json' => 'Dependențele'] as $path => $label) {
+        foreach (['/.env' => 'Fișierul .env', '/storage/logs/' => 'Directorul jurnalelor', '/vendor/composer/installed.json' => 'Fișierul dependențelor'] as $path => $label) {
             $c[] = [$label.' inaccesibil din web', $this->notPublic($path), 'Verificare HTTP pentru '.$path];
         }
 

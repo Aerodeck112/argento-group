@@ -24,23 +24,23 @@ return [
     'ro' => [
         'slug' => 'electroeroziune',
         'nav' => 'Electroeroziune',
-        'title' => 'Electroeroziune cu fir și cu electrod',
-        'lead' => 'Prelucrare prin descărcări electrice controlate, fără contact mecanic între electrod și piesă: pentru materiale dure, contururi complexe și componente de ștanțe și matrițe. Lucrarea se execută în ARGENTO GROUP.',
-        'meta_title' => 'Electroeroziune cu fir și cu electrod | ARGENTO GROUP',
-        'meta_description' => 'Electroeroziune cu fir și cu electrod în ARGENTO GROUP: ce repere se pretează, ce decide fezabilitatea și ce date trimiteți pentru ofertă.',
+        'title' => 'Electroeroziune cu fir și prin pătrundere',
+        'lead' => 'Prelucrare prin descărcări electrice controlate, fără contact mecanic între electrod și piesă: pentru materiale dure, contururi complexe și componente de ștanțe și matrițe. Procesul este executat de ARGENTO GROUP.',
+        'meta_title' => 'Electroeroziune cu fir și prin pătrundere | ARGENTO GROUP',
+        'meta_description' => 'Electroeroziune cu fir și prin pătrundere la ARGENTO GROUP: ce repere se pretează, ce decide fezabilitatea și ce date trimiteți pentru ofertă.',
         'answers' => [
             'parts' => [
                 'h' => 'Ce repere se pot produce',
-                'body' => "Electroeroziunea îndepărtează materialul prin descărcări electrice controlate între un electrod și piesă, fără contact mecanic direct. De aceea se folosește pentru materiale dure, cum ar fi oțelul călit sau carbura, și pentru geometrii greu de obținut prin strunjire sau frezare.\n\nElectroeroziunea cu fir taie un contur pe toată înălțimea piesei: plăci active, poansoane, extractoare, profile și decupări interioare. Electroeroziunea cu electrod (prin pătrundere) copiază forma unui electrod în piesă: cavități, buzunare, colțuri interioare ascuțite, nervuri și detalii fine în zone greu accesibile.\n\nARGENTO GROUP execută și strunjire și frezare, astfel încât reperul poate fi prelucrat convențional, iar electroeroziunea se aplică doar acolo unde geometria sau materialul o cer.",
+                'body' => "Electroeroziunea îndepărtează materialul prin descărcări electrice controlate între un electrod și piesă, fără contact mecanic direct. De aceea se folosește pentru materiale dure, cum ar fi oțelul călit sau carbura metalică, și pentru geometrii greu de obținut prin strunjire sau frezare.\n\nElectroeroziunea cu fir taie un contur pe toată înălțimea piesei: plăci active, poansoane, extractoare, profile și decupări interioare. Electroeroziunea prin pătrundere (cu electrod masiv) reproduce în piesă forma electrodului: cavități, buzunare, colțuri interioare ascuțite, nervuri și detalii fine în zone greu accesibile.\n\nARGENTO GROUP execută, de asemenea, strunjire și frezare, astfel încât reperul poate fi prelucrat convențional, iar electroeroziunea se aplică doar acolo unde o cer geometria sau materialul.",
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
                 'body' => 'Componente pentru ștanțe și matrițe de deformare la rece (plăci active, poansoane, inserții), ștanțe, matrițe și dispozitive, repere din materiale dure sau tratate termic, piese unicat și serii mici cu contururi complexe.',
-                'note' => 'Experiența demonstrată, cu proiecte și clienți, apare separat, în pagina Proiecte, doar cu acordul clienților.',
+                'note' => 'Experiența demonstrată (proiecte și clienți) apare separat, pe pagina Proiecte, doar cu acordul clienților.',
             ],
             'limits' => [
                 'h' => 'În ce limite',
-                'body' => 'Fezabilitatea depinde de câțiva factori: materialul trebuie să fie conductor electric; înălțimea și gabaritul piesei trebuie să încapă în spațiul de lucru al mașinii; complexitatea conturului (raze interioare, unghiuri de înclinare, detalii fine) decide între fir și electrod; cerința de suprafață și precizia cerută determină numărul de treceri și durata prelucrării. Valorile-limită se publică aici doar după confirmarea lor de către tehnolog. Până atunci, fiecare cerere primește un răspuns tehnic individual.',
+                'body' => 'Fezabilitatea depinde de câțiva factori: materialul trebuie să fie conductor electric; piesa trebuie să încapă, ca înălțime și gabarit, în spațiul de lucru al mașinii; complexitatea conturului (raze interioare, unghiuri de conicitate, detalii fine) decide între electroeroziunea cu fir și cea prin pătrundere; calitatea suprafeței și precizia cerute determină numărul de treceri și durata prelucrării. Valorile-limită se publică aici doar după confirmarea lor de către tehnolog. Până atunci, fiecare cerere primește un răspuns tehnic individual.',
                 'pending' => 'Valorile tehnice sunt în curs de validare.',
             ],
             'verification' => [
@@ -48,17 +48,17 @@ return [
                 'body' => 'Fiecare reper nou trece prin etape documentate înainte de execuția comenzii:',
                 'steps' => [
                     'Analiza desenului și a cerințelor (material, tratament termic, cote și suprafețe critice).',
-                    'Propunerea tehnologică: electroeroziune cu fir, cu electrod sau combinată cu strunjire și frezare.',
+                    'Propunerea tehnologică: electroeroziune cu fir, prin pătrundere sau combinată cu strunjire și frezare.',
                     'Ofertă cu operațiile propuse și, unde este cazul, costul electrozilor menționat separat.',
                     'Prima piesă, măsurată pe cotele critice convenite și aprobată de client.',
-                    'Execuția comenzii, cu control conform planului convenit.',
+                    'Execuția comenzii, cu verificare conform planului de control convenit.',
                 ],
             ],
             'intake' => [
                 'h' => 'Cum intră reperul în analiză',
                 'body' => 'Trimiteți desenul și câteva date de bază. Dacă nu știți încă procesul potrivit, alegeți „am nevoie de recomandare”: un inginer analizează cererea și revine cu întrebări sau cu o propunere.',
-                'files' => 'Fișiere acceptate: PDF (desen cotat), STEP/STP (model 3D), DXF/DWG (contur). Un desen confidențial poate fi trimis ulterior, după semnarea unui acord de confidențialitate.',
-                'checklist' => ['Material și stare (de exemplu călit)', 'Cantitatea și mărimea lotului', 'Cote și toleranțe critice', 'Cerința de suprafață', 'Termenul dorit'],
+                'files' => 'Fișiere acceptate: PDF (desen de execuție), STEP/STP (model 3D), DXF/DWG (contur 2D). Un desen confidențial poate fi trimis ulterior, după semnarea unui acord de confidențialitate.',
+                'checklist' => ['Materialul și starea lui (de exemplu, călit)', 'Cantitatea și mărimea lotului', 'Cote și toleranțe critice', 'Rugozitatea cerută', 'Termenul de livrare dorit'],
             ],
         ],
     ],

@@ -35,7 +35,7 @@ class DashboardController extends Controller
 
         // Missing information checklist – nothing here is published until completed.
         $todo = [];
-        foreach (['company.legal_name' => 'Denumirea juridică a firmei', 'company.cui' => 'CUI', 'company.reg_com' => 'Nr. Registrul Comerțului', 'company.postal_code' => 'Cod poștal', 'company.hours' => 'Program de lucru'] as $k => $l) {
+        foreach (['company.legal_name' => 'Denumirea juridică a firmei', 'company.cui' => 'CUI', 'company.reg_com' => 'Nr. de înregistrare în Registrul Comerțului', 'company.postal_code' => 'Cod poștal', 'company.hours' => 'Program de lucru'] as $k => $l) {
             if (! setting($k)) {
                 $todo[] = [$l, route('admin.settings.edit', 'company'), 'content'];
             }
@@ -52,7 +52,7 @@ class DashboardController extends Controller
         if (! Project::where('is_published', true)->exists()) {
             $todo[] = ['Proiecte de referință (cu acordul clienților)', route('admin.res.index', 'projects'), 'content'];
         }
-        $todo[] = ['Descrierea Argento Group (pagina Despre, secțiunea Argento Group)', route('admin.pages.edit', Page::where('slug', 'despre')->first() ?? 1), 'content'];
+        $todo[] = ['Descrierea ARGENTO GROUP (pagina Despre, secțiunea ARGENTO GROUP)', route('admin.pages.edit', Page::where('slug', 'despre')->first() ?? 1), 'content'];
         if (! \App\Models\RateCard::current()) {
             $todo[] = ['Tarifele pentru ofertare (nu există o versiune aprobată; versiunea 1 conține doar exemple)', route('admin.rates.index'), 'rates.manage'];
         }

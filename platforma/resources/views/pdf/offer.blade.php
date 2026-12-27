@@ -114,7 +114,7 @@
     <tr><td>{{ __('Moneda') }}</td><td>{{ $o->currency }}</td></tr>
     <tr><td>{{ __('Termen de livrare') }}</td><td>{{ $o->lead_time ?: '—' }}</td></tr>
     @if ($o->payment_terms)<tr><td>{{ __('Plată') }}</td><td>{{ $o->payment_terms }}</td></tr>@endif
-    <tr><td>{{ __('Valabilitate') }}</td><td>{{ trans_choice('{1} :count zi|[2,*] :count zile', $o->validity_days) }}</td></tr>
+    <tr><td>{{ __('Valabilitate') }}</td><td>{{ trans_choice('{1} :count zi|[2,19] :count zile|[20,*] :count de zile', $o->validity_days) }}</td></tr>
 </table>
 @if ($o->client_notes)<p style="white-space: pre-line">{{ $o->client_notes }}</p>@endif
 <p class="note">{{ __('Prețurile se bazează pe ipotezele de mai sus și pe documentația primită. O modificare a desenului, a materialului sau a volumelor poate schimba oferta.') }}</p>

@@ -28,12 +28,12 @@ return [
         'answers' => [
             'parts' => [
                 'h' => 'Ce repere se pot produce',
-                'body' => "Strunjirea se potrivește pieselor de revoluție: arbori, bucșe, bolțuri, flanșe, piese filetate. Frezarea se potrivește pieselor prismatice: plăci, suporturi, carcase, piese cu buzunare, canale și contururi. Găurirea completează ambele operații, pentru găuri de trecere și găuri filetate.\n\nARGENTO GROUP execută aceste operații atât pentru repere comandate de clienți, cât și pentru componente de ștanțe și matrițe de deformare la rece. Se prelucrează materiale metalice și, la cerere, nemetalice, în serii mici și mari.",
+                'body' => "Strunjirea se folosește pentru piesele de revoluție: arbori, bucșe, bolțuri, flanșe, piese filetate. Frezarea se folosește pentru piesele prismatice: plăci, suporturi, carcase, piese cu buzunare, canale și contururi. Găurirea completează ambele operații, pentru găuri de trecere și găuri filetate.\n\nARGENTO GROUP execută aceste operații atât pentru repere comandate de clienți, cât și pentru componente de ștanțe și matrițe de deformare la rece. Se prelucrează materiale metalice și, la cerere, nemetalice, în serii mici și mari.",
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
                 'body' => 'Piese pentru echipamente și utilaje industriale, componente mecanice pentru ansambluri, piese de schimb executate după o piesă fizică, componente pentru ștanțe și matrițe de deformare la rece.',
-                'note' => 'Operațiile conexe, cum sunt electroeroziunea și zincarea electrolitică, tot în ARGENTO GROUP, se pot discuta în aceeași cerere.',
+                'note' => 'Operațiile conexe executate tot în ARGENTO GROUP, cum sunt electroeroziunea și zincarea electrolitică, se pot discuta în aceeași cerere.',
             ],
             'limits' => [
                 'h' => 'În ce limite',
@@ -44,18 +44,18 @@ return [
                 'h' => 'Cum verificăm piesa',
                 'body' => 'Fiecare reper nou trece prin etape documentate înainte de producția de serie:',
                 'steps' => [
-                    'Analiza desenului și a cerințelor; dacă există doar piesa fizică, pe baza ei se întocmesc desenul tehnic și modelul 3D.',
-                    'Ofertă pe baza greutății nete și brute a piesei finite și a operațiilor necesare.',
+                    'Analiza desenului și a cerințelor; dacă există doar piesa fizică, pe baza ei se întocmesc desenul de execuție și modelul 3D.',
+                    'Ofertă pe baza masei nete și brute a piesei finite și a operațiilor necesare.',
                     'Caiet de sarcini: detaliile și specificațiile tehnice se aprobă împreună cu clientul.',
                     'Lot de probă, măsurat; pe baza lui se stabilesc ultimele detalii.',
-                    'Producție de serie conform caietului de sarcini aprobat și planului de control convenit.',
+                    'Producție de serie conform caietului de sarcini aprobat și a planului de control convenit.',
                 ],
             ],
             'intake' => [
                 'h' => 'Cum intră reperul în analiză',
                 'body' => 'Trimiteți desenul și câteva date de bază. Dacă aveți doar piesa fizică, desenul și modelul 3D se pot întocmi pe baza ei. Dacă nu știți încă procesul potrivit, alegeți „am nevoie de recomandare”: un inginer analizează cererea și revine cu întrebări sau cu o propunere.',
-                'files' => 'Fișiere acceptate: PDF (desen cotat), STEP/STP (model 3D), DXF/DWG (desen 2D). Un desen confidențial poate fi trimis ulterior, după semnarea unui acord de confidențialitate.',
-                'checklist' => ['Material (marcă sau standard)', 'Mărimea lotului și necesarul anual', 'Toleranțe critice și rugozitate', 'Finisaj sau acoperire (de exemplu zincare electrolitică)', 'Termenul dorit'],
+                'files' => 'Fișiere acceptate: PDF (desen de execuție), STEP/STP (model 3D), DXF/DWG (contur 2D). Un desen confidențial poate fi trimis ulterior, după semnarea unui acord de confidențialitate.',
+                'checklist' => ['Material (marcă sau standard)', 'Mărimea lotului și volumul anual', 'Toleranțe critice și rugozitate', 'Finisaj sau acoperire (de exemplu, zincare electrolitică)', 'Termenul de livrare dorit'],
             ],
         ],
     ],

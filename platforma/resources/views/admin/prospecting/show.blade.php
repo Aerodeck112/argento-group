@@ -41,7 +41,7 @@
             <td>@if ($c->email && ! $sup)
                 <form method="post" action="{{ route('admin.prospects.contact.flag', $c) }}" class="btn-row">@csrf
                     <button class="btn btn--sm btn--line" name="reason" value="opozitie" type="submit">Opoziție</button>
-                    <button class="btn btn--sm btn--line" name="reason" value="bounce" type="submit">Bounce</button>
+                    <button class="btn btn--sm btn--line" name="reason" value="bounce" type="submit">Adresă invalidă (bounce)</button>
                 </form>@endif</td>
         </tr>
         @empty

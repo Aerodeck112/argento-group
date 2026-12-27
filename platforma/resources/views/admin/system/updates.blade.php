@@ -4,7 +4,7 @@
 <div class="page-title"><div><h1>Actualizări</h1><p>Versiunea instalată: <strong>{{ config('argento.version') }}</strong>. Se acceptă doar pachete semnate digital de emitentul de încredere.</p></div></div>
 <form class="panel" method="post" action="{{ route('admin.updates.upload') }}" enctype="multipart/form-data">@csrf
     <h2>Încarcă pachet de actualizare</h2>
-    <p class="small muted">Pachetul este verificat (semnătură Ed25519, hash-uri, versiuni, cerințe, căi) înainte de orice modificare. Limita de upload a serverului: {{ $maxUpload }}. Pentru pachete mai mari, urcați fișierul prin cPanel → File Manager în <code>storage/app/private/updates/incoming/</code> și alegeți-l din listă.</p>
+    <p class="small muted">Pachetul este verificat (semnătură Ed25519, hash-uri, versiuni, cerințe, căi) înainte de orice modificare. Limita de încărcare a serverului: {{ $maxUpload }}. Pentru pachete mai mari, încărcați fișierul prin cPanel → File Manager în <code>storage/app/private/updates/incoming/</code> și alegeți-l din listă.</p>
     <div class="filters">
         <div class="field"><label for="package">Fișier .zip</label><input class="input" type="file" id="package" name="package" accept=".zip"></div>
         @if ($incoming)<div class="field"><label for="incoming">sau din dosarul incoming</label><select class="select" id="incoming" name="incoming"><option value="">—</option>@foreach ($incoming as $f)<option>{{ $f }}</option>@endforeach</select></div>@endif

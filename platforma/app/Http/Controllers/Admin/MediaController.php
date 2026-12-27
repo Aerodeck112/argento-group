@@ -57,7 +57,7 @@ class MediaController extends Controller
                 $errors[] = $file->getClientOriginalName().': '.$e->getMessage();
             }
         }
-        $msg = $ok.' imagini încărcate și optimizate (WebP 480–2400 px). Completați textul alternativ.';
+        $msg = 'Imagini încărcate și optimizate (WebP 480–2400 px): '.$ok.'. Completați textul alternativ.';
 
         return back()->with($errors ? 'warning' : 'status', $errors ? $msg.' Erori: '.implode(' | ', $errors) : $msg);
     }

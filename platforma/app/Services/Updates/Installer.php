@@ -145,7 +145,7 @@ class Installer
             }
             Artisan::call('view:clear');
             $this->reloadConfig();
-            $this->log('Cache-urile de configurare, rute și vederi au fost golite.');
+            $this->log('Cache-urile pentru configurare, rute și șabloane au fost golite.');
 
             $migrator = app('migrator');
             $pending = array_diff(array_keys($migrator->getMigrationFiles(database_path('migrations'))), $migrator->getRepository()->getRan());

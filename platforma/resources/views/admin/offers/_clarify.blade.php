@@ -1,6 +1,6 @@
 <form class="panel" method="post" action="{{ route('admin.quotes.clarify', $q) }}">@csrf
     <h2>Cere clarificări</h2>
-    <p class="small muted">Emailul pleacă în limba clientului ({{ strtoupper($q->locale) }}). Întrebările bifate sunt propuse după ce lipsește din cerere{{ isset($o) ? ' și din calcul' : '' }}.</p>
+    <p class="small muted">Emailul pleacă în limba clientului ({{ strtoupper($q->locale) }}). Întrebările bifate sunt propuse în funcție de ce lipsește din cerere{{ isset($o) ? ' și din calcul' : '' }}.</p>
     @foreach (\App\Services\Offers\Clarifications::QUESTIONS as $k => $text)
         <label class="check small"><input type="checkbox" name="questions[]" value="{{ $k }}" @checked(in_array($k, $suggested, true))> <span>{{ $text }}</span></label>
     @endforeach

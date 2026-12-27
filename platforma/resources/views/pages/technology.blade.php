@@ -23,7 +23,7 @@
     // Rândurile tabelului de limite: valoarea apare doar dacă afirmația din registru este aprobată (sau în previzualizarea de staging).
     $capRows = array_filter(array_map(fn ($r) => ['label' => $r[0], 'c' => Claims::show($r[1])], [
         'stantare-progresiva' => [[__('Forța preselor'), 'stantare.prese']],
-        'zincare-electrolitica' => [[__('Gabarit maxim pe dispozitiv'), 'zincare.gabarit'], [__('Încărcare maximă în tambur'), 'zincare.tambur']],
+        'zincare-electrolitica' => [[__('Gabarit maxim la agățat'), 'zincare.gabarit'], [__('Încărcare maximă în tambur'), 'zincare.tambur']],
     ][$tech->key] ?? []), fn ($r) => $r['c']);
     $a = $answers;
     // Galerii cu fotografiile reale din arhiva site-ului vechi (lipsa fișierelor ascunde secțiunea).

@@ -5,7 +5,7 @@
 @if (setting('locales.review_notice') && auth()->user()->can_('content'))
     <div class="panel panel--warn">
         <h2>Traduceri de verificat</h2>
-        <p>Versiunile în germană, engleză și maghiară ale site-ului au fost traduse automat din română. Rugați un vorbitor nativ să verifice textele (mai ales politicile de confidențialitate și cookies) în <a href="{{ route('admin.pages.index', ['locale' => 'de']) }}">Pagini</a>, Servicii, Întrebări frecvente și Capacități tehnice (tab-urile de limbă).</p>
+        <p>Versiunile în germană, engleză și maghiară ale site-ului au fost traduse automat din română. Rugați un vorbitor nativ să verifice textele (mai ales politicile de confidențialitate și cookies) în <a href="{{ route('admin.pages.index', ['locale' => 'de']) }}">Pagini</a>, Servicii, Întrebări frecvente și Capacități tehnice (filele de limbă).</p>
         <p class="small">După verificare, debifați avertismentul în <a href="{{ route('admin.settings.edit', 'languages') }}">Limbi</a>.</p>
     </div>
 @endif

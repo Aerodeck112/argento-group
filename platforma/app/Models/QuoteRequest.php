@@ -56,8 +56,8 @@ class QuoteRequest extends Model
     public const PROCESSES = [
         'nu_stiu' => 'Nu știu – recomandați-mi',
         'stantare_progresiva' => 'Ștanțare progresivă',
-        'proiectare_stante' => 'Proiectare și execuție ștanțe și matrițe',
-        'productie_piese' => 'Producție piese metalice',
+        'proiectare_stante' => 'Proiectare și execuție de ștanțe și matrițe',
+        'productie_piese' => 'Producție de piese metalice',
         'zincare_electrolitica' => 'Zincare electrolitică',
         'prelucrari_cnc' => 'Prelucrări mecanice CNC',
         'electroeroziune' => 'Electroeroziune',

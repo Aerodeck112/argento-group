@@ -26,7 +26,7 @@ class ContentSeeder extends Seeder
     /** Cărțile de vizită digitale ale site-ului vechi (/narcis-pop, /dorin-botog), cu vCard-ul de pe vcard.link. */
     public const CARDS = [
         ['slug' => 'narcis-pop', 'name' => 'Narcis Pop', 'role' => 'Director general', 'vcard' => 'https://vcard.link/card/Dkdt.vcf', 'photo' => 'portret-narcis-pop.jpg'],
-        ['slug' => 'dorin-botog', 'name' => 'Dorin Boțog', 'role' => 'Director vânzări', 'vcard' => 'https://vcard.link/card/Ddyv.vcf', 'photo' => 'portret-dorin-botog.jpg'],
+        ['slug' => 'dorin-botog', 'name' => 'Dorin Boțog', 'role' => 'Director de vânzări', 'vcard' => 'https://vcard.link/card/Ddyv.vcf', 'photo' => 'portret-dorin-botog.jpg'],
     ];
 
     public function run(): void
@@ -50,13 +50,13 @@ class ContentSeeder extends Seeder
     {
         $svc = app(MediaService::class);
         $items = [
-            'stanta-progresiva' => ['Ștanță progresivă deschisă, cu banda de tablă și stațiile de lucru', 'stantare'],
-            'stanta-proiect-3d' => ['Model 3D al unei ștanțe progresive, în proiectare', 'stantare'],
+            'stanta-progresiva' => ['Ștanță progresivă deschisă, cu banda de tablă și posturile de lucru', 'stantare'],
+            'stanta-proiect-3d' => ['Model 3D al unei ștanțe progresive, în faza de proiectare', 'stantare'],
             'hala-prese' => ['Hala de prese pentru ștanțare', 'stantare'],
             'rulou-tabla' => ['Rulou de tablă pregătit pentru alimentarea presei', 'stantare'],
             'piese-perforate' => ['Piese metalice perforate, obținute prin ștanțare', 'stantare'],
             'linia-zincare-bai' => ['Băile liniei de zincare electrolitică ARGENTO GROUP', 'zincare'],
-            'centrifuge-top-coating' => ['Centrifuge pentru top coating la piese mici', 'zincare'],
+            'centrifuge-top-coating' => ['Centrifuge pentru etanșarea (top coat) pieselor mici', 'zincare'],
             'laborator-chimic' => ['Laboratorul chimic al liniei de zincare', 'zincare'],
             'logo-argento-alb' => ['ARGENTO GROUP', 'identitate'],  // logo-ul website 8 (alb, pentru fundal închis)
             'logo-fepo' => ['FEPO', 'identitate'],
@@ -94,7 +94,7 @@ class ContentSeeder extends Seeder
             'company.cui' => 'RO14953210',
             'company.reg_com' => 'J26/846/2002',
             'company.legal_address' => 'Str. Mureșului nr. 1/A, sat Nazna, com. Sâncraiu de Mureș, jud. Mureș, 547526',
-            'company.tagline' => 'Componente metalice: proiectare ștanțe, ștanțare progresivă, prelucrări și zincare electrolitică',
+            'company.tagline' => 'Componente metalice: proiectare de ștanțe, ștanțare progresivă, prelucrări mecanice și zincare electrolitică',
             'company.street' => 'Str. Barajului nr. 3',
             'company.city' => 'Târgu Mureș',
             'company.county' => 'Mureș',
@@ -123,7 +123,7 @@ class ContentSeeder extends Seeder
             'social.linkedin' => 'https://www.linkedin.com/company/argento-group-romania',
             'cards.people' => self::CARDS,
             'seo.site_name' => 'ARGENTO GROUP',
-            'seo.default_description' => 'Componente metalice de la desen la serie: proiectare ștanțe, ștanțare progresivă, prelucrări mecanice și zincare electrolitică. Trimiteți desenul pentru analiză tehnică.',
+            'seo.default_description' => 'Componente metalice, de la desen la serie: proiectare ștanțe, ștanțare progresivă, prelucrări mecanice și zincare electrolitică. Trimiteți desenul pentru analiză tehnică.',
             'seo.default_og_image_id' => $this->mid('stanta-progresiva'),
             'notifications.recipients' => ['contact@argentometal.ro'],
             'locales.enabled' => array_keys(Locales::all()),

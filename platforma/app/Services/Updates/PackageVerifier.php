@@ -110,7 +110,7 @@ class PackageVerifier
                     throw new RuntimeException('Hash invalid în manifest pentru '.$path);
                 }
                 if (! isset($entries['files/'.$path])) {
-                    throw new RuntimeException('Fișier declarat dar absent din pachet: '.$path);
+                    throw new RuntimeException('Fișier declarat, dar absent din pachet: '.$path);
                 }
                 $stream = $zip->getStream('files/'.$path);
                 $ctx = hash_init('sha256');

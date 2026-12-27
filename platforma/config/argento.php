@@ -2,7 +2,7 @@
 
 return [
     // Application version. Bumped by every signed update package.
-    'version' => '0.2.3',
+    'version' => '0.2.4',
 
     'default_locale' => 'ro',
 

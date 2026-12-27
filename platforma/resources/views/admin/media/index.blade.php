@@ -1,7 +1,7 @@
 @extends('admin.layout')
 @section('title', 'Bibliotecă media')
 @section('content')
-<div class="page-title"><div><h1>Bibliotecă media</h1><p>Imaginile sunt reencodate (fără metadate), redimensionate la max. 2560 px și convertite în WebP pentru încărcare rapidă.</p></div></div>
+<div class="page-title"><div><h1>Bibliotecă media</h1><p>Imaginile sunt recodificate (fără metadate), redimensionate la max. 2560 px și convertite în WebP pentru încărcare rapidă.</p></div></div>
 @if ($missingAlt)<div class="alert alert--warn">{{ $missingAlt }} imagini nu au text alternativ. Textul alternativ descrie imaginea pentru cititoarele de ecran și pentru Google.</div>@endif
 <form class="panel" method="post" action="{{ route('admin.media.store') }}" enctype="multipart/form-data">
     @csrf

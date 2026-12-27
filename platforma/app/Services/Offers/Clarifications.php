@@ -13,7 +13,7 @@ use App\Models\QuoteRequest;
 class Clarifications
 {
     public const QUESTIONS = [
-        'material' => 'Ce material folosiți, cu standardul lui (de exemplu DC01, S235JR, inox 1.4301)?',
+        'material' => 'Ce material folosiți (marca și standardul, de exemplu DC01, S235JR, inox 1.4301)?',
         'thickness' => 'Ce grosime are tabla sau ce dimensiune are semifabricatul?',
         'annual_volume' => 'Care este volumul anual estimat, în bucăți?',
         'lot_size' => 'Ce mărime are un lot de livrare și cât de des comandați?',

@@ -30,12 +30,12 @@ return [
         'nav' => 'Piese metalice în serie',
         'title' => 'Producție de piese metalice în serie, după desen sau mostră',
         'lead' => 'Piese ștanțate, îndoite, ambutisate și prelucrate prin așchiere, livrate ca repere finite. Pornim de la desenul tehnic sau de la o piesă fizică, iar înainte de serie se execută un lot de probă.',
-        'meta_title' => 'Producție piese metalice în serie | ARGENTO GROUP',
+        'meta_title' => 'Producție de piese metalice în serie | ARGENTO GROUP',
         'meta_description' => 'Piese metalice ștanțate, îndoite, ambutisate și prelucrate, în serie, după desen sau mostră. Lot de probă înainte de serie. Trimiteți desenul pentru analiză.',
         'answers' => [
             'parts' => [
                 'h' => 'Ce repere se pot produce',
-                'body' => "Piese metalice în serie, livrate ca repere finite: piese ștanțate și îndoite din tablă, piese ambutisate (cu cavitate, obținute prin deformarea la rece a tablei subțiri) și piese prelucrate prin așchiere. Punctul de plecare poate fi desenul tehnic sau o piesă fizică: dacă nu există desen, desenele tehnice și modelul 3D se întocmesc după piesă.\n\nProducția de serie se execută în ARGENTO GROUP. Tot aici se proiectează și se execută ștanțele și matrițele de deformare la rece; lucrează pe presă și nu sunt matrițe de injecție sau de turnare. Zincarea electrolitică, dacă finisajul o cere, se face tot în cadrul ARGENTO GROUP.\n\nUnde reperul o cere, ștanțarea se completează cu debitare, îndoire și sudare, inclusiv sudură robotizată.",
+                'body' => "Piese metalice în serie, livrate ca repere finite: piese ștanțate și îndoite din tablă, piese ambutisate (cu cavitate, obținute prin deformarea la rece a tablei subțiri) și piese prelucrate prin așchiere. Punctul de plecare poate fi desenul tehnic sau o piesă fizică: dacă nu există desen, desenele tehnice și modelul 3D se întocmesc după piesă.\n\nProducția de serie se execută în cadrul ARGENTO GROUP. Tot aici se proiectează și se execută ștanțele și matrițele de deformare la rece; acestea lucrează pe presă și nu sunt matrițe de injecție sau de turnare. Zincarea electrolitică, dacă finisajul o cere, se face tot în cadrul ARGENTO GROUP.\n\nUnde reperul o cere, ștanțarea se completează cu debitare, îndoire și sudare, inclusiv sudare robotizată.",
             ],
             'applications' => [
                 'h' => 'Pentru ce aplicații',
@@ -44,7 +44,7 @@ return [
             ],
             'limits' => [
                 'h' => 'În ce limite',
-                'body' => 'Fezabilitatea depinde de geometria piesei (formă, raze, adâncimea ambutisării, poziția găurilor), de material și grosime, de volumul anual și mărimea lotului și de finisajul cerut. La piesele ștanțate, costul ștanței se împarte la volumul seriei, de aceea volumul anual contează în ofertă. Valorile-limită (gabarit, grosimi, toleranțe) se publică aici doar după confirmarea lor de către tehnolog. Până atunci, fiecare cerere primește un răspuns tehnic individual.',
+                'body' => 'Fezabilitatea depinde de geometria piesei (formă, raze, adâncimea ambutisării, poziția găurilor), de material și grosime, de volumul anual și de mărimea lotului, precum și de finisajul cerut. La piesele ștanțate, costul ștanței se împarte la volumul seriei; de aceea, volumul anual contează în ofertă. Valorile-limită (gabarit, grosimi, toleranțe) se publică aici doar după confirmarea lor de către tehnolog. Până atunci, fiecare cerere primește un răspuns tehnic individual.',
                 'pending' => 'Valorile tehnice sunt în curs de validare.',
             ],
             'verification' => [
@@ -61,8 +61,8 @@ return [
             'intake' => [
                 'h' => 'Cum intră reperul în analiză',
                 'body' => 'Trimiteți desenul sau descrieți piesa fizică pe care o aveți, împreună cu câteva date de bază. Dacă nu știți încă procesul potrivit, alegeți „am nevoie de recomandare”: un inginer analizează cererea și revine cu întrebări sau cu o propunere.',
-                'files' => 'Fișiere acceptate: PDF (desen cotat), STEP/STP (model 3D), DXF/DWG. Un desen confidențial poate fi trimis ulterior, după semnarea unui acord de confidențialitate. Dacă nu aveți desen, punctul de plecare poate fi o piesă fizică (mostră).',
-                'checklist' => ['Desen sau piesă fizică (mostră)', 'Material și grosime', 'Volum anual și mărimea lotului', 'Toleranțe critice', 'Finisaj (de exemplu zincare electrolitică)', 'Termenul dorit'],
+                'files' => 'Fișiere acceptate: PDF (desen de execuție), STEP/STP (model 3D), DXF/DWG (contur 2D). Un desen confidențial poate fi trimis ulterior, după semnarea unui acord de confidențialitate. Dacă nu aveți desen, punctul de plecare poate fi o piesă fizică (mostră).',
+                'checklist' => ['Desen sau piesă fizică (mostră)', 'Material și grosime', 'Volum anual și mărimea lotului', 'Toleranțe critice', 'Finisaj (de exemplu, zincare electrolitică)', 'Termenul de livrare dorit'],
             ],
         ],
     ],

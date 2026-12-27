@@ -38,7 +38,7 @@ Arhiva `argento-group-X.Y.Z-actualizare-cpanel.zip` se face cu `php tools/releas
    - regenerează cache-urile;
    - scrie actualizarea în Istoric.
 
-Site-ul răspunde normal și între dezarhivare și finalizare. Rutele noi (de exemplu cea a conectorului VITIM) funcționează după finalizare.
+Site-ul răspunde normal și între dezarhivare și finalizare. În 0.2.4, migrarea corecturii de texte (`docs/CORECTURA-TEXTE-RO.md`) rulează tot la finalizare, după backup. Rutele noi (de exemplu cea a conectorului VITIM) funcționează după finalizare.
 
 ## Instalarea (Administrare → Actualizări)
 
@@ -124,7 +124,7 @@ php tools/release/release.php verify dist/argento-group-update-1.1.0.zip
 ```
 
 Reguli:
-- Păstrați lista de fișiere a fiecărei versiuni publicate: din ea se calculează fișierele de șters la următoarea actualizare. Listele se păstrează în depozit, în `tools/release/versiuni/files-<versiune>.json`, pentru că `dist/` nu intră în git. La următoarea actualizare: `--previous=tools/release/versiuni/files-0.2.3.json`.
+- Păstrați lista de fișiere a fiecărei versiuni publicate: din ea se calculează fișierele de șters la următoarea actualizare. Listele se păstrează în depozit, în `tools/release/versiuni/files-<versiune>.json`, pentru că `dist/` nu intră în git. La următoarea actualizare: `--previous=tools/release/versiuni/files-0.2.4.json`.
 - Migrațiile noi se adaugă în `platforma/database/migrations/` și nu se modifică după publicare.
 - Cheia privată se păstrează offline: manager de parole, stick criptat. Dacă este compromisă, publicați imediat o actualizare semnată care înlocuiește cheia publică.
 

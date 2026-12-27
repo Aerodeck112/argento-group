@@ -164,11 +164,11 @@ class EditorialSeeder extends Seeder
         $rows = [
             ['produs.papuci.catalog', 'Papucii de reazem ARGENTO: seriile, codurile de articol, cotele și găurile de fixare din catalog.', $pdf.'; pagina veche /papuc-de-reazem-sarcini-grele', 'aprobat',
                 'Aprobare globală la decizia beneficiarului (08.12.2026); de verificat ulterior față de desenele de execuție.'],
-            ['produs.papuci.ce', 'Papucii de reazem ARGENTO poartă marcaj CE.', $pdf, 'nevalidat',
-                'Pentru elemente de prindere în construcții, marcajul CE cere o evaluare tehnică europeană (ETA) și o declarație de performanță. Catalogul spune că ETA nu era finalizat. De aprobat doar cu documentele.'],
+            ['produs.papuci.ce', 'Papucii de reazem ARGENTO poartă marcajul CE.', $pdf, 'nevalidat',
+                'Pentru elemente de prindere în construcții, marcajul CE cere o evaluare tehnică europeană (ETA) și o declarație de performanță. Catalogul spune că evaluarea ETA nu era finalizată. De aprobat doar cu documentele.'],
             ['produs.papuci.eta', 'Pentru piața germană, papucii de reazem ARGENTO au evaluare tehnică europeană (ETA).', $pdf, 'nevalidat',
-                'Catalogul vorbește despre un ETA în curs de finalizare. De aprobat doar cu numărul ETA și organismul emitent.'],
-            ['produs.papuci.test-coroziune', 'Test comparativ de coroziune: produsul ARGENTO după 120 și 432 de ore față de un produs concurent după 120 și 336 de ore.', $pdf, 'nevalidat',
+                'Catalogul vorbește despre o evaluare ETA în curs de finalizare. De aprobat doar cu numărul ETA și organismul emitent.'],
+            ['produs.papuci.test-coroziune', 'Încercare comparativă la coroziune: produsul ARGENTO după 120 și 432 de ore față de un produs concurent după 120 și 336 de ore.', $pdf, 'nevalidat',
                 'Publicitate comparativă: necesită raportul de încercare (standard, laborator, condiții) înainte de publicare.'],
         ];
         foreach ($rows as [$key, $statement, $source, $status, $notes]) {

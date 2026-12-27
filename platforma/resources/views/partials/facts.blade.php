@@ -2,10 +2,10 @@
 @php
     use App\Support\Claims;
     $facts = array_values(array_filter([
-        ($c = Claims::show('grup.vechime')) ? ['v' => __('Peste :n ani', ['n' => $c['claim']->value]), 'l' => __('de experiență în ștanțare și componente metalice'), 'p' => $c['pending']] : null,
+        ($c = Claims::show('grup.vechime')) ? ['v' => __('Peste :n de ani', ['n' => $c['claim']->value]), 'l' => __('de experiență în ștanțare și componente metalice'), 'p' => $c['pending']] : null,
         ($c = Claims::show('stantare.prese')) ? ['v' => $c['claim']->value.' '.$c['claim']->unit, 'l' => __('prese pentru ștanțare progresivă'), 'p' => $c['pending']] : null,
         ($c = Claims::show('grup.iso')) ? ['v' => 'ISO 9001 · 14001 · 45001', 'l' => __('sisteme de management certificate la Grup Simex'), 'p' => $c['pending']] : null,
-        ($c = Claims::show('zincare.gabarit')) ? ['v' => $c['claim']->value.' '.$c['claim']->unit, 'l' => __('gabarit maxim la zincare pe dispozitiv'), 'p' => $c['pending']] : null,
+        ($c = Claims::show('zincare.gabarit')) ? ['v' => $c['claim']->value.' '.$c['claim']->unit, 'l' => __('gabarit maxim la zincarea pe dispozitive de agățare'), 'p' => $c['pending']] : null,
     ]));
 @endphp
 @if ($facts)

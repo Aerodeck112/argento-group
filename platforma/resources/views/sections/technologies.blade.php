@@ -15,7 +15,7 @@
             @endforeach
             @foreach ($all->diff($published) as $t)
                 <li class="tech">
-                    <a href="{{ $quote }}?proces={{ $t->process }}#formular"><span class="tech__t">{{ __(\App\Models\QuoteRequest::PROCESSES[$t->process] ?? $t->key) }}</span><span class="tech__d">{{ __('Trimiteți cererea; pagina tehnologică este în pregătire.') }}</span><span class="tech__go" aria-hidden="true">→</span></a>
+                    <a href="{{ $quote }}?proces={{ $t->process }}#formular"><span class="tech__t">{{ __(\App\Models\QuoteRequest::PROCESSES[$t->process] ?? $t->key) }}</span><span class="tech__d">{{ __('Trimiteți cererea; pagina acestei tehnologii este în pregătire.') }}</span><span class="tech__go" aria-hidden="true">→</span></a>
                 </li>
             @endforeach
         </ul>

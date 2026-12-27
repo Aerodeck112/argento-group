@@ -5,7 +5,7 @@
 <body><main>
 <h1>ARGENTO GROUP</h1>
 @if ($done)
-    <p>{{ __('Adresa :email a fost exclusă. Nu veți mai primi mesaje de la noi.', ['email' => $email]) }}</p>
+    <p>{{ __('Adresa :email a fost eliminată din lista de corespondență. Nu veți mai primi mesaje de la noi.', ['email' => $email]) }}</p>
 @else
     <p>{{ __('Confirmați că nu mai doriți mesaje de la ARGENTO GROUP la adresa :email.', ['email' => $email]) }}</p>
     <form method="post" action="{{ $action }}"><button type="submit">{{ __('Confirm dezabonarea') }}</button></form>

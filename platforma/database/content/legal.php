@@ -18,20 +18,20 @@ return [
         'privacy' => <<<'MD'
 Ultima actualizare: 8 decembrie 2026.
 
-Această politică explică ce date personale prelucrăm când folosiți site-ul ARGENTO GROUP, de ce le prelucrăm, cât timp le păstrăm și ce drepturi aveți.
+Această politică explică ce date cu caracter personal prelucrăm când folosiți site-ul ARGENTO GROUP, de ce le prelucrăm, cât timp le păstrăm și ce drepturi aveți conform Regulamentului (UE) 2016/679 („GDPR”).
 
 ## Cine este operatorul
 
 Operatorul datelor este {{company}}, cu sediul social la adresa {{legal_address}}, România. ARGENTO GROUP este marca sub care GRUP SIMEX SRL prezintă, împreună cu FEPO și ELGAROM, serviciile grupului.
 
-Pentru orice întrebare despre datele personale ne puteți scrie la {{dpo}}. Pentru cereri comerciale folosiți {{email}}.
+Pentru orice întrebare despre datele cu caracter personal, ne puteți scrie la {{dpo}}. Pentru cereri comerciale, folosiți {{email}}.
 
 ## Ce date prelucrăm
 
 - **Cereri de ofertă și mesaje:** nume, companie, email, telefon, țara de livrare, limba site-ului, descrierea reperului, datele tehnice completate și fișierele încărcate (desene, modele 3D, fotografii).
-- **Corespondența ulterioară:** mesajele schimbate cu inginerii și cu vânzările despre cererea dumneavoastră.
+- **Corespondența ulterioară:** mesajele schimbate cu inginerii și cu departamentul de vânzări despre cererea dumneavoastră.
 - **Date tehnice:** adresa IP, păstrată doar sub formă pseudonimizată (amprentă criptografică) pentru protecția împotriva abuzurilor, și tipul browserului.
-- **Statistici și marketing:** numai dacă vă dați acordul în bannerul de cookies (vezi Politica de cookies).
+- **Statistici și marketing:** numai dacă vă exprimați acordul în bannerul privind cookie-urile (vezi Politica de cookies).
 - **Asistentul virtual:** dacă asistentul este afișat pe site și îl folosiți, mesajele scrise acolo.
 
 Nu vă cerem date sensibile. Vă rugăm să nu le includeți în mesaje sau fișiere.
@@ -45,9 +45,9 @@ Nu vă cerem date sensibile. Vă rugăm să nu le includeți în mesaje sau fiș
 | Documente contabile și fiscale | Obligație legală (art. 6 alin. (1) lit. c GDPR) |
 | Securitatea site-ului și prevenirea abuzurilor | Interes legitim (art. 6 alin. (1) lit. f GDPR) |
 | Statistici de utilizare și măsurarea campaniilor | Consimțământ (art. 6 alin. (1) lit. a GDPR) |
-| Informări comerciale ocazionale | Consimțământ, bifat separat în formular (art. 6 alin. (1) lit. a GDPR) |
+| Informări comerciale ocazionale | Consimțământ, exprimat printr-o bifă separată în formular (art. 6 alin. (1) lit. a GDPR) |
 
-Nu luăm decizii automate cu efect juridic asupra dumneavoastră și nu facem profilare.
+Nu luăm decizii automatizate care produc efecte juridice asupra dumneavoastră și nu creăm profiluri (profilare).
 
 ## Desenele și fișierele tehnice
 
@@ -55,17 +55,17 @@ Desenele, modelele 3D și celelalte fișiere sunt păstrate pe serverul nostru, 
 
 ## Cui transmitem datele
 
-- **Companiile din grup:** cererea ajunge la compania care execută procesul cerut (GRUP SIMEX SRL, FEPO sau ELGAROM). Dacă reperul are nevoie de mai multe procese, de exemplu ștanțare și zincare, cererea este văzută și de celelalte companii implicate, numai pentru partea lor.
-- **Furnizorii noștri:** găzduirea site-ului și a bazei de date, serviciul de email. Aceștia prelucrează datele numai la instrucțiunile noastre, pe bază de contract.
-- **Google** (Google Ireland Limited), numai dacă acceptați cookie-urile de statistică sau marketing.
+- **Companiile din grup:** cererea ajunge la compania care execută procesul cerut (GRUP SIMEX SRL, FEPO sau ELGAROM). Dacă reperul necesită mai multe procese, de exemplu ștanțare și zincare, cererea este accesibilă și celorlalte companii implicate, numai pentru partea care le revine.
+- **Furnizorii noștri:** furnizorul de găzduire a site-ului și a bazei de date și furnizorul serviciului de email. Aceștia acționează ca persoane împuternicite: prelucrează datele numai conform instrucțiunilor noastre, pe bază de contract.
+- **Google** (Google Ireland Limited), numai dacă acceptați cookie-urile de statistică sau de marketing.
 - **Anthropic** (furnizorul modelului de limbaj), numai dacă asistentul virtual este activ și îl folosiți.
-- **Autorități**, numai când legea ne obligă.
+- **Autoritățile publice**, numai când legea ne obligă.
 
-Nu vindem date personale.
+Nu vindem date cu caracter personal.
 
 ## Transferuri în afara Spațiului Economic European
 
-Google și Anthropic pot prelucra date în Statele Unite. Transferurile se fac pe baza cadrului UE–SUA privind protecția datelor (Data Privacy Framework), acolo unde furnizorul este certificat, sau a clauzelor contractuale standard aprobate de Comisia Europeană. Fără acordul dumneavoastră pentru cookie-uri și fără folosirea asistentului, datele nu părăsesc Spațiul Economic European prin acest site.
+Google și Anthropic pot prelucra date în Statele Unite ale Americii. Transferurile au loc pe baza cadrului UE–SUA privind confidențialitatea datelor (Data Privacy Framework), acolo unde furnizorul este certificat, sau pe baza clauzelor contractuale standard adoptate de Comisia Europeană. Fără acordul dumneavoastră pentru cookie-uri și fără folosirea asistentului, datele nu părăsesc Spațiul Economic European prin acest site.
 
 ## Cât timp păstrăm datele
 
@@ -74,20 +74,20 @@ Google și Anthropic pot prelucra date în Statele Unite. Transferurile se fac p
 - **Fișierele încărcate într-un formular netrimis:** se șterg automat după 24 de ore.
 - **Jurnalul de securitate:** 365 de zile.
 - **Conversațiile cu asistentul virtual:** 30 de zile.
-- **Acordul pentru informări comerciale:** până când vă retrageți acordul.
-- **Copiile de siguranță:** se înlocuiesc prin rotație; o dată ștearsă din baza principală, o informație dispare și din copii la următoarele cicluri.
+- **Consimțământul pentru informări comerciale:** până la retragerea lui.
+- **Copiile de siguranță:** se înlocuiesc prin rotație; odată ștearsă din baza principală, o informație dispare și din copii după următoarele cicluri de rotație.
 
 ## Drepturile dumneavoastră
 
-Aveți dreptul de acces, de rectificare, de ștergere, de restricționare a prelucrării, la portabilitatea datelor și de opoziție față de prelucrarea bazată pe interes legitim. Vă puteți retrage oricând consimțământul, fără să fie afectată prelucrarea făcută înainte.
+Aveți dreptul de acces, dreptul la rectificare, la ștergerea datelor, la restricționarea prelucrării și la portabilitatea datelor, precum și dreptul de a vă opune prelucrării bazate pe interes legitim. Vă puteți retrage oricând consimțământul, fără a afecta legalitatea prelucrării efectuate înainte de retragere.
 
-Scrieți-ne la {{dpo}}. Răspundem în cel mult o lună. Pentru a vă proteja datele, s-ar putea să vă cerem să confirmați că cererea vine de la dumneavoastră.
+Scrieți-ne la {{dpo}}. Răspundem în cel mult o lună. Pentru a vă proteja datele, este posibil să vă cerem să confirmați că cererea vine de la dumneavoastră.
 
-Puteți depune plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, sau la autoritatea de protecție a datelor din statul în care locuiți ori lucrați.
+Puteți depune plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP), B-dul G-ral. Gheorghe Magheru nr. 28–30, sector 1, București, www.dataprotection.ro, sau la autoritatea de supraveghere din statul membru în care locuiți ori lucrați.
 
 ## Securitate
 
-Folosim conexiune criptată (HTTPS), acces pe roluri cu autentificare în doi pași pentru echipă, fișiere stocate în afara zonei publice, jurnal de acces și copii de siguranță criptate.
+Folosim conexiuni criptate (HTTPS), acces bazat pe roluri și autentificare în doi pași pentru echipă, stocarea fișierelor în afara zonei publice, jurnale de acces și copii de siguranță criptate.
 
 ## Modificări
 
@@ -96,11 +96,11 @@ MD,
         'cookies' => <<<'MD'
 Ultima actualizare: 8 decembrie 2026.
 
-Cookie-urile sunt fișiere mici salvate de browser. Site-ul ARGENTO GROUP folosește cookie-uri strict necesare și, numai cu acordul dumneavoastră, cookie-uri de statistică și de marketing. Operatorul este {{company}}.
+Cookie-urile sunt fișiere de mici dimensiuni pe care browserul le salvează pe dispozitivul dumneavoastră. Site-ul ARGENTO GROUP folosește cookie-uri strict necesare și, numai cu acordul dumneavoastră, cookie-uri de statistică și de marketing. Operatorul este {{company}}.
 
 ## Cookie-uri strict necesare
 
-Fără ele site-ul nu poate funcționa, de aceea nu cer acord.
+Fără ele, site-ul nu poate funcționa; de aceea, nu necesită acordul dumneavoastră.
 
 | Nume | Rol | Durată |
 |---|---|---|
@@ -108,11 +108,11 @@ Fără ele site-ul nu poate funcționa, de aceea nu cer acord.
 | XSRF-TOKEN | Protecția formularelor împotriva cererilor falsificate | 2 ore |
 | arg_consent | Alegerea dumneavoastră privind cookie-urile | 180 de zile |
 
-Site-ul mai folosește memoria temporară a browserului (sessionStorage) pentru a păstra ciorna formularului de cerere cât timp fila este deschisă. Ea se șterge la închiderea filei și nu este trimisă la server.
+Site-ul folosește și spațiul de stocare temporară al browserului (sessionStorage), pentru a păstra ciorna formularului de cerere cât timp fila este deschisă. Ciorna se șterge la închiderea filei și nu este trimisă către server.
 
 ## Cookie-uri de statistică (opționale)
 
-Dacă le acceptați, Google Analytics 4 ne arată cum este folosit site-ul: paginile vizitate, pașii formularului, tipul dispozitivului. Nu trimitem către Google numele, emailul sau conținutul cererii.
+Dacă le acceptați, Google Analytics 4 ne arată cum este folosit site-ul: paginile vizitate, pașii formularului, tipul dispozitivului. Nu trimitem către Google numele, adresa de email sau conținutul cererii.
 
 | Nume | Furnizor | Durată |
 |---|---|---|
@@ -120,7 +120,7 @@ Dacă le acceptați, Google Analytics 4 ne arată cum este folosit site-ul: pagi
 
 ## Cookie-uri de marketing (opționale)
 
-Dacă le acceptați, Google Ads măsoară dacă o campanie a adus o cerere.
+Dacă le acceptați, Google Ads măsoară dacă o campanie a generat o cerere.
 
 | Nume | Furnizor | Durată |
 |---|---|---|
@@ -130,7 +130,7 @@ Dacă le acceptați, Google Ads măsoară dacă o campanie a adus o cerere.
 
 Folosiți linkul „Preferințe cookies” din subsolul fiecărei pagini. Dacă retrageți acordul, ștergem cookie-urile Google de pe acest domeniu. Le puteți șterge oricând și din setările browserului.
 
-Pentru prelucrarea datelor în general, consultați Politica de confidențialitate sau scrieți-ne la {{dpo}}.
+Pentru informații generale despre prelucrarea datelor, consultați Politica de confidențialitate sau scrieți-ne la {{dpo}}.
 MD,
     ],
     'en' => [

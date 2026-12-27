@@ -25,7 +25,7 @@ return [
                 'intro' => 'Nu pornim de la utilaj, ci de la piesă. Trei întrebări decid traseul:',
                 'items' => [
                     ['title' => 'Cât de mare este seria?', 'text' => 'Volumul anual și durata proiectului arată dacă merită o ștanță dedicată sau dacă piesa se face mai ieftin fără ștanță.'],
-                    ['title' => 'Ce formă are piesa?', 'text' => 'Îndoirile, ambutisările, nervurile și găurile dese se fac eficient în aceeași ștanță progresivă. Formele de revoluție și cavitățile precise merg la prelucrări prin așchiere sau electroeroziune.'],
+                    ['title' => 'Ce formă are piesa?', 'text' => 'Îndoirile, ambutisările, nervurile și găurile dese se fac eficient în aceeași ștanță progresivă. Formele de revoluție și cavitățile precise se execută prin așchiere sau prin electroeroziune.'],
                     ['title' => 'Unde lucrează piesa?', 'text' => 'Mediul de utilizare decide finisajul. Zincarea se planifică de la început: gabaritul, modul de agățare și scurgerea soluției depind de geometrie.'],
                 ],
             ]],
@@ -54,7 +54,7 @@ return [
                 'items' => [
                     ['company' => 'fepo', 'title' => 'Proiectează și produce ștanța', 'text' => 'Dispunerea piesei în bandă, construcția ștanței, proba și corecțiile, pentru fiecare reper nou.'],
                     ['company' => 'grup-simex', 'title' => 'Ștanțează și prelucrează', 'text' => 'Ștanțare progresivă în serie, strunjire, frezare și electroeroziune.'],
-                    ['company' => 'elgarom', 'title' => 'Zincuiește', 'text' => 'Zincare electrolitică slab acidă, pe dispozitive sau în tamburi, cu pasivare.'],
+                    ['company' => 'elgarom', 'title' => 'Zincuiește', 'text' => 'Zincare electrolitică slab acidă, pe dispozitive de agățare sau în tamburi, cu pasivare.'],
                 ],
                 'note' => 'Piesa finită ajunge la dumneavoastră.',
             ]],
@@ -72,8 +72,8 @@ return [
                 'intro' => 'Credem că produsele și serviciile de calitate pot fi realizate doar de oameni de calitate.',
                 'items' => [
                     ['title' => 'Narcis Pop', 'text' => 'Director general', 'image' => 'portret-narcis-pop.jpg'],
-                    ['title' => 'Horațiu Abrudan', 'text' => 'Director tehnic producție', 'image' => 'portret-horatiu-abrudan.jpg'],
-                    ['title' => 'Dorin Boțog', 'text' => 'Director vânzări', 'image' => 'portret-dorin-botog.jpg'],
+                    ['title' => 'Horațiu Abrudan', 'text' => 'Director tehnic de producție', 'image' => 'portret-horatiu-abrudan.jpg'],
+                    ['title' => 'Dorin Boțog', 'text' => 'Director de vânzări', 'image' => 'portret-dorin-botog.jpg'],
                 ],
             ]],
             ['features', [
@@ -159,12 +159,12 @@ return [
         'nav' => 'ELGAROM',
         'lead' => 'Linia de zincare electrolitică a ARGENTO GROUP, în Târgu Mureș.',
         'meta_title' => 'ELGAROM: zincare electrolitică, Târgu Mureș | ARGENTO GROUP',
-        'meta_description' => 'ELGAROM, compania de zincare a ARGENTO GROUP: zincare electrolitică slab acidă pe dispozitive și în tamburi, pasivare și laborator chimic, în Târgu Mureș.',
+        'meta_description' => 'ELGAROM, compania de zincare a ARGENTO GROUP: zincare electrolitică slab acidă la agățat și în tamburi, pasivare și laborator chimic, în Târgu Mureș.',
         'sections' => [
             ['company', [
                 'heading' => '',
                 'company' => 'elgarom',
-                'body' => "ELGAROM operează linia de zincare electrolitică a grupului. Procesul este slab acid: piesele mari sau sensibile la lovire se zincă pe dispozitive (agățate), iar piesele mici, în vrac, în tamburi. Urmează pasivarea și, pentru piesele mici, la cerere, top coating-ul. Băile se analizează în laboratorul chimic al liniei.\n\nZincarea se poate comanda și separat, pentru piese produse în altă parte: o cerere doar pentru zincare ajunge direct la ELGAROM și nu presupune comandarea piesei.\n\nLinia a fost proiectată și construită împreună cu parteneri europeni. Apele de spălare se tratează înainte de deversare, pentru a extrage elementele chimice dăunătoare mediului.",
+                'body' => "ELGAROM operează linia de zincare electrolitică a grupului. Procesul este slab acid: piesele mari sau sensibile la lovire se zincuiesc pe dispozitive de agățare, iar piesele mici, în vrac, în tamburi. Urmează pasivarea și, pentru piesele mici, la cerere, etanșarea (top coat). Băile se analizează în laboratorul chimic al liniei.\n\nZincarea se poate comanda și separat, pentru piese produse în altă parte: o cerere doar pentru zincare ajunge direct la ELGAROM și nu presupune comandarea piesei.\n\nLinia a fost proiectată și construită împreună cu parteneri europeni. Apele de spălare se tratează înainte de deversare, pentru a extrage elementele chimice dăunătoare mediului.",
             ]],
             ['cta', [
                 'heading' => 'Aveți piese de zincat?',
@@ -190,7 +190,7 @@ return [
                 'intro' => 'Valorile apar doar după aprobarea lor în registru. Pentru o piesă la limită, trimiteți desenul: confirmăm pe utilajul concret.',
                 'items' => [
                     ['label' => 'Forța preselor pentru ștanțare progresivă', 'claim' => 'stantare.prese'],
-                    ['label' => 'Gabarit maxim la zincare pe dispozitiv (L × l × h)', 'claim' => 'zincare.gabarit'],
+                    ['label' => 'Gabarit maxim la zincarea pe dispozitive de agățare (L × l × h)', 'claim' => 'zincare.gabarit'],
                     ['label' => 'Încărcare maximă în tambur', 'claim' => 'zincare.tambur'],
                 ],
             ]],
@@ -220,7 +220,7 @@ return [
         'nav' => 'Piese',
         'lead' => 'Produse proprii din tablă zincată și piese fabricate la comandă, după desenul dumneavoastră.',
         'meta_title' => 'Piese metalice și aplicații | ARGENTO GROUP',
-        'meta_description' => 'Papuci de reazem și colțare din tablă zincată, plus piese la comandă: ștanțate, îndoite, ambutisate, prelucrate CNC și zincate electrolitic.',
+        'meta_description' => 'Papuci de reazem și colțare din tablă zincată, precum și piese la comandă: ștanțate, îndoite, ambutisate, prelucrate CNC și zincate electrolitic.',
         'sections' => [
             ['cards', [
                 'heading' => 'Produse din catalog',
@@ -258,7 +258,7 @@ return [
         'template' => 'standard',
         'title' => 'Papuci de reazem',
         'nav' => 'Papuci de reazem',
-        'lead' => 'Suporturi în formă de U din tablă de oțel zincată electrolitic, pentru fixarea stâlpilor și grinzilor din lemn. Cinci serii, cu sau fără tijă, în grosimi de 4 și 5 mm.',
+        'lead' => 'Suporturi în formă de U din tablă de oțel zincată electrolitic, pentru fixarea stâlpilor și a grinzilor din lemn. Cinci serii, cu sau fără tijă, în grosimi de 4 și 5 mm.',
         'meta_title' => 'Papuci de reazem din oțel zincat | ARGENTO GROUP',
         'meta_description' => 'Papuci de reazem în formă de U, cu sau fără tijă, din oțel zincat electrolitic: coduri de articol, cote A, B, C, grosimi și găuri de fixare.',
         'sections' => [
@@ -314,7 +314,7 @@ return [
                 'items' => [
                     ['title' => 'Aspect uniform', 'text' => 'Stratul electrolitic este subțire și neted, potrivit pentru elementele care rămân la vedere.'],
                     ['title' => 'Grosime controlată', 'text' => 'Grosimea stratului de zinc se reglează prin parametrii procesului, după mediul în care se montează piesa.'],
-                    ['title' => 'Finisaj făcut în grup', 'text' => 'Zincarea se face pe linia ARGENTO GROUP din Târgu Mureș, deci seria și finisajul se planifică împreună.'],
+                    ['title' => 'Finisaj executat în grup', 'text' => 'Zincarea se face pe linia ARGENTO GROUP din Târgu Mureș, deci seria și finisajul se planifică împreună.'],
                 ],
             ]],
             ['text', [
@@ -376,7 +376,7 @@ return [
         'sections' => [
             ['text', [
                 'heading' => 'Ce cuprinde gama',
-                'body' => "- **Cârlig ajustabil pentru țiglă universală**\n- **Cârlig fix pentru țiglă universală**\n- **Elemente de fixare pentru acoperiș plat**\n- **Element de prindere pe tablă**\n\nPiesele se ștanțează din bandă de oțel și se zincă electrolitic pe linia grupului. Dimensiunile, grosimea și găurile se stabilesc după sistemul de montaj și după tipul acoperișului. Pentru o serie proprie, trimiteți desenul sau o piesă de referință.",
+                'body' => "- **Cârlig ajustabil pentru țiglă universală**\n- **Cârlig fix pentru țiglă universală**\n- **Elemente de fixare pentru acoperiș plat**\n- **Element de prindere pe tablă**\n\nPiesele se ștanțează din bandă de oțel și se zincuiesc electrolitic pe linia grupului. Dimensiunile, grosimea și găurile se stabilesc după sistemul de montaj și după tipul acoperișului. Pentru o serie proprie, trimiteți desenul sau o piesă de referință.",
             ]],
             ['gallery', [
                 'heading' => 'Exemple din producție',
@@ -398,7 +398,7 @@ return [
         'template' => 'industries',
         'title' => 'Industrii',
         'nav' => 'Industrii',
-        'lead' => 'Sectoarele cărora ne adresăm cu ștanțare, prelucrări și zincare. Experiența demonstrată o arătăm separat, în proiecte documentate.',
+        'lead' => 'Sectoarele cărora ne adresăm cu ștanțare, prelucrări și zincare. Experiența demonstrată o prezentăm separat, în proiecte documentate.',
         'meta_title' => 'Industrii: auto, construcții, agricole, electrice | ARGENTO GROUP',
         'meta_description' => 'Componente metalice ștanțate, prelucrate și zincate pentru industria auto, construcții, mașini agricole și echipamente electrice.',
         'sections' => [
@@ -408,10 +408,10 @@ return [
                 'claim' => 'stantare.sectoare-vizate',
                 'items' => [
                     ['title' => 'Industria auto', 'text' => 'Suporturi, cleme, console și alte repere ștanțate din bandă, în serii stabile pe mai mulți ani. Lotul de probă se aprobă înainte de serie.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Ștanțare progresivă', 'illus' => 'icon-auto'],
-                    ['title' => 'Construcții', 'text' => 'Elemente de prindere din tablă zincată pentru structuri din lemn și metal, ca papucii de reazem și colțarele.', 'url' => '{page:piese}', 'label' => 'Piese și aplicații', 'illus' => 'icon-build'],
+                    ['title' => 'Construcții', 'text' => 'Elemente de prindere din tablă zincată pentru structuri din lemn și metal, precum papucii de reazem și colțarele.', 'url' => '{page:piese}', 'label' => 'Piese și aplicații', 'illus' => 'icon-build'],
                     ['title' => 'Mașini agricole', 'text' => 'Piese din tablă îndoite sau ambutisate și piese prelucrate prin așchiere, zincate pentru lucrul în exterior.', 'url' => '{tech:productie_piese}', 'label' => 'Producție de piese', 'illus' => 'icon-agri'],
-                    ['title' => 'Echipamente electrice', 'text' => 'Contacte, bride, suporți și carcase din tablă, cu perforări dese și cote repetabile de la o piesă la alta.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Ștanțare progresivă', 'illus' => 'icon-electric'],
-                    ['title' => 'Electrocasnice', 'text' => 'Balamale, panouri, suporți și carcase din tablă pentru electrocasnice, ștanțate în serie și zincate la nevoie.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Ștanțare progresivă', 'illus' => 'icon-press'],
+                    ['title' => 'Echipamente electrice', 'text' => 'Contacte, bride, suporturi și carcase din tablă, cu perforări dese și cote repetabile de la o piesă la alta.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Ștanțare progresivă', 'illus' => 'icon-electric'],
+                    ['title' => 'Electrocasnice', 'text' => 'Balamale, panouri, suporturi și carcase din tablă pentru electrocasnice, ștanțate în serie și zincate la nevoie.', 'url' => '{tech:stantare_progresiva}', 'label' => 'Ștanțare progresivă', 'illus' => 'icon-press'],
                     ['title' => 'Echipamente industriale și petrochimie', 'text' => 'Piese strunjite, frezate și prelucrate prin electroeroziune pentru utilaje, instalații și echipamente industriale, inclusiv din industria petrochimică.', 'url' => '{tech:prelucrari_cnc}', 'label' => 'Prelucrări CNC', 'illus' => 'icon-die'],
                 ],
                 'note' => 'Acestea sunt sectoarele vizate comercial, nu o listă de clienți. Proiectele realizate apar în pagina [Proiecte]({page:proiecte}), doar cu acordul clienților.',
@@ -464,7 +464,7 @@ return [
             ['projects', [
                 'heading' => 'Proiecte publicate',
                 'intro' => '',
-                'empty' => 'Primele studii de caz sunt în pregătire, împreună cu clienții care le aprobă. Între timp, vă putem prezenta la cerere repere asemănătoare cu al dumneavoastră.',
+                'empty' => 'Primele studii de caz sunt în pregătire, împreună cu clienții care le aprobă. Între timp, vă putem prezenta la cerere repere asemănătoare cu reperul dumneavoastră.',
             ]],
             ['cta', [
                 'heading' => 'Aveți un reper asemănător?',
@@ -496,23 +496,23 @@ return [
                     ['standard' => 'ISO 14001', 'title' => 'Sistemul de management de mediu'],
                     ['standard' => 'ISO 45001', 'title' => 'Sistemul de management al sănătății și securității în muncă'],
                 ],
-                'note' => 'Copia certificatelor, cu domeniul certificării și valabilitatea, o trimitem la cerere, în procesul de calificare a furnizorului.',
+                'note' => 'Copiile certificatelor, cu domeniul certificării și valabilitatea, le trimitem la cerere, în procesul de calificare a furnizorului.',
             ]],
             ['steps', [
                 'heading' => 'Cum verificăm piesa',
                 'intro' => '',
                 'items' => [
                     ['title' => 'Analiza desenului', 'text' => 'Cotele critice, toleranțele și finisajul se stabilesc cu dumneavoastră înainte de ofertă.'],
-                    ['title' => 'Proba ștanței', 'text' => 'Primele piese din ștanță se măsoară, iar ștanța se corectează până când cotele se încadrează.'],
+                    ['title' => 'Proba ștanței', 'text' => 'Primele piese din ștanță se măsoară, iar ștanța se corectează până când cotele se încadrează în toleranțe.'],
                     ['title' => 'Lotul de probă', 'text' => 'Fiecare reper nou trece printr-un lot de probă trimis spre aprobare. Seria pornește după aprobarea dumneavoastră.'],
                     ['title' => 'Controlul în serie', 'text' => 'Cotele critice se verifică pe parcursul seriei, după frecvența stabilită împreună cu dumneavoastră.'],
-                    ['title' => 'Controlul zincării', 'text' => 'Băile se analizează în laboratorul chimic, iar grosimea stratului de zinc depus se determină în laborator.'],
+                    ['title' => 'Controlul zincării', 'text' => 'Băile se analizează în laboratorul chimic, unde se măsoară și grosimea stratului de zinc depus.'],
                 ],
                 'note' => '',
             ]],
             ['intro', [
                 'heading' => 'Laboratorul chimic al liniei de zincare',
-                'body' => 'Concentrațiile băilor active se analizează periodic în laboratorul liniei de zincare din Târgu Mureș, iar parametrii procesului sunt monitorizați electronic. Așa rămâne stratul de zinc constant de la un lot la altul.',
+                'body' => 'Concentrațiile băilor active se analizează periodic în laboratorul liniei de zincare din Târgu Mureș, iar parametrii procesului sunt monitorizați electronic. Astfel, stratul de zinc rămâne constant de la un lot la altul.',
                 'image' => 'laborator-chimic.jpg',
                 'image_side' => 'left',
             ]],
@@ -536,17 +536,17 @@ return [
         'template' => 'standard',
         'title' => 'Resurse tehnice',
         'nav' => 'Resurse',
-        'lead' => 'Ghiduri pentru cumpărători și ingineri și glosarul operațiilor de prelucrare la rece.',
+        'lead' => 'Ghiduri pentru responsabilii de achiziții și pentru ingineri, precum și glosarul operațiilor de presare la rece.',
         'meta_title' => 'Resurse tehnice: ghiduri și glosar | ARGENTO GROUP',
-        'meta_description' => 'Ghiduri despre alegerea între ștanțare și laser, pregătirea desenului, costul ștanței și specificarea zincării, plus glosarul operațiilor de presare la rece.',
+        'meta_description' => 'Ghiduri despre alegerea între ștanțare și laser, pregătirea desenului, costul ștanței și specificarea zincării, precum și glosarul operațiilor de presare la rece.',
         'sections' => [
             ['cards', [
                 'heading' => 'Ghiduri',
                 'intro' => 'Răspunsuri la întrebările pe care le primim cel mai des înainte de o ofertă.',
                 'items' => [
                     ['title' => 'Ștanțare sau tăiere laser?', 'text' => 'Volumul, geometria și momentul potrivit pentru o ștanță dedicată.', 'url' => '{page:ghid-stantare-laser}', 'label' => 'Citește ghidul', 'illus' => 'laser-stamp'],
-                    ['title' => 'Pregătirea desenului pentru ofertă', 'text' => 'Ce fișiere și ce date să trimiteți ca oferta să vină repede.', 'url' => '{page:ghid-desen}', 'label' => 'Citește ghidul', 'illus' => 'drawing'],
-                    ['title' => 'Costul ștanței raportat la serie', 'text' => 'Cum se amortizează ștanța și de la ce volum devine mai ieftină.', 'url' => '{page:ghid-cost-stanta}', 'label' => 'Citește ghidul', 'illus' => 'cost-curve'],
+                    ['title' => 'Pregătirea desenului pentru ofertă', 'text' => 'Ce fișiere și ce date să trimiteți pentru o ofertă rapidă.', 'url' => '{page:ghid-desen}', 'label' => 'Citește ghidul', 'illus' => 'drawing'],
+                    ['title' => 'Costul ștanței raportat la serie', 'text' => 'Cum se amortizează ștanța și de la ce volum ștanțarea devine mai ieftină.', 'url' => '{page:ghid-cost-stanta}', 'label' => 'Citește ghidul', 'illus' => 'cost-curve'],
                     ['title' => 'Specificarea zincării', 'text' => 'Grosimea stratului, pasivarea și piesele care cer atenție.', 'url' => '{page:ghid-zincare}', 'label' => 'Citește ghidul', 'illus' => 'zinc-layer'],
                 ],
             ]],
@@ -560,16 +560,16 @@ return [
                     ['term' => 'Pilot', 'text' => 'Element care centrează banda în fiecare stație, înainte ca ștanța să lucreze.'],
                     ['term' => 'Poanson', 'text' => 'Partea activă a ștanței care pătrunde în material și îl taie sau îl deformează.'],
                     ['term' => 'Placă activă', 'text' => 'Placa cu orificiile de tăiere în care intră poansoanele.'],
-                    ['term' => 'Dezbrăcător', 'text' => 'Placa ce desprinde banda de pe poansoane după fiecare cursă.'],
-                    ['term' => 'Joc de tăiere', 'text' => 'Distanța dintre poanson și placa activă. Influențează bavura și durata de viață a ștanței.'],
-                    ['term' => 'Bavură', 'text' => 'Muchia de material rămasă pe conturul tăiat.'],
+                    ['term' => 'Dezbrăcător', 'text' => 'Placa care desprinde banda de pe poansoane după fiecare cursă.'],
+                    ['term' => 'Joc de tăiere', 'text' => 'Distanța dintre muchiile tăietoare ale poansonului și ale plăcii active. Influențează bavura și durata de viață a ștanței.'],
+                    ['term' => 'Bavură', 'text' => 'Surplusul de material, ascuțit, rămas pe muchia conturului tăiat.'],
                     ['term' => 'Tăiere', 'text' => 'Separarea materialului după un contur deschis, cu două tăișuri asociate.'],
                     ['term' => 'Retezare', 'text' => 'Tăiere după un contur deschis, transversal pe lungimea benzii.'],
                     ['term' => 'Decupare', 'text' => 'Tăiere după un contur închis, prin care piesa se separă complet de bandă.'],
                     ['term' => 'Perforare', 'text' => 'Tăiere după un contur închis, în care partea separată este deșeu.'],
                     ['term' => 'Crestare', 'text' => 'Tăiere după un contur deschis, fără separarea completă a materialului.'],
                     ['term' => 'Tundere', 'text' => 'Îndepărtarea surplusului de material de pe marginea pieselor ambutisate.'],
-                    ['term' => 'Îndoire', 'text' => 'Schimbarea formei semifabricatului fără îndepărtare de material.'],
+                    ['term' => 'Îndoire', 'text' => 'Deformarea plastică a semifabricatului în jurul unei muchii, fără îndepărtare de material.'],
                     ['term' => 'Curbare', 'text' => 'Îndoirea tablei sau a benzii într-o formă cilindrică sau conică.'],
                     ['term' => 'Roluire', 'text' => 'Îndoirea circulară a marginii unui semifabricat.'],
                     ['term' => 'Ambutisare', 'text' => 'Transformarea unui semifabricat plan într-o piesă cavă sau adâncirea unei piese cave.'],
@@ -585,9 +585,9 @@ return [
                     ['term' => 'Lot de probă', 'text' => 'Primele piese obținute cu ștanța nouă, trimise clientului spre aprobare înainte de serie.'],
                     ['term' => 'Zincare electrolitică', 'text' => 'Depunerea unui strat de zinc pe piesă prin electroliză, într-o baie cu săruri de zinc.'],
                     ['term' => 'Pasivare', 'text' => 'Tratament de conversie după zincare, care încetinește coroziunea zincului și dă culoarea finală.'],
-                    ['term' => 'Tambur', 'text' => 'Recipient rotativ în care piesele mici se zincă în vrac.'],
-                    ['term' => 'Dispozitiv de agățare', 'text' => 'Suport pe care piesele mari sau sensibile se fixează individual în baie.'],
-                    ['term' => 'Fragilizare prin hidrogen', 'text' => 'Pierderea tenacității oțelurilor dure din cauza hidrogenului absorbit în timpul procesului. Se previne prin tratament termic după zincare.'],
+                    ['term' => 'Tambur', 'text' => 'Recipient rotativ în care piesele mici se zincuiesc în vrac.'],
+                    ['term' => 'Dispozitiv de agățare', 'text' => 'Suport pe care piesele mari sau sensibile la lovire se fixează individual pentru zincarea în baie.'],
+                    ['term' => 'Fragilizare prin hidrogen', 'text' => 'Pierderea tenacității oțelurilor de înaltă rezistență din cauza hidrogenului absorbit în timpul procesului. Se previne prin degazare (tratament de dezhidrogenare) după zincare.'],
                 ],
             ]],
             ['cta', [
@@ -605,19 +605,19 @@ return [
         'template' => 'standard',
         'title' => 'Ștanțare sau tăiere laser?',
         'nav' => 'Ștanțare sau laser',
-        'lead' => 'Cum alegeți între tăierea laser cu îndoire pe abkant și ștanțarea progresivă: volumul, geometria, toleranțele și momentul potrivit pentru o ștanță dedicată.',
+        'lead' => 'Cum alegeți între tăierea laser cu îndoire pe presa abkant și ștanțarea progresivă: volumul, geometria, toleranțele și momentul potrivit pentru o ștanță dedicată.',
         'meta_title' => 'Ștanțare progresivă sau tăiere laser? Ghid | ARGENTO GROUP',
-        'meta_description' => 'Când merită o ștanță progresivă și când rămâneți la tăiere laser și îndoire: cost de ștanță, preț pe piesă, forme, toleranțe și timp până la prima piesă.',
+        'meta_description' => 'Când merită o ștanță progresivă și când rămâneți la tăiere laser și îndoire: costul ștanței, prețul pe piesă, forme, toleranțe și timpul până la prima piesă.',
         'sections' => [
             ['intro', [
                 'heading' => 'Pe scurt',
-                'body' => "Tăierea laser nu are nevoie de ștanță: piesa se poate face direct din fișierul DXF, iar o modificare de desen înseamnă doar un program nou. Ștanțarea progresivă cere o ștanță dedicată, dar apoi produce o piesă finită la fiecare cursă a presei, cu o repetabilitate foarte bună.\n\nRegula practică: **laserul câștigă la prototipuri, serii mici și desene care se mai schimbă; ștanța câștigă când volumul anual e mare și desenul e stabil.** Punctul de trecere depinde de piesă și se calculează, nu se ghicește.",
+                'body' => "Tăierea laser nu are nevoie de ștanță: piesa se poate face direct din fișierul DXF, iar o modificare de desen înseamnă doar un program nou. Ștanțarea progresivă cere o ștanță dedicată, dar apoi produce o piesă finită la fiecare cursă a presei, cu o repetabilitate foarte bună.\n\nRegula practică: **laserul câștigă la prototipuri, serii mici și desene care se mai schimbă; ștanța câștigă când volumul anual e mare și desenul e stabil.** Volumul de echilibru depinde de piesă și se calculează, nu se ghicește.",
                 'illus' => 'laser-stamp',
                 'image_side' => 'right',
             ]],
             ['text', [
                 'heading' => 'Criteriile care decid',
-                'body' => "| Criteriu | Tăiere laser și îndoire | Ștanțare progresivă |\n|---|---|---|\n| Cost de ștanță | Fără ștanță dedicată | Ștanță dedicată, amortizată pe serie |\n| Preț pe piesă | Mai mare; crește cu lungimea conturului și cu numărul de îndoiri | Mic; o piesă la fiecare cursă |\n| Timp până la prima piesă | Zile | Săptămâni, pentru proiectarea și execuția ștanței |\n| Modificări de desen | Simple: se schimbă programul | Cer modificarea ștanței |\n| Forme | Contururi complexe; îndoiri pe abkant | Îndoiri, ambutisări, nervuri, reliefuri și găuri dese, în aceeași ștanță |\n| Margine | Fără bavură mecanică; zonă influențată termic | Zonă tăiată și zonă rupt; bavura se controlează prin jocul de tăiere |\n| Repetabilitate | Bună; depinde de fiecare îndoire | Foarte bună; geometria e dată de ștanță |",
+                'body' => "| Criteriu | Tăiere laser și îndoire | Ștanțare progresivă |\n|---|---|---|\n| Costul ștanței | Fără ștanță dedicată | Ștanță dedicată, amortizată pe serie |\n| Preț pe piesă | Mai mare; crește cu lungimea conturului și cu numărul de îndoiri | Mic; o piesă la fiecare cursă |\n| Timp până la prima piesă | Zile | Săptămâni, pentru proiectarea și execuția ștanței |\n| Modificări de desen | Simple: se schimbă programul | Cer modificarea ștanței |\n| Forme | Contururi complexe; îndoiri pe abkant | Îndoiri, ambutisări, nervuri, reliefuri și găuri dese, în aceeași ștanță |\n| Margine | Fără bavură mecanică; zonă influențată termic | Zonă tăiată și zonă ruptă; bavura se controlează prin jocul de tăiere |\n| Repetabilitate | Bună; depinde de fiecare îndoire | Foarte bună; geometria e dată de ștanță |",
             ]],
             ['text', [
                 'heading' => 'Când merită ștanța',
@@ -625,11 +625,11 @@ return [
             ]],
             ['text', [
                 'heading' => 'Când rămâneți la laser',
-                'body' => "- Prototipuri și pre-serii.\n- Volume mici sau comenzi neregulate.\n- Desenul încă se schimbă.\n- Piese mari pentru dimensiunea unei ștanțe, cu contur simplu și puține bucăți.",
+                'body' => "- Prototipuri și preserii.\n- Volume mici sau comenzi neregulate.\n- Desenul încă se schimbă.\n- Piese prea mari pentru o ștanță, cu contur simplu și în cantități mici.",
             ]],
             ['text', [
                 'heading' => 'Traseul mixt',
-                'body' => "Un traseu frecvent: pre-seria se face prin tăiere laser și îndoire, cât timp desenul se validează; ștanța progresivă se construiește după înghețarea desenului. Contează să gândiți de la început piesa astfel încât să poată fi ștanțată fără reproiectare: raze de îndoire realiste, distanțe suficiente între găuri și margini, fără colțuri interioare ascuțite.\n\nLa ofertă vă spunem ce traseu recomandăm și pe ce se bazează recomandarea. Costurile se compară în ghidul [Costul ștanței raportat la serie]({page:ghid-cost-stanta}).",
+                'body' => "Un traseu frecvent: preseria se face prin tăiere laser și îndoire, cât timp desenul se validează; ștanța progresivă se construiește după înghețarea desenului. Contează să gândiți de la început piesa astfel încât să poată fi ștanțată fără reproiectare: raze de îndoire realiste, distanțe suficiente între găuri și margini, fără colțuri interioare ascuțite.\n\nLa ofertă vă spunem ce traseu recomandăm și pe ce se bazează recomandarea. Costurile se compară în ghidul [Costul ștanței raportat la serie]({page:ghid-cost-stanta}).",
             ]],
             ['cta', [
                 'heading' => 'Nu știți ce proces se potrivește?',
@@ -646,13 +646,13 @@ return [
         'template' => 'standard',
         'title' => 'Pregătirea desenului pentru ofertă',
         'nav' => 'Pregătirea desenului',
-        'lead' => 'Ce fișiere și ce informații să trimiteți ca oferta să vină repede și fără întrebări suplimentare.',
+        'lead' => 'Ce fișiere și ce informații să trimiteți pentru o ofertă rapidă, fără întrebări suplimentare.',
         'meta_title' => 'Cum pregătiți desenul pentru o ofertă | ARGENTO GROUP',
         'meta_description' => 'Ce să trimiteți pentru o ofertă la piese metalice: model 3D STEP, desen PDF, material, volume, toleranțe, finisaj și livrare. Lista folosită de inginerii noștri.',
         'sections' => [
             ['intro', [
                 'heading' => 'Pe scurt',
-                'body' => 'O ofertă corectă pentru o piesă metalică depinde de patru lucruri: geometria, materialul, volumul și finisajul. Dacă lipsește unul, oferta se amână sau se face pe ipoteze. Lista de mai jos este și lista pe care o verifică inginerul care vă primește cererea.',
+                'body' => 'O ofertă corectă pentru o piesă metalică depinde de patru lucruri: geometria, materialul, volumul și finisajul. Dacă lipsește unul, oferta se amână sau se face pe ipoteze. Lista de mai jos este aceeași pe care o verifică inginerul care vă primește cererea.',
                 'illus' => 'drawing',
                 'image_side' => 'right',
             ]],
@@ -661,7 +661,7 @@ return [
                 'intro' => '',
                 'items' => [
                     ['title' => 'Modelul 3D', 'text' => 'STEP: geometria exactă, din care se măsoară direct. Pentru piesele din tablă, din model se obține și desfășurata.'],
-                    ['title' => 'Desenul 2D', 'text' => 'PDF: cotele, toleranțele și notele care nu se văd în model. Când modelul și desenul diferă, desenul are prioritate.'],
+                    ['title' => 'Desenul de execuție', 'text' => 'PDF: cotele, toleranțele și notele care nu se văd în model. Când modelul și desenul diferă, desenul are prioritate.'],
                     ['title' => 'Desfășurata', 'text' => 'DXF, opțional, pentru piesele din tablă. O verificăm oricum față de model.'],
                     ['title' => 'Materialul', 'text' => 'Marca și standardul, de exemplu DC01 după EN 10130 sau S355MC după EN 10149-2, grosimea nominală și eventuala acoperire existentă a tablei.'],
                     ['title' => 'Volumele', 'text' => 'Cantitatea anuală estimată, mărimea lotului și durata proiectului în ani. Din ele rezultă dacă merită o ștanță dedicată.'],
@@ -672,7 +672,7 @@ return [
             ]],
             ['text', [
                 'heading' => 'Toleranțe: ce contează',
-                'body' => "- Marcați **cotele critice**, cele care contează la montaj. Restul pot urma o toleranță generală, de exemplu ISO 2768-m.\n- Toleranțele foarte strânse pe toată piesa cresc costul ștanței și al controlului, fără câștig real.\n- La piesele ștanțate, precizați **partea bavurii**, dacă vă interesează.\n- La piesele zincate, spuneți dacă cotele sunt înainte sau după acoperire: stratul de zinc adaugă grosime pe fiecare față.",
+                'body' => "- Marcați **cotele critice**, cele care contează la montaj. Celelalte pot urma o toleranță generală, de exemplu ISO 2768-m.\n- Toleranțele foarte strânse pe toată piesa cresc costul ștanței și al controlului, fără câștig real.\n- La piesele ștanțate, precizați **partea bavurii**, dacă vă interesează.\n- La piesele zincate, spuneți dacă cotele sunt înainte sau după acoperire: stratul de zinc adaugă grosime pe fiecare față.",
             ]],
             ['text', [
                 'heading' => 'Formate și confidențialitate',
@@ -703,7 +703,7 @@ return [
         'sections' => [
             ['intro', [
                 'heading' => 'Pe scurt',
-                'body' => 'Costul unei piese ștanțate are două părți: ștanța, plătită o singură dată, și prețul pe piesă, plătit la fiecare bucată. Cu cât seria e mai mare, cu atât partea ștanței pe fiecare piesă scade. De aceea, comparația corectă cu un proces fără ștanță (tăiere laser, prelucrare) se face pe toată durata proiectului, nu pe primul lot.',
+                'body' => 'Costul unei piese ștanțate are două părți: ștanța, plătită o singură dată, și prețul pe piesă, plătit la fiecare bucată. Cu cât seria e mai mare, cu atât partea din costul ștanței care revine fiecărei piese scade. De aceea, comparația corectă cu un proces fără ștanță (tăiere laser, prelucrare) se face pe toată durata proiectului, nu pe primul lot.',
                 'illus' => 'cost-curve',
                 'image_side' => 'right',
             ]],
@@ -713,7 +713,7 @@ return [
             ]],
             ['text', [
                 'heading' => 'Un exemplu',
-                'body' => "Valorile sunt ilustrative; nu sunt prețuri ARGENTO GROUP.\n\n| | Tăiere laser și îndoire | Ștanțare progresivă |\n|---|---|---|\n| Cost ștanță | – | 12.000 € |\n| Preț pe piesă | 1,10 € | 0,20 € |\n| Volum: 20.000 piese/an × 3 ani | 60.000 piese | 60.000 piese |\n| Cost pe piesă, cu ștanța inclusă | 1,10 € | 0,20 € + 12.000 € ÷ 60.000 = 0,40 € |\n| Cost total al proiectului | 66.000 € | 24.000 € |\n\nVolumul de echilibru este 12.000 € ÷ (1,10 € − 0,20 €) ≈ 13.300 de piese. La 60.000 de piese, ștanța economisește 42.000 €. La 5.000 de piese, laserul ar fi fost mai ieftin.",
+                'body' => "Valorile sunt ilustrative; nu sunt prețuri ARGENTO GROUP.\n\n| | Tăiere laser și îndoire | Ștanțare progresivă |\n|---|---|---|\n| Cost ștanță | – | 12.000 € |\n| Preț pe piesă | 1,10 € | 0,20 € |\n| Volum: 20.000 de piese/an × 3 ani | 60.000 de piese | 60.000 de piese |\n| Cost pe piesă, cu ștanța inclusă | 1,10 € | 0,20 € + 12.000 € ÷ 60.000 = 0,40 € |\n| Cost total al proiectului | 66.000 € | 24.000 € |\n\nVolumul de echilibru este 12.000 € ÷ (1,10 € − 0,20 €) ≈ 13.300 de piese. La 60.000 de piese, ștanța economisește 42.000 €. La 5.000 de piese, laserul ar fi fost mai ieftin.",
             ]],
             ['features', [
                 'heading' => 'Ce influențează costul ștanței',
@@ -722,13 +722,13 @@ return [
                     ['title' => 'Numărul de stații', 'text' => 'Fiecare operație – perforare, îndoire, ambutisare – adaugă o stație în ștanță.'],
                     ['title' => 'Mărimea piesei', 'text' => 'O bandă mai lată cere plăci mai mari și o presă mai mare.'],
                     ['title' => 'Materialul', 'text' => 'Tablele dure sau groase uzează mai repede poansoanele și cer materiale mai bune pentru elementele active.'],
-                    ['title' => 'Toleranțele', 'text' => 'Cotele strânse cer ghidare și control suplimentar în ștanță.'],
+                    ['title' => 'Toleranțele', 'text' => 'Toleranțele strânse cer ghidare precisă și control suplimentar în ștanță.'],
                     ['title' => 'Volumul total', 'text' => 'Numărul de piese pe toată durata proiectului decide construcția și materialele ștanței.'],
                 ],
             ]],
             ['text', [
                 'heading' => 'Cum apare ștanța în oferta noastră',
-                'body' => 'În ofertele ARGENTO GROUP, costul ștanței este o poziție separată de prețul pe piesă, ca să puteți face singur calculul de mai sus. Dacă nu știți încă volumul, ofertăm pe mai multe trepte de cantitate.',
+                'body' => 'În ofertele ARGENTO GROUP, costul ștanței este o poziție separată de prețul pe piesă, ca să puteți face dumneavoastră calculul de mai sus. Dacă nu știți încă volumul, ofertăm pe mai multe trepte de cantitate.',
             ]],
             ['cta', [
                 'heading' => 'Vreți calculul pentru piesa dumneavoastră?',
@@ -757,11 +757,11 @@ return [
             ]],
             ['text', [
                 'heading' => 'Grosimea stratului',
-                'body' => "Grosimea se alege după mediul în care lucrează piesa:\n\n| Mediu de utilizare | Grosime minimă orientativă |\n|---|---|\n| Interior uscat | 5 µm |\n| Interior, cu condens ocazional | 8 µm |\n| Exterior, climat moderat | 12 µm |\n| Exterior agresiv | 25 µm |\n\nValorile urmează condițiile de serviciu din ISO 2081 și sunt orientative; decid condițiile reale de utilizare. Pe desen, notați grosimea minimă pe suprafețele semnificative.",
+                'body' => "Grosimea se alege după mediul în care lucrează piesa:\n\n| Mediu de utilizare | Grosime minimă orientativă |\n|---|---|\n| Interior uscat | 5 µm |\n| Interior, cu condens ocazional | 8 µm |\n| Exterior, climat moderat | 12 µm |\n| Exterior agresiv | 25 µm |\n\nValorile corespund condițiilor de serviciu din ISO 2081 și sunt orientative; decisive sunt condițiile reale de utilizare. Pe desen, notați grosimea minimă pe suprafețele semnificative.",
             ]],
             ['text', [
                 'heading' => 'Pasivarea',
-                'body' => "După zincare, piesele se pasivează. Pasivarea încetinește coroziunea albă a zincului și dă culoarea finală:\n\n- **transparentă (albăstruie)** – aspect argintiu, pentru interior;\n- **în strat gros (irizată)** – rezistență mai mare la coroziune, nuanță irizată;\n- **neagră** – pentru aspect, de obicei cu etanșare.\n\nPasivările actuale nu conțin crom hexavalent (Cr VI), în acord cu cerințele europene (RoHS, ELV, REACH). Combinațiile disponibile pe linia noastră le confirmăm la ofertă.",
+                'body' => "După zincare, piesele se pasivează. Pasivarea încetinește coroziunea albă a zincului și dă culoarea finală:\n\n- **transparentă (albăstruie)** – aspect argintiu, pentru interior;\n- **în strat gros (irizată)** – rezistență mai mare la coroziune, nuanță irizată;\n- **neagră** – pentru aspect, de obicei cu etanșare.\n\nPasivările actuale nu conțin crom hexavalent (Cr VI), în conformitate cu cerințele europene (RoHS, ELV, REACH). Combinațiile disponibile pe linia noastră le confirmăm la ofertă.",
             ]],
             ['text', [
                 'heading' => 'Rezistența la coroziune',
@@ -769,7 +769,7 @@ return [
             ]],
             ['text', [
                 'heading' => 'Piese care cer atenție',
-                'body' => "- **Oțeluri de înaltă rezistență** (orientativ peste 1000 MPa sau peste 320 HV, inclusiv arcuri și piese călite): există risc de fragilizare prin hidrogen și se cere tratament termic de dezhidrogenare după zincare. Spuneți-ne duritatea piesei.\n- **Filete:** stratul de zinc reduce jocul din filet; filetele se dimensionează ținând cont de acoperire.\n- **Cavități și găuri înfundate:** zincul se depune mai puțin în interior, iar soluția trebuie să se poată scurge.\n- **Piese mici, în vrac:** se zincă în tambur; piesele mari sau sensibile la lovire, pe dispozitive de agățare.\n- **Gabarit:** dimensiunile maxime pentru zincarea pe dispozitive sunt în pagina [Capacități și utilaje]({page:capacitati}).",
+                'body' => "- **Oțeluri de înaltă rezistență** (orientativ peste 1000 MPa sau peste 320 HV, inclusiv arcuri și piese călite): există risc de fragilizare prin hidrogen și se cere degazare (tratament de dezhidrogenare) după zincare. Spuneți-ne duritatea piesei.\n- **Filete:** stratul de zinc reduce jocul din filet; filetele se dimensionează ținând cont de acoperire.\n- **Cavități și găuri înfundate:** zincul se depune mai puțin în interior, iar soluția trebuie să se poată scurge.\n- **Piese mici, în vrac:** se zincuiesc în tambur; piesele mari sau sensibile la lovire, pe dispozitive de agățare.\n- **Gabarit:** dimensiunile maxime pentru zincarea pe dispozitive sunt în pagina [Capacități și utilaje]({page:capacitati}).",
             ]],
             ['text', [
                 'heading' => 'Exemplu de notare pe desen',

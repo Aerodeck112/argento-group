@@ -28,7 +28,7 @@ class GroupSeeder extends Seeder
         ['productie.sudura', 'Reperele pot fi completate prin debitare, îndoire și sudare, inclusiv sudură robotizată.', 'furnizor-de-piese-ambutisate-in-domeniul-auto.txt și index.txt', 'https://www.argento-group.com/furnizor-de-piese-ambutisate-in-domeniul-auto'],
         ['zincare.parteneri-europeni', 'Linia de zincare a fost proiectată și construită împreună cu parteneri europeni.', 'index.txt', 'https://www.argento-group.com/'],
         ['zincare.tratare-ape', 'Apele de spălare ale liniei de zincare se tratează înainte de deversare, pentru a extrage elementele chimice dăunătoare.', 'zincare-electrolitica.txt', 'https://www.argento-group.com/zincare-electrolitica'],
-        ['produs.fixari-fotovoltaice', 'Elemente de fixare pentru panouri fotovoltaice: cârlige fixe și ajustabile pentru țiglă universală, elemente pentru acoperiș plat și pentru tablă.', 'productie-piese-metalice-cnc.txt', 'https://www.argento-group.com/productie-piese-metalice-cnc'],
+        ['produs.fixari-fotovoltaice', 'Elemente de fixare pentru panouri fotovoltaice: cârlige fixe și reglabile pentru țiglă universală, elemente pentru acoperiș plat și pentru tablă.', 'productie-piese-metalice-cnc.txt', 'https://www.argento-group.com/productie-piese-metalice-cnc'],
         ['proiectare.consultanta', 'Consultanță de proiectare, modelare 3D și optimizarea procesului de ștanțare.', 'stantare-argento-group.txt', 'https://www.argento-group.com/stantare-argento-group'],
     ];
     private const ARHIVA = 'arhiva/2026-12-08-captura-publica';
@@ -93,7 +93,7 @@ class GroupSeeder extends Seeder
             'website' => 'https://elgarom.ro/', 'rfq_email' => self::INBOX, 'phone' => '+40 752 144 291',
             'is_published' => true, 'in_hub' => true, 'sort' => 30,
             'i18n' => [
-                'ro' => ['role' => 'Zincare electrolitică', 'summary' => 'Zincare electrolitică slab acidă, pe dispozitive și în tamburi, cu pasivare.'],
+                'ro' => ['role' => 'Zincare electrolitică', 'summary' => 'Zincare electrolitică slab acidă, pe dispozitive de agățare și în tamburi, cu pasivare.'],
                 'en' => ['role' => 'Electrolytic zinc plating', 'summary' => 'Weak-acid electrolytic zinc plating, rack and barrel, with passivation.'],
                 'de' => ['role' => 'Galvanische Verzinkung', 'summary' => 'Schwachsaure galvanische Verzinkung, Gestell- und Trommelware, mit Passivierung.'],
                 'hu' => ['role' => 'Galvanikus horganyzás', 'summary' => 'Gyengén savas galvanikus horganyzás, függesztve és dobban, passziválással.'],
@@ -106,25 +106,25 @@ class GroupSeeder extends Seeder
         Location::create(['company_id' => $simex->id, 'name' => 'Nazna', 'street' => 'Str. Mureșului nr. 1/A', 'city' => 'Nazna, com. Sâncraiu de Mureș', 'county' => 'Mureș', 'country' => 'RO',
             'claim_id' => $claim('locatie.grup-simex.nazna', 'Grup Simex are sediul în Nazna, județul Mureș.', 'ANAF, date publice CUI 14953210 (sediu social: Str. Mureșului nr. 1/A, sat Nazna, com. Sâncraiu de Mureș), verificat 08.12.2026', null)->id]);
         Location::create(['company_id' => $elgarom->id, 'name' => 'Târgu Mureș', 'street' => 'Str. Barajului nr. 3', 'city' => 'Târgu Mureș', 'county' => 'Mureș', 'country' => 'RO',
-            'claim_id' => $claim('locatie.elgarom.barajului', 'Linia de zincare ELGAROM se află pe Str. Barajului nr. 3, Târgu Mureș.', 'Site-ul elgarom.ro (platforma Elgarom)', 'https://elgarom.ro/contact')->id]);
+            'claim_id' => $claim('locatie.elgarom.barajului', 'Linia de zincare ELGAROM se află în Târgu Mureș, pe Str. Barajului nr. 3.', 'Site-ul elgarom.ro (platforma Elgarom)', 'https://elgarom.ro/contact')->id]);
 
         // --- Registrul afirmațiilor (din site-ul vechi și din brief) ----------------------------------------
         $claim('grup.structura', 'ARGENTO GROUP reunește Grup Simex (compania de bază), FEPO și ELGAROM.', $old.'/texte/www.argento-group.com/grupsimex.txt', 'https://www.argento-group.com/grupsimex',
             notes: 'Pagina veche spune „Argento-Group este parte dintr-un grup de firme format din GrupSimex SRL, firma de bază, alături de FEPO și Elgarom”. De confirmat formularea juridică (grup de firme, nu holding).');
-        $claim('grup.vechime', 'Peste 20 de ani de experiență în producția de elemente ștanțate și componente metalice.', $old.'/texte/www.argento-group.com/despre-noi.txt', 'https://www.argento-group.com/despre-noi', '20', 'ani',
+        $claim('grup.vechime', 'Peste 20 de ani de experiență în producția de piese ștanțate și componente metalice.', $old.'/texte/www.argento-group.com/despre-noi.txt', 'https://www.argento-group.com/despre-noi', '20', 'ani',
             notes: 'Fraza veche era atribuită „Argento Metal”. De stabilit compania și anul de început.');
         $claim('grup.iso', 'GRUP SIMEX SRL deține certificările ISO 9001, ISO 14001 și ISO 45001, emise de SYSTEMA România.', $old.'/texte/www.argento-group.com/index.txt; titularul: '.self::CONFIRMED, 'https://www.argento-group.com/',
             notes: 'De adăugat pentru fiecare certificat: domeniul, numărul și valabilitatea (copie în Documente).');
-        $claim('grup.laborator', 'Control al calității și laborator de testare.', $old.'/texte/www.argento-group.com/grupsimex.txt', 'https://www.argento-group.com/grupsimex',
+        $claim('grup.laborator', 'Controlul calității și laborator de încercări.', $old.'/texte/www.argento-group.com/grupsimex.txt', 'https://www.argento-group.com/grupsimex',
             notes: 'De precizat ce laborator (ELGAROM are laborator chimic confirmat; pentru piese ștanțate: ce mijloace de măsurare).');
-        $claim('stantare.prese', 'Prese pentru ștanțare progresivă între 63 și 315 tf.', 'Brief-ul proiectului (docs/BRIEF.md), valoare de validat', null, '63–315', 'tf',
-            notes: 'De completat lista preselor (producător, model, forță, masă, cursă, avans bandă) și compania care le deține.');
-        $claim('stantare.lot-proba', 'Fiecare reper nou trece printr-un lot de probă aprobat de client înainte de serie.', $old.'/texte/www.argento-group.com/stantare-argento-group.txt', 'https://www.argento-group.com/stantare-argento-group',
+        $claim('stantare.prese', 'Prese pentru ștanțare progresivă, cu forțe de presare între 63 și 315 tf.', 'Brief-ul proiectului (docs/BRIEF.md), valoare de validat', null, '63–315', 'tf',
+            notes: 'De completat lista preselor (producător, model, forță de presare, masă, cursă, avansul benzii) și compania care le deține.');
+        $claim('stantare.lot-proba', 'Fiecare reper nou trece printr-un lot de probă, aprobat de client înainte de producția de serie.', $old.'/texte/www.argento-group.com/stantare-argento-group.txt', 'https://www.argento-group.com/stantare-argento-group',
             notes: 'Pagina veche: „Pe baza lotului de probă, stabilim ultimele amănunte conform cerințelor tale.”');
         $claim('stantare.proiectare-interna', 'Ștanțele progresive sunt proiectate și produse în grup, de FEPO.', self::CONFIRMED.'; site-ul vechi fepo.ro și argento-group.com/stante-proiectare-productie', 'https://www.argento-group.com/stante-proiectare-productie');
         $claim('stantare.sectoare-vizate', self::SECTOARE, $old.'/texte/www.argento-group.com/index.txt, grupsimex.txt și produse-stantate.txt', 'https://www.argento-group.com/',
             notes: 'Sectoare VIZATE, nu experiență demonstrată. Experiența se publică doar prin proiecte documentate, cu acordul clientului.');
-        $claim('zincare.gabarit', 'Piesele zincate pe dispozitive pot avea până la 1950 × 1000 × 450 mm.', $old.'/texte/www.argento-group.com/zincare-electrolitica.txt; '.self::CONFIRMED.': rămâne valoarea de pe argento-group.com', 'https://www.argento-group.com/zincare-electrolitica', '1950 × 1000 × 450', 'mm',
+        $claim('zincare.gabarit', 'Piesele zincate pe dispozitive de agățare pot avea dimensiuni de până la 1950 × 1000 × 450 mm.', $old.'/texte/www.argento-group.com/zincare-electrolitica.txt; '.self::CONFIRMED.': rămâne valoarea de pe argento-group.com', 'https://www.argento-group.com/zincare-electrolitica', '1950 × 1000 × 450', 'mm',
             notes: 'elgarom.ro afișează încă 1900 × 1200 × 450 mm: de aliniat pe platforma Elgarom.');
         foreach (self::CLAIMS_PARITATE as [$k, $st, $src, $u]) {
             $claim($k, $st, $old.'/texte/www.argento-group.com/'.$src, $u);

@@ -52,7 +52,7 @@ class ProspectingController extends Controller
             $n = $engine->step($search, (int) config('argento.prospecting.batch_sites'));
             $search->refresh();
 
-            return back()->with('status', "Au fost analizate $n site-uri. Progres: {$search->processed}, firme cu dovezi: {$search->found}.".($search->last_error ? ' Ultima eroare: '.$search->last_error : ''));
+            return back()->with('status', "Site-uri analizate: $n. Progres: {$search->processed}, firme cu dovezi: {$search->found}.".($search->last_error ? ' Ultima eroare: '.$search->last_error : ''));
         }
 
         return back()->with('status', 'Căutarea nu mai rulează.');
@@ -161,7 +161,7 @@ class ProspectingController extends Controller
             ->update(['status' => 'exclus', 'processed_at' => now(), 'result' => 'pe lista de excludere ('.Suppression::REASONS[$d['reason']].')']);
         AuditLog::record('excludere.adaugata', null, ['valoare' => $v, 'motiv' => $d['reason']]);
 
-        return back()->with('status', 'Adăugat pe lista de excludere'.($n ? "; $n mesaje programate au fost scoase din coadă" : '').'.');
+        return back()->with('status', 'Adăugat pe lista de excludere'.($n ? "; mesaje programate scoase din coadă: $n" : '').'.');
     }
 
     public function rules()

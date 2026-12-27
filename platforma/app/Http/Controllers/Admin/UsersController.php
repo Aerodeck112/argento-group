@@ -103,7 +103,7 @@ class UsersController extends Controller
         $n = $q->delete();
         AuditLog::record('utilizator.sesiuni_revocate', $user, ['numar' => $n]);
 
-        return back()->with('status', $n.' sesiuni au fost închise.');
+        return back()->with('status', 'Sesiuni închise: '.$n.'.');
     }
 
     public function destroy(Request $request, User $user)

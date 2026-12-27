@@ -9,7 +9,7 @@
         return match ($s) { 'ok' => ['status--ok', 'Conectat'], 'acces' => ['status--warn', 'Acces necesar'], 'expirat' => ['status--err', 'Autorizare expirată'], 'configurare' => ['status--warn', 'Configurare necesară'], 'eroare' => ['status--err', 'Eroare'], default => ['', 'Neinterogat'] };
     };
 @endphp
-<div class="page-title"><div><h1>Google și marketing</h1><p>1) identificatori pentru etichetele din site, 2) conectare OAuth pentru date, 3) date citite prin API, 4) pași care se fac în conturile Google.</p></div></div>
+<div class="page-title"><div><h1>Google și marketing</h1><p>1) identificatori pentru etichetele de pe site, 2) conectare OAuth pentru date, 3) date citite prin API, 4) pași care se fac în conturile Google.</p></div></div>
 @foreach ($warnings as $w)<div class="alert alert--warn">{{ $w }}</div>@endforeach
 
 <form class="panel" method="post" action="{{ route('admin.google.update') }}">@csrf @method('PUT')
@@ -83,7 +83,7 @@
         @if (($d['state'] ?? '') === 'ok')
             @forelse ($d['locations'] as $loc)
                 <dl class="kv"><dt>Nume</dt><dd>{{ $loc['title'] }}</dd><dt>Adresă</dt><dd>{{ $loc['address'] }}</dd><dt>Telefon</dt><dd>{{ $loc['phone'] }}</dd><dt>Website</dt><dd>{{ $loc['website'] }}</dd><dt>Categorie</dt><dd>{{ $loc['category'] }}</dd></dl>
-                <p class="small muted">Comparați cu datele din site: {{ $siteAddr }}. Numele, adresa și telefonul trebuie să coincidă.</p>
+                <p class="small muted">Comparați cu datele de pe site: {{ $siteAddr }}. Numele, adresa și telefonul trebuie să coincidă.</p>
             @empty<p class="small">Contul nu are locații.</p>@endforelse
         @elseif (! empty($d['message']))<p class="small">{{ $d['message'] }}</p>@endif
         <p class="small muted">Recenziile și postările necesită acces aprobat de Google la API-urile Business Profile. Până atunci, gestionați-le în <a href="https://business.google.com/" target="_blank" rel="noopener">business.google.com</a>.</p>
@@ -103,7 +103,7 @@
 <tr><td><code>generate_lead</code></td><td>Cererea de ofertă sau mesajul a fost salvat (pagina de confirmare, o singură dată per cerere)</td><td>form_type</td></tr>
 <tr><td><code>cta_click</code></td><td>Clic pe butoanele „Solicită ofertă” / „Descoperă procesul”</td><td>link_label</td></tr>
 <tr><td><code>contact_click</code></td><td>Clic pe telefon sau email</td><td>link_label</td></tr>
-<tr><td><code>quote_step</code></td><td>Avans în formularul de ofertă</td><td>step</td></tr>
+<tr><td><code>quote_step</code></td><td>Trecerea la pasul următor în formularul de ofertă</td><td>step</td></tr>
 <tr><td><code>ai_chat_open</code>, <code>ai_prefill_accepted</code></td><td>Deschiderea asistentului / acceptarea precompletării</td><td>—</td></tr>
 <tr><td><code>file_download</code>, <code>map_load</code></td><td>Descărcare document / afișare hartă</td><td>link_label</td></tr>
 </tbody></table></div>

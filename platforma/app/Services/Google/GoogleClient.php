@@ -49,7 +49,7 @@ class GoogleClient
             return ['neconectat', 'Neconectat', 'Apăsați „Conectează contul Google” și acceptați permisiunile.'];
         }
         if (setting('google.oauth_error') === 'invalid_grant') {
-            return ['expirat', 'Autorizare expirată', 'Google a revocat sau a expirat autorizarea. Reconectați contul.'];
+            return ['expirat', 'Autorizare expirată', 'Autorizarea a expirat sau a fost revocată de Google. Reconectați contul.'];
         }
 
         return ['conectat', 'Conectat', 'Cont: '.(setting('google.oauth_email') ?: 'necunoscut')];

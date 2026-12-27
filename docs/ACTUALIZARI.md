@@ -105,15 +105,31 @@ php tools/release/release.php verify dist/argento-group-update-1.1.0.zip
 ```
 
 Reguli:
-- Păstrați fișierul `dist/files-<versiune>.json` al fiecărei versiuni publicate. Din el se calculează fișierele de șters la următoarea actualizare.
+- Păstrați lista de fișiere a fiecărei versiuni publicate: din ea se calculează fișierele de șters la următoarea actualizare. Listele se păstrează în depozit, în `tools/release/versiuni/files-<versiune>.json`, pentru că `dist/` nu intră în git. La următoarea actualizare: `--previous=tools/release/versiuni/files-0.2.2.json`.
 - Migrațiile noi se adaugă în `platforma/database/migrations/` și nu se modifică după publicare.
 - Cheia privată se păstrează offline: manager de parole, stick criptat. Dacă este compromisă, publicați imediat o actualizare semnată care înlocuiește cheia publică.
-- **Primul release real.** `config/argento.php` → `updates.public_keys` este încă gol. Înainte de pachetul de instalare care ajunge pe server:
-  1. generați perechea de chei pe calculatorul care va semna;
-  2. puneți cheia publică în config;
-  3. construiți pachetul.
 
-  Fără acest pas, site-ul instalat respinge orice actualizare. Cheia privată nu intră în git și nu ajunge pe hosting.
+## Cheia de semnare ARGENTO GROUP
+
+- Generată pe 27.12.2026: `argento-release-2026`. Cheia publică e în `config/argento.php` începând cu versiunea 0.2.2.
+- Cheia privată (`argento-release-2026.secret`) a fost predată beneficiarului și nu se află în git, pe hosting sau în pachete. Pentru fiecare actualizare nouă, fișierul se pune la dispoziție doar pe durata semnării și apoi se șterge de acolo.
+- Dacă cheia privată se pierde, actualizările din panou nu mai pot fi semnate. Atunci se generează o pereche nouă, iar cheia publică nouă se pune o dată manual, ca la activarea de mai jos.
+
+### Activarea cheii pe un site instalat cu 0.2.0 sau 0.2.1
+
+Versiunile 0.2.0 și 0.2.1 au fost livrate fără cheie publică, deci panoul lor respinge orice actualizare („Semnătura nu este validă”). Activarea se face o singură dată, din cPanel → File Manager, în folderul aplicației (cel care conține `artisan`):
+1. urcați `activare-cheie-semnare.zip` și alegeți Extract, cu suprascriere. Se înlocuiește doar `config/argento.php`, care e identic cu cel din 0.2.0, plus cheia publică;
+2. ștergeți fișierul `bootstrap/cache/config.php`. Configurarea se regenerează singură; până la actualizare, panoul afișează versiunea 0.2.0;
+3. în Administrare → Actualizări încărcați `argento-group-update-0.2.2.zip`.
+
+De la 0.2.2 încolo, toate actualizările se fac doar din panou.
+
+## Verificare făcută (27.12.2026, cheia argento-release-2026, copie locală)
+
+- instalare curată 0.2.1 (fără cheie), apoi actualizarea 0.2.2: respinsă cu „Semnătura nu este validă”, cum era de așteptat;
+- după activarea cheii (`config/argento.php` înlocuit, `bootstrap/cache/config.php` șters): „Instalat: 0.2.0 → 0.2.2”. Backup-ul de dinainte s-a creat, favicon-ul și subsolul s-au actualizat, iar toate cele 203 adrese din sitemap răspund 200;
+- actualizarea 0.2.2 șterge 945 de fișiere de dezvoltare din `vendor/` (teste, changelog-uri, fișiere git) aduse de build-urile anterioare, în care Composer instalase pachetele din sursă. Niciunul nu este folosit de aplicație;
+- instalare curată 0.2.2: 48 de tabele, cheia prezentă, toate cele 203 adrese răspund 200.
 
 ## Verificare făcută (08.12.2026, cheie de test, copie locală)
 

@@ -2,7 +2,7 @@
 
 return [
     // Application version. Bumped by every signed update package.
-    'version' => '0.2.1',
+    'version' => '0.2.2',
 
     'default_locale' => 'ro',
 
@@ -21,9 +21,11 @@ return [
     'updates' => [
         // Trusted Ed25519 public keys (base64). Update packages must be signed by one of these.
         // The private key is never stored on the server nor inside packages.
-        // Cheia de semnare ARGENTO GROUP se generează la primul release (tools/release.php keygen);
-        // cheia privată rămâne în afara hostingului și a repo-ului.
-        'public_keys' => [],
+        // Cheia de semnare ARGENTO GROUP, generată pe 27.12.2026 (tools/release/release.php keygen).
+        // Cheia privată pereche e păstrată de beneficiar, în afara hostingului și a repo-ului.
+        'public_keys' => [
+            'argento-release-2026' => 'edvWS/W5l92UCiAFPqLZxftiDFMMXBQB2wd4uytoVWU=',
+        ],
         'max_package_bytes' => 120 * 1024 * 1024,
         'max_entries' => 30000,
         'max_uncompressed_bytes' => 400 * 1024 * 1024,

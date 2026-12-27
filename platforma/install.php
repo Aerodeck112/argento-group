@@ -212,7 +212,7 @@ if ($step === 'install' && ! $errors) {
             $env = implode("\n", [
                 'APP_NAME="ARGENTO GROUP"', 'APP_ENV=production', 'APP_KEY='.$key, 'APP_DEBUG=false', 'APP_URL='.$d['app_url'],
                 'APP_LOCALE=ro', 'APP_FALLBACK_LOCALE=ro', 'APP_TIMEZONE=Europe/Bucharest',
-                'LOG_CHANNEL=daily', 'LOG_LEVEL=warning', 'LOG_DAILY_DAYS=30',
+                'LOG_CHANNEL=daily', 'LOG_LEVEL=warning', 'LOG_DAILY_DAYS=14', 'TRUSTED_PROXIES=local',
                 'DB_CONNECTION=mysql', 'DB_HOST='.env_value($d['db_host']), 'DB_PORT='.$d['db_port'], 'DB_DATABASE='.env_value($d['db_name']),
                 'DB_USERNAME='.env_value($d['db_user']), 'DB_PASSWORD='.env_value($d['db_pass']),
                 'SESSION_DRIVER=database', 'SESSION_LIFETIME=120', 'SESSION_ENCRYPT=true', 'SESSION_SECURE_COOKIE='.($https ? 'true' : 'false'), 'SESSION_SAME_SITE=lax',

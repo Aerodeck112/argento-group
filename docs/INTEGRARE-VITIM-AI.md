@@ -21,11 +21,21 @@ de conectare pe server.
   - administrarea și paginile utilizatorilor autentificați rămân neatinse;
   - semnalul e semnat și nu conține date personale.
 
+## Cererile din formulare (activ din 0.2.5)
+
+- După fiecare cerere de ofertă sau mesaj de contact, `QuoteController::toVitim()` trimite în panou numele, emailul,
+  telefonul, un rezumat (companie, proces, volum anual, descriere de cel mult 1500 de caractere), tipul cererii,
+  acordul de marketing (doar dacă a fost bifat) și numărul de referință. **Fișierele tehnice nu se trimit.**
+- Trimiterea se face după răspunsul către vizitator și doar dacă site-ul e conectat. O eroare a panoului nu afectează
+  cererea, care rămâne salvată și trimisă pe contact@argentometal.ro ca până acum.
+- Politica de confidențialitate (7 limbi, actualizată la 28.12.2026) numește VITIM ca persoană împuternicită.
+  De încheiat contractul de prelucrare (art. 28 GDPR) între GRUP SIMEX SRL și VITIM.
+- Oprire fără actualizare: `VITIM_LEADS=false` în `.env`.
+
 ## Ce nu e activ, intenționat
 
-- **Asistentul de chat** (`Vitim::widget()`) nu este inclus: site-ul are asistentul propriu, iar CSP-ul ar trebui lărgit.
-- **Cererile din formulare** (`Vitim::lead()`) nu sunt trimise: întâi trebuie aprobată o mențiune în politica de
-  confidențialitate, în cele 7 limbi. Operatorul e GRUP SIMEX SRL.
+- **Asistentul de chat** (`Vitim::widget()`) nu este inclus: site-ul are asistentul propriu, iar includerea lui ar
+  cere lărgirea CSP-ului (scripturi și cadre de pe alt domeniu). Rămâne oprit din motive de securitate.
 
 ## Activarea pe server (echipa VITIM)
 

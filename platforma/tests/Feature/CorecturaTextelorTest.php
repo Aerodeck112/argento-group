@@ -71,4 +71,18 @@ class CorecturaTextelorTest extends TestCase
         $this->migrate();
         $this->assertStringContainsString(': 0 câmpuri', ob_get_clean());
     }
+
+    public function test_0_2_5_corrects_the_stamping_slot_label_but_not_the_glossary_term(): void
+    {
+        $t = Technology::where('key', 'stantare-progresiva')->firstOrFail();
+        $raw = json_encode($t->getAttributes()['i18n'] ? json_decode($t->getAttributes()['i18n'], true) : [], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        $this->assertStringContainsString('Fantă perforată', $raw);
+        \DB::table('technologies')->where('id', $t->id)->update(['i18n' => str_replace(['Fantă perforată', 'Perforare fantă'], ['Decupare (fantă)', 'Decupare'], $raw)]);
+        (require database_path('migrations/2026_12_29_000100_corecturi_0_2_5.php'))->up();
+        $after = \DB::table('technologies')->where('id', $t->id)->value('i18n');
+        $this->assertStringContainsString('Fantă perforată', $after);
+        $this->assertStringNotContainsString('Decupare', $after);
+        $glossary = Section::all()->first(fn ($s) => str_contains(json_encode($s->data, JSON_UNESCAPED_UNICODE), '"term":"Decupare"'));
+        $this->assertNotNull($glossary, 'termenul de glosar „Decupare” trebuie să rămână');
+    }
 }

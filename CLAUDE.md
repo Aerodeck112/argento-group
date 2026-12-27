@@ -50,6 +50,10 @@ Atenție: Simex SA din Șimleu Silvaniei (mobilier) nu are legătură cu grupul.
 Conectorul `platforma/app/Support/Vitim.php` e legat de aplicație în versiunea 0.2.3 (vezi `docs/INTEGRARE-VITIM-AI.md`).
 Rămân de făcut:
 - echipa VITIM pune codul de conectare în `.env` pe server;
-- `Vitim::lead()` și asistentul de chat se activează doar după aprobarea mențiunii din politica de confidențialitate.
+- `Vitim::lead()` e activ din 0.2.5 (mențiunea e în politica de confidențialitate, 28.12.2026; beneficiarul a cerut „activează tot”, verifică ulterior). De încheiat contractul art. 28 GDPR GRUP SIMEX SRL ↔ VITIM.
+- asistentul de chat VITIM rămâne oprit (ar cere lărgirea CSP-ului).
+
+## Securitate
+Auditul și regulile de păstrat: `docs/SECURITATE.md` (TRUSTED_PROXIES fără „*”, linkuri doar din APP_URL, 2FA legat de utilizator, restaurare doar din dump-uri proprii, bloc `.htaccess` gestionat de `HtaccessGuard`).
 
 După ce conectarea e confirmată pe server, șterge această secțiune.

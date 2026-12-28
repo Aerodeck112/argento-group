@@ -40,6 +40,8 @@ Arhiva `argento-group-X.Y.Z-actualizare-cpanel.zip` se face cu `php tools/releas
 
 De la 0.2.5, la finalizare și apoi din cron se scrie și blocul de securitate din `.htaccess`, între marcajele `# BEGIN ARGENTO SECURITY` și `# END ARGENTO SECURITY`. Restul fișierului, inclusiv liniile scrise de cPanel pentru versiunea PHP, rămâne neatins. Redirecționarea spre HTTPS se adaugă doar când `APP_URL` începe cu `https://`. Detalii în `docs/SECURITATE.md`.
 
+În 0.2.6 s-au adăugat doar mesajele de validare în română pentru panou (`lang/ro/validation.php`), fără migrații.
+
 Site-ul răspunde normal și între dezarhivare și finalizare. În 0.2.4, migrarea corecturii de texte (`docs/CORECTURA-TEXTE-RO.md`) rulează tot la finalizare, după backup. Rutele noi (de exemplu cea a conectorului VITIM) funcționează după finalizare.
 
 ## Instalarea (Administrare → Actualizări)

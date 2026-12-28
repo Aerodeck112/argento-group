@@ -71,7 +71,6 @@ return [
                 'items' => [
                     ['title' => 'Narcis Pop', 'text' => 'Chief Executive Officer', 'image' => 'portret-narcis-pop.jpg'],
                     ['title' => 'Horațiu Abrudan', 'text' => 'Technical Production Director', 'image' => 'portret-horatiu-abrudan.jpg'],
-                    ['title' => 'Dorin Boțog', 'text' => 'Sales Director', 'image' => 'portret-dorin-botog.jpg'],
                 ],
             ]],
             ['features', [

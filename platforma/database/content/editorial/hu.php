@@ -68,7 +68,6 @@ return [
                 'items' => [
                     ['title' => 'Narcis Pop', 'text' => 'Vezérigazgató', 'image' => 'portret-narcis-pop.jpg'],
                     ['title' => 'Horațiu Abrudan', 'text' => 'Műszaki gyártási igazgató', 'image' => 'portret-horatiu-abrudan.jpg'],
-                    ['title' => 'Dorin Boțog', 'text' => 'Értékesítési igazgató', 'image' => 'portret-dorin-botog.jpg'],
                 ],
             ]],
             ['features', [

@@ -42,6 +42,12 @@ De la 0.2.5, la finalizare și apoi din cron se scrie și blocul de securitate d
 
 În 0.2.6 s-au adăugat doar mesajele de validare în română pentru panou (`lang/ro/validation.php`), fără migrații.
 
+În 0.2.7:
+- prospectarea are sursa „claude” (`Providers::claude()` → `Assistant::research()`): Claude caută pe web, cu instrumentul `web_search`, site-urile oficiale ale firmelor potrivite. Folosește cheia din Administrare → Asistent AI, iar costul (tokeni + 10 USD la 1000 de căutări) intră în bugetul AI. Fiecare site trece apoi prin analiza cu dovezi, ca la celelalte surse.
+- `2026_12_30_000100_elimina_dorin_botog` scoate cardul, fotografia și cartea de vizită ale lui Dorin Boțog și adaugă 301 `/dorin-botog` → Contact.
+- `2026_12_30_000200_corecturi_0_2_7` completează corectura din 0.2.4 pentru instalările venite direct de la 0.2.3: setările JSON și notele cu o frază adăugată.
+- A fost testată e2e actualizarea directă 0.2.3 → 0.2.7. Baza rezultată e identică cu o instalare nouă: diferă doar id-ul media al logo-ului.
+
 Site-ul răspunde normal și între dezarhivare și finalizare. În 0.2.4, migrarea corecturii de texte (`docs/CORECTURA-TEXTE-RO.md`) rulează tot la finalizare, după backup. Rutele noi (de exemplu cea a conectorului VITIM) funcționează după finalizare.
 
 ## Instalarea (Administrare → Actualizări)

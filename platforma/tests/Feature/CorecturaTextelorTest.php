@@ -44,7 +44,7 @@ class CorecturaTextelorTest extends TestCase
         // 1. secțiune neatinsă din panou: se corectează, iar versiunea publicată urmează
         $s = $this->oldSection('Desenul de execuție', 'Desenul 2D');
         // 2. aceeași corectură într-o pagină cu modificări nepublicate: nu se atinge
-        $draft = $this->oldSection('Director de vânzări', 'Director vânzări');
+        $draft = $this->oldSection('Director tehnic de producție', 'Director tehnic producție');
         $draft->page->update(['has_unpublished_changes' => true]);
         // 3. o afirmație editată din panou rămâne cum a scris-o echipa
         $claim = Claim::where('statement', '!=', '')->first();
@@ -62,7 +62,7 @@ class CorecturaTextelorTest extends TestCase
         $this->assertStringNotContainsString('"Desenul 2D"', json_encode($s->data, JSON_UNESCAPED_UNICODE));
         $this->assertStringContainsString('Desenul de execuție', json_encode(Page::find($s->page_id)->published_data, JSON_UNESCAPED_UNICODE));
 
-        $this->assertStringContainsString('"Director vânzări"', json_encode($draft->refresh()->data, JSON_UNESCAPED_UNICODE));
+        $this->assertStringContainsString('"Director tehnic producție"', json_encode($draft->refresh()->data, JSON_UNESCAPED_UNICODE));
         $this->assertSame('Text scris de echipă în panou.', $claim->refresh()->statement);
         $this->assertSame('Termenul de livrare dorit', $t->refresh()->i18n['ro']['answers']['intake']['checklist'][4]);
 

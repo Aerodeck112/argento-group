@@ -40,7 +40,7 @@ return [
 
     'custom' => [
         'seed_urls' => [
-            'required_if' => 'Pentru sursa „Listă de site-uri” lipiți adresele site-urilor de analizat, câte una pe rând (de ex. https://www.firma.ro). Pentru căutare automată, salvați o cheie Brave Search în Setări → Prospectare și alegeți sursa Brave.',
+            'required_if' => 'Pentru sursa „Listă de site-uri” lipiți adresele site-urilor de analizat, câte una pe rând (de ex. https://www.firma.ro). Pentru căutare automată, alegeți sursa „Căutare cu AI” (folosește cheia Claude din Administrare → Asistent AI).',
         ],
     ],
 

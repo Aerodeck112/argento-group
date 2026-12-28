@@ -224,7 +224,7 @@ class EditorialSeeder extends Seeder
     private function redirects(): void
     {
         $map = [
-            // /narcis-pop și /dorin-botog rămân cărți de vizită digitale (codul QR de pe cărțile tipărite): PageController::card().
+            // /narcis-pop rămâne carte de vizită digitală (codul QR de pe cărțile tipărite): PageController::card().
             'page:grup' => ['despre-noi', 'grupsimex'],
             'page:coltar-metalic' => ['coltar-metalic'],
             // web/content/51127: catalogul PDF al papucilor; conținutul e pe pagină, PDF-ul are afirmații nevalidate (CE, ETA, coroziune)

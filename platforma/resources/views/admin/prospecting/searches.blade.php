@@ -45,9 +45,9 @@
     </fieldset>
     <div class="field"><label for="profile">Profilul clientului căutat</label><textarea class="textarea" id="profile" name="profile" maxlength="1000" placeholder="de ex. producători de subansamble care cumpără piese ștanțate din oțel, serii de zeci de mii">{{ old('profile') }}</textarea></div>
     <div class="field"><label for="provider">Sursa</label><select class="select" id="provider" name="provider">
-        @foreach (Providers::LABELS as $k => $l)<option value="{{ $k }}" @selected(old('provider', 'urls') === $k) @disabled(! Providers::configured($k))>{{ $l }}{{ Providers::configured($k) ? '' : ' (neconfigurat)' }}</option>@endforeach
-    </select><p class="hint">Căutarea web are nevoie de cheia API, salvată doar pe server (Setări › Prospectare). Fără cheie folosiți lista de site-uri oficiale.</p></div>
-    <div class="field"><label for="seed_urls">Site-uri oficiale de analizat (unul pe rând)</label><textarea class="textarea" id="seed_urls" name="seed_urls" maxlength="20000" placeholder="https://www.firma.de">{{ old('seed_urls') }}</textarea></div>
+        @foreach (Providers::LABELS as $k => $l)<option value="{{ $k }}" @selected(old('provider', Providers::configured('claude') ? 'claude' : 'urls') === $k) @disabled(! Providers::configured($k))>{{ $l }}{{ Providers::configured($k) ? '' : ' (neconfigurat)' }}</option>@endforeach
+    </select><p class="hint"><strong>Căutare cu AI:</strong> Claude caută pe web firme potrivite profilului și propune site-urile lor oficiale. Fiecare site e apoi analizat, iar firma intră în listă doar cu dovezi. Folosește cheia din Administrare › Asistent AI (asistentul public poate rămâne oprit). Costul intră în bugetul AI, cam 0,10–0,40 USD pe căutare. <strong>Listă de site-uri:</strong> fără cheie, completați adresele mai jos.</p></div>
+    <div class="field"><label for="seed_urls">Site-uri oficiale de analizat (unul pe rând, doar pentru sursa „Listă de site-uri”)</label><textarea class="textarea" id="seed_urls" name="seed_urls" maxlength="20000" placeholder="https://www.firma.de">{{ old('seed_urls') }}</textarea></div>
     <div class="field"><label for="max_results">Număr maxim de site-uri</label><input class="input" type="number" id="max_results" name="max_results" min="1" max="200" value="{{ old('max_results', 20) }}"></div>
     <button class="btn" type="submit">Pune în coadă</button>
 </form>

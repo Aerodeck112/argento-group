@@ -24,13 +24,16 @@ class ParitateTest extends TestCase
 
     public function test_business_cards_from_the_printed_qr_codes_still_work(): void
     {
-        foreach (['/narcis-pop' => 'Narcis Pop', '/dorin-botog' => 'Dorin Boțog', '/en/narcis-pop' => 'Chief Executive Officer', '/hu/dorin-botog' => 'Értékesítési igazgató'] as $url => $text) {
+        foreach (['/narcis-pop' => 'Narcis Pop', '/en/narcis-pop' => 'Chief Executive Officer'] as $url => $text) {
             $r = $this->get($url)->assertOk()->assertHeader('X-Robots-Tag', 'noindex')->assertSee($text);
             $r->assertSee('https://vcard.link/card/', false)->assertSee('linkedin.com/company/argento-group-romania', false)
                 ->assertSee('facebook.com/profile.php?id=100087476215806', false)->assertSee('noindex', false);
         }
         $this->get('/narcis-pop')->assertSee('https://vcard.link/card/Dkdt.vcf', false);
-        $this->get('/dorin-botog')->assertSee('https://vcard.link/card/Ddyv.vcf', false);
+        // cartea de vizită a lui Dorin Boțog a fost retrasă: codul QR tipărit duce la Contact
+        $this->get('/dorin-botog')->assertRedirect('/contact')->assertStatus(301);
+        $this->get('/de/dorin-botog')->assertRedirect('/de/kontakt');
+        $this->assertStringNotContainsString('Boțog', $this->get('/grup')->assertOk()->getContent());
         $this->get('/ion-popescu')->assertNotFound();
         $this->assertStringNotContainsString('narcis-pop', $this->get('/sitemap.xml')->getContent());
     }

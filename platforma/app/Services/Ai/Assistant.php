@@ -308,6 +308,81 @@ PROMPT;
         ]);
     }
 
+    /**
+     * Cercetare pe web cu Claude (instrumentul de căutare al Anthropic), pentru prospectare: întoarce textul final al
+     * răspunsului. Folosește cheia și modelul asistentului, iar costul (tokeni + căutări) intră în același buget zilnic
+     * și lunar. Nu cere ca asistentul public de pe site să fie pornit.
+     */
+    public function research(string $system, string $prompt, int $maxSearches = 8): string
+    {
+        if (! self::configured()) {
+            throw new AssistantUnavailable('Cheia API pentru Claude nu este salvată (Administrare → Asistent AI).');
+        }
+        if (self::budgetExceeded()) {
+            throw new AssistantLimit('Bugetul AI zilnic sau lunar a fost atins. Măriți-l din Administrare → Asistent AI sau reveniți mâine.');
+        }
+        @set_time_limit(300);
+        $model = self::model();
+        $client = self::$clientFactory
+            ? (self::$clientFactory)()
+            : new Client(apiKey: (string) setting('ai.api_key'), requestOptions: ['timeout' => 120.0, 'maxRetries' => 1]);
+        $params = [
+            'model' => $model,
+            'maxTokens' => 16000,
+            'system' => $system,
+            'tools' => [['type' => 'web_search_20260318', 'name' => 'web_search', 'maxUses' => max(1, min(20, $maxSearches))]],
+            'outputConfig' => ['effort' => 'medium'],
+        ];
+        if (in_array($model, ['claude-opus-5-5', 'claude-sonnet-5-5'], true)) {
+            $params['betas'] = ['server-side-fallback-2026-07-01'];
+            $params['fallbacks'] = 'default';
+        }
+        $messages = [['role' => 'user', 'content' => $prompt]];
+        $text = '';
+        try {
+            for ($turn = 0; $turn < 3; $turn++) {
+                $resp = $client->beta->messages->create(...$params + ['messages' => $messages]);
+                $u = $resp->usage;
+                $in = (int) ($u->inputTokens ?? 0);
+                $out = (int) ($u->outputTokens ?? 0);
+                $cw = (int) ($u->cacheCreationInputTokens ?? 0);
+                $cr = (int) ($u->cacheReadInputTokens ?? 0);
+                $searches = (int) ($u->serverToolUse->webSearchRequests ?? 0);
+                // căutările web: 10 USD la 1000 de căutări (prețul Anthropic, 2026)
+                $this->count('requests', $in, $out, self::costMicro($model, $in, $out, $cw, $cr) + $searches * 10_000);
+                if (($resp->stopReason ?? null) === 'refusal') {
+                    throw new AssistantUnavailable('Claude a refuzat cererea de căutare. Reformulați profilul firmelor căutate.');
+                }
+                $text = '';
+                foreach ($resp->content as $block) {
+                    if (($block->type ?? '') === 'text') {
+                        $text .= $block->text;
+                    }
+                }
+                if (($resp->stopReason ?? null) !== 'pause_turn') {
+                    break;
+                }
+                // căutarea a atins limita de pași pe server: răspunsul se trimite înapoi neschimbat și Claude continuă
+                $messages[] = ['role' => 'assistant', 'content' => $resp->content];
+            }
+        } catch (AuthenticationException $e) {
+            $this->count('errors');
+            throw new AssistantUnavailable('Cheia API pentru Claude nu este validă.', previous: $e);
+        } catch (RateLimitException $e) {
+            $this->count('errors');
+            throw new AssistantUnavailable('Serviciul AI este momentan aglomerat. Reîncercați peste câteva minute.', previous: $e);
+        } catch (BadRequestException $e) {
+            $this->count('errors');
+            report($e);
+            throw new AssistantUnavailable('Cererea de căutare a fost respinsă de serviciul AI: '.\Illuminate\Support\Str::limit($e->getMessage(), 200), previous: $e);
+        } catch (APIStatusException|APIConnectionException $e) {
+            $this->count('errors');
+            throw new AssistantUnavailable('Serviciul AI nu răspunde momentan.', previous: $e);
+        }
+
+        return $text;
+    }
+
     /** Admin "test connection": a tiny request, counted in the budget. */
     public function test(): string
     {

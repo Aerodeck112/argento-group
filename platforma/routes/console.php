@@ -112,7 +112,7 @@ Artisan::command('argento:updates', function (Installer $installer) {
 })->purpose('Instalează actualizarea programată din panou și închide încercările oprite de server');
 
 Schedule::command('argento:mail')->everyMinute()->withoutOverlapping();
-Schedule::command('argento:prospect')->everyMinute()->withoutOverlapping(10);
+Schedule::command('argento:prospect')->everyMinute()->withoutOverlapping(15);
 Schedule::command('argento:outreach')->everyFiveMinutes()->withoutOverlapping(10);
 Schedule::command('argento:prune')->dailyAt('03:10');
 Schedule::command('argento:backup')->dailyAt('02:40')->withoutOverlapping();

@@ -23,10 +23,9 @@ class ContentSeeder extends Seeder
 {
     private array $m = [];
 
-    /** Cărțile de vizită digitale ale site-ului vechi (/narcis-pop, /dorin-botog), cu vCard-ul de pe vcard.link. */
+    /** Cărțile de vizită digitale ale site-ului vechi (/narcis-pop), cu vCard-ul de pe vcard.link. */
     public const CARDS = [
         ['slug' => 'narcis-pop', 'name' => 'Narcis Pop', 'role' => 'Director general', 'vcard' => 'https://vcard.link/card/Dkdt.vcf', 'photo' => 'portret-narcis-pop.jpg'],
-        ['slug' => 'dorin-botog', 'name' => 'Dorin Boțog', 'role' => 'Director de vânzări', 'vcard' => 'https://vcard.link/card/Ddyv.vcf', 'photo' => 'portret-dorin-botog.jpg'],
     ];
 
     public function run(): void
@@ -263,6 +262,10 @@ class ContentSeeder extends Seeder
                     }
                 }
             }
+        }
+        // cartea de vizită /dorin-botog (cod QR tipărit) a fost retrasă la cererea beneficiarului: trimite la Contact
+        foreach (array_keys(Locales::all()) as $loc) {
+            $r[] = [Locales::prefix($loc).'/dorin-botog', $this->pageUrl('contact', $loc)];
         }
         foreach ($r as [$from, $to]) {
             Redirect::create(['from_path' => $from, 'to_url' => $to, 'status_code' => 301]);

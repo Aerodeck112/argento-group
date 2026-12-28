@@ -12,7 +12,7 @@ Testele de regresie sunt în `platforma/tests/Feature/ParitateTest.php`. Pe o in
 
 ## Ce lipsea și s-a adăugat
 
-- **Cărți de vizită digitale** la `/narcis-pop` și `/dorin-botog`, adresele din codurile QR tipărite. Fiecare are fotografie, vCard, telefon, e-mail, site, Facebook și LinkedIn. Paginile nu se indexează și nu apar în sitemap. Persoanele se editează din admin: Setări → Companie → Cărți de vizită.
+- **Carte de vizită digitală** la `/narcis-pop`, adresa din codul QR tipărit (`/dorin-botog` a fost retrasă la cererea beneficiarului și trimite la Contact). Fiecare are fotografie, vCard, telefon, e-mail, site, Facebook și LinkedIn. Paginile nu se indexează și nu apar în sitemap. Persoanele se editează din admin: Setări → Companie → Cărți de vizită.
 - **Subsol:** Facebook, LinkedIn și link-ul ANPC – SAL. Profilurile sociale apar și în datele structurate (`sameAs`).
 - **Fotografii reale:** 20 de fișiere noi, cu text alternativ în 7 limbi:
   - ștanțe și matrițe pentru balamale;

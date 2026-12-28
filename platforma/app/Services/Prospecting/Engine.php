@@ -24,7 +24,7 @@ class Engine
     /** Procesează căutările scadente. Returnează numărul de site-uri analizate. */
     public function process(): int
     {
-        $lock = Cache::lock('prospecting', 300);
+        $lock = Cache::lock('prospecting', 900); // căutarea cu AI poate dura câteva minute
         if (! $lock->get()) {
             return 0;
         }

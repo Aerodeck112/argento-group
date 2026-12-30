@@ -41,6 +41,7 @@ Atenție: Simex SA din Șimleu Silvaniei (mobilier) nu are legătură cu grupul.
 
 ## Tehnic
 - Laravel + MySQL/MariaDB pe cPanel, cu instalare fără SSH, Node sau Composer. Același model ca platforma Elgarom: actualizări ZIP semnate Ed25519, outbox și cozi în DB plus cron.
+- Versiunile noi (de la 0.2.9): se mărește `version` în `platforma/config/argento.php` și se urcă pe GitHub. Workflow-ul `Release` semnează pachetul cu secretul `ARGENTO_RELEASE_KEY` și îl publică. Site-ul îl anunță în Administrare → Actualizări, iar instalarea se face din panou. ZIP-ul pentru cPanel (`release.php cpanel-update`) rămâne varianta de rezervă.
 - Limbi: RO (fără prefix), EN, HU, DE, BG, IT, FR.
 - Rezultatele cercetării: `docs/research/`. Harta de migrare: `docs/migrare/harta-migrare.csv`.
 - Subsol: „POWERED BY VITIM”.

@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\AuditLog;
 use App\Models\SystemUpdate;
 use App\Services\TwoFactor;
+use App\Services\Updates\Feed;
 use App\Services\Updates\Installer;
 use App\Services\Updates\PackageVerifier;
 use Illuminate\Http\Request;
@@ -43,7 +44,45 @@ class UpdateController extends Controller
             'keys' => collect(config('argento.updates.public_keys'))->map(fn ($k) => substr(hash('sha256', base64_decode($k)), 0, 16)),
             'incoming' => $incoming,
             'maxUpload' => ini_get('upload_max_filesize'),
+            'feed' => Feed::enabled(),
+            'available' => app(Feed::class)->available(),
+            'checkedAt' => (cache('updates:feed')['checked_at'] ?? null),
         ]);
+    }
+
+    /** Caută acum o versiune nouă la sursa online. */
+    public function check(Feed $feed)
+    {
+        try {
+            $rel = $feed->latest(true);
+        } catch (\Throwable $e) {
+            return back()->with('error', $e->getMessage());
+        }
+        if (! $rel || ! version_compare($rel['version'], (string) config('argento.version'), '>')) {
+            return back()->with('status', 'Aveți ultima versiune ('.config('argento.version').').');
+        }
+
+        return back()->with('status', 'Versiunea '.$rel['version'].' este disponibilă.');
+    }
+
+    /** Descarcă versiunea nouă și o trece prin verificarea obișnuită (apoi confirmare cu parolă și 2FA). */
+    public function download(Request $request, Feed $feed)
+    {
+        try {
+            $rel = $feed->latest(true);
+            if (! $rel || ! version_compare($rel['version'], (string) config('argento.version'), '>')) {
+                return back()->with('status', 'Aveți ultima versiune.');
+            }
+            $file = $feed->download($rel, $this->incomingDir());
+        } catch (\Throwable $e) {
+            report($e);
+
+            return back()->with('error', $e->getMessage());
+        }
+        AuditLog::record('actualizare.descarcata', null, ['versiune' => $rel['version'], 'sha256' => $rel['sha256']]);
+        $request->merge(['incoming' => basename($file)]);
+
+        return $this->upload($request);
     }
 
     public function upload(Request $request)

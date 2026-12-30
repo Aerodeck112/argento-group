@@ -2,7 +2,7 @@
 
 return [
     // Application version. Bumped by every signed update package.
-    'version' => '0.2.8',
+    'version' => '0.2.9',
 
     'default_locale' => 'ro',
 
@@ -37,6 +37,8 @@ return [
         'public_keys' => [
             'argento-release-2026' => 'edvWS/W5l92UCiAFPqLZxftiDFMMXBQB2wd4uytoVWU=',
         ],
+        // Sursa online a versiunilor noi (GitHub Releases ale depozitului public). Gol = doar încărcare manuală.
+        'feed' => env('UPDATES_FEED', 'https://github.com/Aerodeck112/argento-group/releases'),
         'max_package_bytes' => 120 * 1024 * 1024,
         'max_entries' => 30000,
         'max_uncompressed_bytes' => 400 * 1024 * 1024,

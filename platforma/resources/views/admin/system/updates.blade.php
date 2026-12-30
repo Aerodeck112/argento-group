@@ -2,6 +2,20 @@
 @section('title', 'Actualizări')
 @section('content')
 <div class="page-title"><div><h1>Actualizări</h1><p>Versiunea instalată: <strong>{{ config('argento.version') }}</strong>. Se acceptă doar pachete semnate digital de emitentul de încredere.</p></div></div>
+@if ($feed)
+<div class="panel {{ $available ? 'panel--warn' : '' }}">
+    <h2>Actualizare din panou</h2>
+    @if ($available)
+        <p><strong>Versiunea {{ $available['version'] }} este disponibilă.</strong> @if ($available['size'])({{ number_format($available['size'] / 1048576, 1) }} MB)@endif</p>
+        @if ($available['notes'])<div class="small pre" style="margin:.5rem 0">{{ $available['notes'] }}</div>@endif
+        <form method="post" action="{{ route('admin.updates.download') }}" style="display:inline">@csrf<button class="btn" type="submit">Descarcă și verifică {{ $available['version'] }}</button></form>
+        <p class="small muted" style="margin-top:.5rem">Pachetul e descărcat și verificat (semnătură, hash-uri, versiuni). Apoi vedeți ce se schimbă și confirmați cu parola și codul 2FA. Înainte de instalare se face backup, iar la o eroare se revine automat.</p>
+    @else
+        <p class="small">Nu există o versiune mai nouă decât {{ config('argento.version') }}.@if ($checkedAt) Ultima verificare: {{ \Illuminate\Support\Carbon::createFromTimestamp($checkedAt)->setTimezone(config('app.timezone'))->format('d.m.Y H:i') }}.@endif Site-ul verifică singur la câteva ore.</p>
+    @endif
+    <form method="post" action="{{ route('admin.updates.check') }}" style="margin-top:.5rem">@csrf<button class="btn btn--line btn--sm" type="submit">Caută acum</button></form>
+</div>
+@endif
 <form class="panel" method="post" action="{{ route('admin.updates.upload') }}" enctype="multipart/form-data">@csrf
     <h2>Încarcă pachet de actualizare</h2>
     <p class="small muted">Pachetul este verificat (semnătură Ed25519, hash-uri, versiuni, cerințe, căi) înainte de orice modificare. Limita de încărcare a serverului: {{ $maxUpload }}. Pentru pachete mai mari, încărcați fișierul prin cPanel → File Manager în <code>storage/app/private/updates/incoming/</code> și alegeți-l din listă.</p>

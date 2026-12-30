@@ -169,6 +169,8 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::middleware(['admin.can:updates'])->group(function () {
             Route::get('actualizari', [Admin\UpdateController::class, 'index'])->name('updates.index');
             Route::post('actualizari/incarca', [Admin\UpdateController::class, 'upload'])->name('updates.upload');
+            Route::post('actualizari/cauta', [Admin\UpdateController::class, 'check'])->middleware('throttle:10,1')->name('updates.check');
+            Route::post('actualizari/descarca', [Admin\UpdateController::class, 'download'])->middleware('throttle:5,1')->name('updates.download');
             Route::get('actualizari/verificare', [Admin\UpdateController::class, 'review'])->name('updates.review');
             Route::post('actualizari/instaleaza', [Admin\UpdateController::class, 'install'])->name('updates.install');
             Route::post('actualizari/anuleaza', [Admin\UpdateController::class, 'cancel'])->name('updates.cancel');

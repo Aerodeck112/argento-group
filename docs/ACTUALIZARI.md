@@ -9,6 +9,18 @@ Un pachet conține:
 - `manifest.sig`: semnătura detașată a manifestului;
 - `files/…`: fișierele.
 
+## Actualizare din panou, cu sursa online (de la 0.2.9)
+
+1. Versiunea se mărește în `platforma/config/argento.php` și se urcă pe GitHub. Opțional, se adaugă o notă în `tools/release/note/X.Y.Z.md`.
+2. Workflow-ul `.github/workflows/release.yml` construiește pachetul și îl semnează cu secretul `ARGENTO_RELEASE_KEY`, adică conținutul fișierului `argento-release-2026.secret`, păstrat doar în GitHub → Settings → Secrets and variables → Actions. Îl verifică (`release.php verify`) și publică un GitHub Release `vX.Y.Z` cu:
+   - `argento-group-update-X.Y.Z.zip`;
+   - `latest.json` (versiune, fișier, SHA-256, dimensiune, note);
+   - `files-X.Y.Z.json`.
+3. Site-ul citește `…/releases/latest/download/latest.json` cel mult o dată la 6 ore, prin cron. Citește și când apăsați „Caută acum”. Folosește adresele de descărcare, nu API-ul GitHub, deci nu există limită de cereri. Sursa se schimbă cu `UPDATES_FEED` în `.env`; dacă variabila e goală, rămâne doar încărcarea manuală.
+4. Administrare → Actualizări → „Descarcă și verifică”. Pachetul ajunge în `incoming/` și trebuie să aibă hash-ul anunțat. Trece apoi prin aceleași verificări ca un pachet încărcat de mână, iar instalarea cere parola și codul 2FA.
+
+Fără secretul de semnare, workflow-ul doar avertizează și nu publică nimic. Site-ul nu instalează niciodată un pachet nesemnat sau semnat cu altă cheie.
+
 ## Ce se verifică la upload (înainte de orice modificare)
 
 1. Dimensiunea maximă (120 MB), numărul de fișiere și dimensiunea totală dezarhivată.

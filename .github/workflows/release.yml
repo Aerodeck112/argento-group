@@ -1,0 +1,92 @@
+# Publică automat o versiune nouă pentru actualizarea din panou (Administrare → Actualizări).
+# Rulează când se schimbă versiunea din platforma/config/argento.php. Construiește pachetul, îl semnează cu cheia
+# privată Ed25519 din secretul ARGENTO_RELEASE_KEY și îl publică într-un GitHub Release, împreună cu latest.json.
+# Cheia rămâne doar în secretele GitHub: nu intră în depozit, în pachet sau pe hosting.
+name: Release
+
+on:
+  push:
+    branches: [claude/elegant-heisenberg-ggxmim, main]
+    paths: [platforma/config/argento.php]
+  workflow_dispatch:
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Versiunea
+        id: v
+        run: |
+          VER=$(grep -oP "'version' => '\K[0-9]+\.[0-9]+\.[0-9]+" platforma/config/argento.php | head -1)
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+          if gh release view "v$VER" >/dev/null 2>&1; then echo "exists=1" >> "$GITHUB_OUTPUT"; echo "Versiunea $VER e deja publicată."; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Cheia de semnare
+        id: k
+        if: steps.v.outputs.exists != '1'
+        run: |
+          if [ -z "$KEY" ]; then
+            echo "::warning::Lipsește secretul ARGENTO_RELEASE_KEY (Settings → Secrets and variables → Actions): versiunea nu se publică. Puneți acolo conținutul fișierului argento-release-2026.secret, apoi rulați din nou (Actions → Release → Run workflow)."
+            exit 0
+          fi
+          umask 077
+          printf '%s\n' "$KEY" > "$RUNNER_TEMP/release.secret"
+          echo "ok=1" >> "$GITHUB_OUTPUT"
+        env:
+          KEY: ${{ secrets.ARGENTO_RELEASE_KEY }}
+
+      - uses: shivammathur/setup-php@v2
+        if: steps.k.outputs.ok == '1'
+        with:
+          php-version: '8.3'
+          extensions: sodium, zip, gd, intl, mbstring, pdo_mysql, fileinfo
+          tools: composer:v2
+          coverage: none
+
+      - uses: actions/setup-node@v4
+        if: steps.k.outputs.ok == '1'
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: platforma/package-lock.json
+
+      - name: Construiește și semnează
+        if: steps.k.outputs.ok == '1'
+        run: |
+          VER=${{ steps.v.outputs.version }}
+          (cd platforma && npm ci --no-audit --no-fund)
+          PREV=$(ls tools/release/versiuni/files-*.json | grep -v "files-$VER.json" | sort -V | tail -1)
+          NOTE=tools/release/note/$VER.md
+          [ -f "$NOTE" ] || { git log -1 --format=%B > "$RUNNER_TEMP/note.md"; NOTE=$RUNNER_TEMP/note.md; }
+          php tools/release/release.php update --version="$VER" --min-from=0.2.3 --previous="$PREV" \
+            --key="$RUNNER_TEMP/release.secret" --changelog="$NOTE"
+          rm -f "$RUNNER_TEMP/release.secret"
+          ZIP=dist/argento-group-update-$VER.zip
+          php tools/release/release.php verify "$ZIP"
+          php -r '$f=$argv[1]; echo json_encode(["version"=>$argv[2],"file"=>basename($f),"sha256"=>hash_file("sha256",$f),"size"=>filesize($f),"notes"=>trim(file_get_contents($argv[3]))], JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES|JSON_PRETTY_PRINT);' \
+            "$ZIP" "$VER" "$NOTE" > dist/latest.json
+          cp "$NOTE" "$RUNNER_TEMP/notes-final.md"
+
+      - name: Publică
+        if: steps.k.outputs.ok == '1'
+        run: |
+          VER=${{ steps.v.outputs.version }}
+          gh release create "v$VER" "dist/argento-group-update-$VER.zip" dist/latest.json "dist/files-$VER.json" \
+            --target "$GITHUB_SHA" --title "ARGENTO GROUP $VER" --notes-file "$RUNNER_TEMP/notes-final.md" --latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Șterge cheia
+        if: always()
+        run: rm -f "$RUNNER_TEMP/release.secret"

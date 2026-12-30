@@ -50,7 +50,7 @@
             ['admin.security.index', 'Securitate', 'security', null],
             ['admin.audit.index', 'Jurnal de audit', 'audit', null],
             ['admin.backups.index', 'Backup și restaurare', 'backups', null],
-            ['admin.updates.index', 'Actualizări', 'updates', null],
+            ['admin.updates.index', 'Actualizări', 'updates', app(\App\Services\Updates\Feed::class)->available() ? 'nou' : null],
         ],
     ];
     $cur = request()->url();

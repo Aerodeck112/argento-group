@@ -105,6 +105,18 @@ Artisan::command('argento:updates', function (Installer $installer) {
             }
         }
     }
+    // versiunea nouă de la sursa online (cel mult o cerere la 6 ore; rezultatul e ținut în cache)
+    if (\App\Services\Updates\Feed::enabled() && ! cache()->has('updates:feed')) {
+        try {
+            if ($rel = app(\App\Services\Updates\Feed::class)->latest()) {
+                if (version_compare($rel['version'], config('argento.version'), '>')) {
+                    $this->info('Versiune nouă disponibilă: '.$rel['version'].' (Administrare → Actualizări).');
+                }
+            }
+        } catch (\Throwable $e) {
+            cache()->put('updates:feed', ['version' => '', 'checked_at' => time()], now()->addHour());
+        }
+    }
     // după o actualizare finalizată din panou (pagină web), cache-urile se regenerează aici;
     // la fel după o modificare a .env din cPanel (altfel configurația din cache ar ignora-o)
     $cfg = base_path('bootstrap/cache/config.php');

@@ -79,6 +79,10 @@ class ProspectareClaudeTest extends TestCase
             'two_factor_secret' => 'JBSWY3DPEHPK3PXP', 'two_factor_confirmed_at' => now()]);
         $as = fn () => $this->actingAs($u)->withSession(['admin.2fa_passed' => $u->id, 'admin.last_seen' => time(), 'admin.confirmed_at' => time()]);
         $as()->get(route('admin.prospects.searches'))->assertOk()->assertSee('Căutare cu AI – Claude caută pe web (cheia din Asistent AI) (neconfigurat)', false);
+        // setările de prospectare se găsesc din meniu, iar avertismentul spune ce condiție lipsește
+        $as()->get(route('admin.prospects.searches'))->assertSee(route('admin.settings.edit', 'prospecting'), false)
+            ->assertSee('OUTREACH_REAL_SENDING=true', false)->assertSee('lipsește');
+        $as()->get(route('admin.settings.edit', 'prospecting'))->assertOk()->assertSee('Permite trimiterea reală a campaniilor aprobate');
 
         Setting::put('ai.api_key', 'sk-ant-test', true);
         $html = $as()->get(route('admin.prospects.searches'))->assertOk()->getContent();

@@ -105,9 +105,13 @@ Artisan::command('argento:updates', function (Installer $installer) {
             }
         }
     }
-    // după o actualizare finalizată din panou (pagină web), cache-urile se regenerează aici
-    if (app()->isProduction() && ! is_file(base_path('bootstrap/cache/config.php'))) {
+    // după o actualizare finalizată din panou (pagină web), cache-urile se regenerează aici;
+    // la fel după o modificare a .env din cPanel (altfel configurația din cache ar ignora-o)
+    $cfg = base_path('bootstrap/cache/config.php');
+    $env = base_path('.env');
+    if (app()->isProduction() && (! is_file($cfg) || (is_file($env) && filemtime($env) > filemtime($cfg)))) {
         $this->call('optimize');
+        $this->info('Configurația a fost reîncărcată.');
     }
 })->purpose('Instalează actualizarea programată din panou și închide încercările oprite de server');
 

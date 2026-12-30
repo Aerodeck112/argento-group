@@ -32,6 +32,7 @@
             ['admin.campaigns.index', 'Campanii', 'prospecting', null],
             ['admin.prospects.suppressions', 'Listă de excludere', 'prospecting', null],
             ['admin.prospects.rules', 'Reguli de contact', 'prospecting', null],
+            ['admin.settings.edit:prospecting', 'Setări prospectare', 'users', null],
         ],
         'Marketing' => [
             ['admin.settings.edit:seo', 'SEO', 'seo', null],

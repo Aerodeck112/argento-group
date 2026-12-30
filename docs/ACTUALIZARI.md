@@ -48,6 +48,10 @@ De la 0.2.5, la finalizare și apoi din cron se scrie și blocul de securitate d
 - `2026_12_30_000200_corecturi_0_2_7` completează corectura din 0.2.4 pentru instalările venite direct de la 0.2.3: setările JSON și notele cu o frază adăugată.
 - A fost testată e2e actualizarea directă 0.2.3 → 0.2.7. Baza rezultată e identică cu o instalare nouă: diferă doar id-ul media al logo-ului.
 
+În 0.2.8:
+- „Setări prospectare” apare în meniu (Prospectare) și ca filă în paginile de prospectare. Avertismentul de simulare arată care dintre cele trei condiții lipsește.
+- `argento:updates` (cron, în fiecare minut) regenerează cache-urile când `.env` e mai nou decât `bootstrap/cache/config.php`. O modificare făcută din cPanel se aplică astfel în cel mult un minut.
+
 Site-ul răspunde normal și între dezarhivare și finalizare. În 0.2.4, migrarea corecturii de texte (`docs/CORECTURA-TEXTE-RO.md`) rulează tot la finalizare, după backup. Rutele noi (de exemplu cea a conectorului VITIM) funcționează după finalizare.
 
 ## Instalarea (Administrare → Actualizări)
